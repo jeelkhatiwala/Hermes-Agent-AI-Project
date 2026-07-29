@@ -1,0 +1,148 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'><title>README</title><style>
+body{font:15px/1.65 -apple-system,Segoe UI,Roboto,sans-serif;max-width:880px;
+margin:2rem auto;padding:0 1.5rem;color:#1a1a1a}
+h1{font-size:1.7rem;border-bottom:2px solid #333;padding-bottom:.4rem}
+h2{font-size:1.2rem;margin-top:2rem;color:#222;border-bottom:1px solid #ddd;padding-bottom:.3rem}
+h3{font-size:1.02rem;margin-top:1.5rem;color:#444}
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.92rem}
+th,td{border:1px solid #ddd;padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:#f6f8fa;font-weight:600}
+tr:nth-child(even){background:#fbfbfb}
+code{background:#f0f0f0;padding:.1rem .3rem;border-radius:3px;font-size:.88em;
+font-family:Consolas,Monaco,monospace}
+blockquote{margin:.5rem 0;padding:.6rem 1rem;background:#f6f8fa;border-left:3px solid #999}
+ul{padding-left:1.4rem}li{margin:.25rem 0}
+hr{border:0;border-top:1px solid #eee;margin:1.6rem 0}
+a{color:#0366d6;text-decoration:none}a:hover{text-decoration:underline}
+</style></head><body><h1>Forensic Timeline Reconstruction of an AI Agent</h1>
+<p>Measuring what an investigator can recover from disk after a user deletes a conversation with a self-hosted AI agent.</p>
+<p><strong>Target system:</strong> Hermes Agent (Nous Research), v0.19.0, source verified at commit <code>fb8d824bcb7523808b6599425e0545eecc3d0190</code></p>
+<p><strong>Environment:</strong> native Windows 11, Python 3.11.9, SQLite 3.45.1</p>
+<p><strong>Model:</strong> <code>claude-opus-4-8</code> via the Anthropic API, single model across all runs</p>
+<p><strong>Corpus:</strong> 67 runs, 15 scenarios, 3.4 GB, zero failed runs</p>
+<hr>
+<h2>The question</h2>
+<p>When someone deletes a conversation with an AI agent, what survives on disk, and can the sequence of events be reconstructed from it?</p>
+<h2>The method</h2>
+<p>Two phases, kept strictly apart.</p>
+<p><strong>Phase one</strong> drives the agent through scripted scenarios, capturing the complete state directory after every single turn. This produces an exact activity log plus observed filesystem deltas, generated independently of one another.</p>
+<p><strong>Phase two</strong> works from the seized disk state alone, with no access to the activity log, and reconstructs a timeline. That reconstruction is then scored against the sealed log. The gap between the two is the result.</p>
+<p>The differential approach follows Garfinkel&#x27;s method and the design endorsed by the advisor from Gruber &amp; Hilgert&#x27;s OpenClaw study: snapshot, perform one activity, snapshot again, attribute the delta.</p>
+<hr>
+<h2>Headline findings</h2>
+<p>Each links to the evidence that produced it.</p>
+<p><strong>Deletion destroys structure while partially preserving content.</strong> After <code>hermes sessions delete</code>, zero conversation rows remain queryable through SQL. Everything recovered comes from raw bytes in freed pages, as unordered fragments with no row identity. → <code>survival/SURVIVAL.md</code></p>
+<p><strong>Timestamps never survive. 0 of 418, at every measurable threshold.</strong> They are stored as binary floats, so no string exists to carve. An examiner can sometimes recover *what* an agent did and never *when*. For a study named timeline reconstruction, this is the answer. → <code>survival/SENSITIVITY.md</code></p>
+<p><strong>The recovery window closes with continued use.</strong> Roughly 31% of the execution record survives immediate seizure, falling to about 5.6% after the agent keeps working. Seize the machine promptly or lose the evidence. → <code>survival/SURVIVAL.md</code>, recovery window section</p>
+<p><strong>Recoverability is a property of the build, not the software.</strong> <code>secure_delete</code> is 0 on this Windows SQLite 3.45.1 build, so freed pages retain content. The identical version compiled for Debian reports 1 and wipes them. Same version string, opposite forensic outcome. → <code>provenance/</code>, <code>probe_deletion.py</code> output</p>
+<p><strong>Hermes never uses WAL on this configuration.</strong> It refuses to enable write-ahead logging when the linked SQLite carries the known WAL-reset bug, which 3.45.1 does. No <code>-wal</code> or <code>-shm</code> files exist, so WAL frame history is unavailable as evidence. → source at <code>hermes_state.py</code>, <code>is_sqlite_wal_reset_vulnerable()</code></p>
+<p><strong>Standard carving looks in the wrong place.</strong> Freelist walking, which most SQLite carvers implement, recovered zero conversation content. All recovered conversation came from unallocated space inside pages still in use. → <code>carve_freelist.py</code> output</p>
+<p><strong>The agent does ~4.5× more model work than the conversation shows.</strong> 456 API calls against 102 tool calls across the corpus. The excess is auxiliary: session titling, compression, memory review. None appears as a conversation turn. → <code>internal/_corpus_summary.json</code></p>
+<p><strong>Structural and allocation layers are deterministic; content is not.</strong> Identical scenarios write identical file sets at identical sizes, with completely different bytes inside. This extends the prior finding by identifying allocation as a separate deterministic layer. → <code>nondeterminism/NONDETERMINISM.md</code></p>
+<p><strong>The write path is compositional.</strong> Steady state is 3 files per turn (<code>state.db</code>, <code>agent.log</code>, <code>errors.log</code>), plus 2 lock files on session creation, plus 2 more when a memory is written. Memory formation is detectable from filesystem deltas alone. → write-path analysis in <code>groundtruth/</code></p>
+<hr>
+<h2>Repository map</h2>
+<h3>Data produced by the study</h3>
+<table><tr><th>Directory</th><th>Contents</th></tr>
+<tr><td><code>captures/</code></td><td>Raw capture data. One directory per run, one subdirectory per capture point (<code>cap_000_pre</code>, <code>cap_001_turn</code>, …). Each holds a byte-for-byte copy of the entire agent state directory at that moment. 3.4 GB. <code>captures/baseline/clean_state/</code> is the snapshot every run resets to.</td></tr>
+<tr><td><code>groundtruth/</code></td><td>One JSON per run: the exact activity log, every capture manifest with per-file hashes, computed diffs, environment record, pacing record, and verification results. <strong>This is the sealed truth. Phase two must never read it.</strong></td></tr>
+<tr><td><code>evidence/</code></td><td>Phase two input. The final seized state only, with the activity log and capture sequence deliberately withheld, plus the reconstruction outputs.</td></tr>
+<tr><td><code>internal/</code></td><td>Per-run internal execution traces extracted from captured artifacts: tool calls with literal arguments, results, exit codes, reasoning traces, token counts. Plus <code>_corpus_summary.json</code>.</td></tr>
+<tr><td><code>scoring/</code></td><td>Reconstruction scoring: <code>RESULTS.md</code>, <code>results_by_run.csv</code>, <code>results_by_scenario.csv</code>, <code>recovery_distribution.csv</code>, <code>prediction_outcomes.md</code>.</td></tr>
+<tr><td><code>survival/</code></td><td><strong>The main results.</strong> <code>SURVIVAL.md</code> (per artifact class), <code>SENSITIVITY.md</code> (two-sweep parameter analysis), plus per-run JSON and CSVs.</td></tr>
+<tr><td><code>nondeterminism/</code></td><td>Three-layer variation analysis across repeated identical scenarios.</td></tr>
+<tr><td><code>provenance/</code></td><td>Environment records per run, the collection ledger, acquisition test results, and the AI-assistance disclosure log.</td></tr>
+<tr><td><code>logs/</code></td><td>Timestamped logs from every <code>go.ps1</code> invocation.</td></tr>
+<tr><td><code>workdir/</code></td><td>The directory Hermes is launched from. Deliberately empty of personal files.</td></tr>
+</table>
+<h3>Collection tooling</h3>
+<table><tr><th>File</th><th>Role</th></tr>
+<tr><td><code>go.ps1</code></td><td><strong>Single entry point.</strong> Clears stale locks, resumes from the ledger, retries on failure, logs everything. <code>.\go.ps1</code> is the only command needed to collect.</td></tr>
+<tr><td><code>collect.py</code></td><td>Runs plans unattended, resets to the clean snapshot between runs, resumable. Marks a run failed if its canaries did not verify.</td></tr>
+<tr><td><code>harness.py</code></td><td>Runs one scenario. Captures atomically after every turn using hardlinks for unchanged files. Writes the ground truth log. Every activity carries a unique canary so a capture can be verified rather than assumed.</td></tr>
+<tr><td><code>profiles.py</code></td><td>Target profile abstraction. Hermes is verified; Claude Code, Codex, OpenCode and OpenClaw are unverified templates that the harness refuses to collect against without an override.</td></tr>
+<tr><td><code>discover.py</code></td><td>Adds a new target by observation: plants a marker, runs a turn, diffs the filesystem, locates the marker, reads the schema. Never by assumption.</td></tr>
+<tr><td><code>prompt_corpus.py</code></td><td>149 prompts across 12 personas plus pattern-of-interest, encoding-stress and boundary tiers. <strong>Not yet wired into any scenario.</strong></td></tr>
+<tr><td><code>scaffold.ps1</code></td><td>Creates the directory structure.</td></tr>
+</table>
+<h3>Analysis tooling</h3>
+<table><tr><th>File</th><th>Role</th></tr>
+<tr><td><code>survival.py</code></td><td><strong>The main result tool.</strong> Compares pre- and post-deletion databases per artifact class. <code>--sensitivity</code> runs the two-sweep parameter analysis.</td></tr>
+<tr><td><code>extract_internal.py</code></td><td>Parses the agent&#x27;s internal execution trace from captured artifacts.</td></tr>
+<tr><td><code>reconstruct.py</code></td><td>Phase two. Infers schema from the database with no prior knowledge. Five output formats including log2timeline l2tcsv. Refuses any path inside <code>groundtruth/</code>.</td></tr>
+<tr><td><code>score.py</code></td><td>Scores a reconstruction against ground truth. The only tool permitted to read both sides.</td></tr>
+<tr><td><code>analyse.py</code></td><td>Batch: packages evidence, reconstructs, scores, aggregates, checks predictions.</td></tr>
+<tr><td><code>nondeterminism.py</code></td><td>Structural, allocation and content variation across repeated runs.</td></tr>
+<tr><td><code>carve_freelist.py</code></td><td>Recovers deleted content from a captured database: freelist walk plus differential extraction.</td></tr>
+<tr><td><code>probe_deletion.py</code></td><td>Library-level <code>secure_delete</code> behaviour.</td></tr>
+<tr><td><code>probe_real_deletion.py</code></td><td>Two-stage before/after measurement of a real deletion.</td></tr>
+<tr><td><code>acquisition_test.py</code></td><td>Confirms the acquisition method. Already answered: plain byte copy works on live locked files.</td></tr>
+</table>
+<h3>Documents</h3>
+<table><tr><th>File</th><th>Purpose</th></tr>
+<tr><td><code>README.md</code></td><td>This file.</td></tr>
+<tr><td><code>METRICS.md</code></td><td><strong>Read before interpreting any number.</strong> Defines the two measurements, explains why they diverge, states which to prefer.</td></tr>
+<tr><td><code>SEALING.md</code></td><td>Prediction register sealing statement and the split by observation status.</td></tr>
+<tr><td><code>predictions.md</code></td><td>The 27-prediction register as written before collection. Not to be edited.</td></tr>
+<tr><td><code>HANDOFF_BRIEF.md</code></td><td>Complete project state including every known defect.</td></tr>
+<tr><td><code>RUNBOOK.md</code></td><td>Day-to-day operating instructions.</td></tr>
+<tr><td><code>setup_guide.md</code></td><td>Installing and configuring the target from scratch.</td></tr>
+<tr><td><code>hermes_timeline_reconstruction_plan.md</code></td><td>The research plan.</td></tr>
+</table>
+<hr>
+<h2>Which numbers to trust</h2>
+<p>This section exists because several figures were reported before the code producing them was checked. It is deliberately explicit.</p>
+<p><strong>Trust these.</strong> Everything in <code>survival/</code>, the environment findings, the internal execution trace, the write-path decomposition, and the nondeterminism results. All were verified after the defects listed below were fixed.</p>
+<p><strong>Do not trust content recall in <code>scoring/RESULTS.md</code>.</strong> It searches for an activity&#x27;s distinctive words anywhere across all recovered text, including fragments of the agent&#x27;s own 17,000-character system prompt. It reports 1.0 for full deletions where zero rows survive. It is an upper bound on detection, not a measure of recovery. <code>METRICS.md</code> explains this. <strong>Prefer the survival figures wherever they disagree.</strong></p>
+<p><strong>Quote survival percentages with both parameters.</strong> Eligibility threshold and probe length. <code>survival/SENSITIVITY.md</code> gives the reportable ranges. Absolute figures move; the orderings do not.</p>
+<p><strong>One ordering claim is threshold-dependent.</strong> &quot;Nothing remains queryable&quot; holds at probe lengths of 16 characters or more. At 8 and 12 there are 1 to 2 coincidental matches.</p>
+<p><strong>The class-survival table conflates class with length.</strong> <code>agent_text</code> reads 19.8% across all lengths but 54.2% when restricted to artifacts of 32 characters or more. Artifact length appears to be the dominant predictor and class a partial proxy for it. <strong>A length-controlled analysis has not been run and this caveat stands until it is.</strong></p>
+<h3>Defects found and fixed</h3>
+<p>Six, all in analysis code, all producing output that was reported before being checked: a canary regex that truncated four-segment tokens; a content-recall metric matching common words against the system prompt; aware mode silently producing no scores; session contamination counting non-deleted sessions as recovered; a backwards before/after pairing that inverted the <code>delayed_seizure</code> result; and a percentile calculation using <code>int()</code> instead of <code>ceil()</code>, which returned the minimum as the 95th percentile for small samples.</p>
+<p>A seventh was found in the sensitivity analysis itself: the parameter it swept controlled artifact eligibility, not match strictness, so the sweep measured population composition while being presented as a robustness check. Rebuilt as two separate sweeps.</p>
+<hr>
+<h2>Reproducing</h2>
+<p>```powershell</p>
+<p>$py = &quot;$env:LOCALAPPDATA\hermes\hermes-agent\venv\Scripts\python.exe&quot;</p>
+<h1>Collect</h1>
+<p>.\go.ps1</p>
+<h1>Analyse</h1>
+<p>&amp; $py extract_internal.py --all</p>
+<p>&amp; $py analyse.py</p>
+<p>&amp; $py survival.py</p>
+<p>&amp; $py survival.py --sensitivity</p>
+<p>&amp; $py nondeterminism.py</p>
+<p>```</p>
+<p>Full setup from scratch is in <code>setup_guide.md</code>.</p>
+<hr>
+<h2>Limitations</h2>
+<p>Single model, single operating system, single agent. No cross-model or cross-platform data exists, so the assumption that persistence is model-independent is stated but untested.</p>
+<p>The corpus is not longitudinal. Sessions were separated by seconds standing in for hours. Page reuse depends on write history, so deletion findings carry that caveat. Recorded in the pacing block of every ground truth file.</p>
+<p>The evidence boundary is the agent&#x27;s home directory. The agent&#x27;s tool calls reach outside it: <code>search_files</code> returned paths from the study&#x27;s own capture tree and <code>rm</code> deleted a file in the project folder.</p>
+<p>The reset snapshot contained a 200 KB <code>state.db</code> from a test session, so every run resets to a database holding one seed session rather than an empty one. Consistent and reproducible, but it is the starting condition.</p>
+<p>Method is weaker than the prior work in one respect: Gruber &amp; Hilgert captured full disk images and used DFXML, Sleuthkit and <code>idifference2.py</code>, detecting filesystem-level metadata this study does not capture.</p>
+<p>Only one deletion level was tested: deleting a single conversation while the agent remains installed. Deleting the agent entirely, or wiping its directory, is untested.</p>
+<hr>
+<h2>Open items</h2>
+<p><strong>Needs the researcher:</strong></p>
+<p>1. Seal the prediction register with the advisor. Procedure in <code>SEALING.md</code>. Eight of 27 predictions remain genuinely unobserved and carry real pre-registration weight; the rest are post-hoc.</p>
+<p>2. Resolve the scope question with the advisor: focused single-agent study, or a broader model across several self-hosted agents.</p>
+<p>3. Decide the framing. The strongest available claims are the durability measurement, which fills a gap Gruber &amp; Hilgert explicitly name, and the soft-delete versus hard-delete architectural contrast between OpenClaw and Hermes.</p>
+<p>4. Show the <code>pattern_of_interest</code> prompt tier to the advisor before it appears in results.</p>
+<p><strong>Analysis, on data already held:</strong></p>
+<p>5. Length-controlled survival analysis, to establish whether length or class is the mechanism.</p>
+<p>6. Fix or remove content recall from <code>RESULTS.md</code>.</p>
+<p>7. Investigate <code>deletion_route_prune</code>: three runs deleted nothing. Check <code>hermes sessions prune --help</code>.</p>
+<p><strong>Needs new collection:</strong></p>
+<p>8. Undo and retry scenario, run manually. Blocks predictions C2 and C3.</p>
+<p>9. Scripted-versus-interactive validity check. <strong>Until this runs, every finding is a finding about <code>hermes chat -Q -q</code> rather than about Hermes.</strong></p>
+<p>10. More <code>delayed_seizure</code> runs. The 25-point decay figure rests on three.</p>
+<p>11. Phase 1b instrumented capture, to compare against the artifact-derived trace.</p>
+<p><strong>Literature:</strong></p>
+<p>12. LangurTrace (FSI:DI vol 54, art 301987), Studiawan (arXiv:2505.03100) and Murtuza (arXiv:2603.23996) remain unread in full.</p>
+<hr>
+<h2>Prior work</h2>
+<p>Gruber, J. &amp; Hilgert, J-N., &quot;Foundations for Agentic AI Investigations from the Forensic Analysis of OpenClaw,&quot; arXiv:2604.05589. Read in full. Establishes the differential method for agent forensics and proposes a five-plane artifact taxonomy. OpenClaw <strong>soft-deletes</strong>, renaming transcripts with a <code>.deleted.&lt;timestamp&gt;</code> suffix; Hermes <strong>hard-deletes</strong> SQLite rows. That contrast is the strongest positioning available. Their stated limitations name this study&#x27;s contribution directly: they did not assess evidence durability over time, and called for hands-on analysis of additional agentic systems.</p>
+<hr>
+<h2>Disclosure</h2>
+<p>AI assistance was used for literature search, code authoring and drafting throughout. Records are kept in <code>provenance/</code> so an accurate disclosure can be produced at submission.</p></body></html>

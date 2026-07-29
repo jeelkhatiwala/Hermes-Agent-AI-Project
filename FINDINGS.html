@@ -1,0 +1,113 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'><title>FINDINGS</title><style>
+body{font:15px/1.65 -apple-system,Segoe UI,Roboto,sans-serif;max-width:880px;
+margin:2rem auto;padding:0 1.5rem;color:#1a1a1a}
+h1{font-size:1.7rem;border-bottom:2px solid #333;padding-bottom:.4rem}
+h2{font-size:1.2rem;margin-top:2rem;color:#222;border-bottom:1px solid #ddd;padding-bottom:.3rem}
+h3{font-size:1.02rem;margin-top:1.5rem;color:#444}
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.92rem}
+th,td{border:1px solid #ddd;padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:#f6f8fa;font-weight:600}
+tr:nth-child(even){background:#fbfbfb}
+code{background:#f0f0f0;padding:.1rem .3rem;border-radius:3px;font-size:.88em;
+font-family:Consolas,Monaco,monospace}
+blockquote{margin:.5rem 0;padding:.6rem 1rem;background:#f6f8fa;border-left:3px solid #999}
+ul{padding-left:1.4rem}li{margin:.25rem 0}
+hr{border:0;border-top:1px solid #eee;margin:1.6rem 0}
+a{color:#0366d6;text-decoration:none}a:hover{text-decoration:underline}
+</style></head><body><h1>Results</h1>
+<p>Hermes Agent v0.19.0, Windows 11, SQLite 3.45.1, claude-opus-4-8.</p>
+<p>67 runs, 15 scenarios, 0 failures. 22 full deletions scored.</p>
+<hr>
+<h2>1. What survives deleting a conversation</h2>
+<p>Artifact-level, contiguous match ≥16 characters. Adjusted figures reweight</p>
+<p>each class to a common length distribution, because artifact length is itself</p>
+<p>a strong predictor (see §2).</p>
+<table><tr><th>Artifact</th><th>n</th><th>Raw</th><th>Length-adjusted</th></tr>
+<tr><td>exit_code</td><td>15</td><td>100.0%</td><td>100.0%</td></tr>
+<tr><td>tool_output</td><td>18</td><td>50.0%</td><td>80.6%</td></tr>
+<tr><td>call_id</td><td>59</td><td>61.0%</td><td>61.0%</td></tr>
+<tr><td>user_text</td><td>141</td><td>58.9%</td><td>60.5%</td></tr>
+<tr><td>reasoning</td><td>71</td><td>69.0%</td><td>58.9%</td></tr>
+<tr><td>tool_name</td><td>27</td><td>55.6%</td><td>55.6%</td></tr>
+<tr><td>tool_argument</td><td>63</td><td>60.3%</td><td>32.7%</td></tr>
+<tr><td>agent_text</td><td>163</td><td>20.9%</td><td>22.3%</td></tr>
+<tr><td><strong>timestamp</strong></td><td><strong>400</strong></td><td><strong>0.0%</strong></td><td><strong>0.0%</strong></td></tr>
+</table>
+<p>Median across 22 full deletions: <strong>29.3%</strong></p>
+<p><strong>Nothing is queryable. Zero, every class.</strong> All recovery is from freed pages.</p>
+<p><strong>Agent replies survive three times worse than user prompts at equal length.</strong></p>
+<p>22.3% against 60.5% after adjustment, and the gap holds inside every length</p>
+<p>bin: at 64–127 characters, 33.3% against 59.8%; at 128–511, 13.6% against</p>
+<p>66.7%. Mechanism unresolved.</p>
+<h2>2. Length predicts survival, inversely</h2>
+<p>557 artifacts, timestamps excluded.</p>
+<table><tr><th>Length (chars)</th><th>n</th><th>Survives</th></tr>
+<tr><td>0–15</td><td>42</td><td>71.4%</td></tr>
+<tr><td>16–31</td><td>80</td><td>66.2%</td></tr>
+<tr><td>32–63</td><td>130</td><td>53.1%</td></tr>
+<tr><td>64–127</td><td>188</td><td>51.1%</td></tr>
+<tr><td>128–511</td><td>102</td><td>30.4%</td></tr>
+<tr><td>512+</td><td>15</td><td>0.0%</td></tr>
+</table>
+<p>Monotonic, no exceptions. <strong>Shorter artifacts survive better.</strong> A short string</p>
+<p>needs one intact fragment; a long one needs a long contiguous run to survive</p>
+<p>the B-tree rebalance that follows deletion.</p>
+<p>Length accounts for 44% of the apparent differences between artifact classes:</p>
+<p>spread falls from 79.1 points uncontrolled to 44.0 points within length bins.</p>
+<h2>3. Recovery window</h2>
+<table><tr><th>Seizure point</th><th>Survives</th><th>n</th></tr>
+<tr><td>Immediately after deletion</td><td>30.7%</td><td>30</td></tr>
+<tr><td>After continued agent use</td><td>5.6%</td><td>3</td></tr>
+</table>
+<p>Decay: <strong>25.1 percentage points.</strong></p>
+<h2>4. Timestamps</h2>
+<p>0 of 418, every scenario, every threshold. Stored as binary floats, so no string exists to carve.</p>
+<p><strong>What</strong> an agent did is partially recoverable. <strong>When</strong> is not.</p>
+<h2>5. Environment</h2>
+<table><tr><th>Property</th><th>Value</th></tr>
+<tr><td>Journal mode</td><td><code>delete</code> (rollback), never WAL</td></tr>
+<tr><td><code>-wal</code> / <code>-shm</code> files</td><td>none exist</td></tr>
+<tr><td><code>secure_delete</code> (Windows build)</td><td>0 → freed pages retain content</td></tr>
+<tr><td><code>secure_delete</code> (Debian build, same version)</td><td>1 → freed pages wiped</td></tr>
+<tr><td>Deletion</td><td><code>DELETE FROM</code>, no <code>VACUUM</code></td></tr>
+</table>
+<p>Same SQLite version, opposite outcome. Recoverability depends on the build, not the software.</p>
+<h2>6. Write path</h2>
+<table><tr><th>Event</th><th>Files changed</th></tr>
+<tr><td>Turn (steady state)</td><td>3 — <code>state.db</code>, <code>agent.log</code>, <code>errors.log</code></td></tr>
+<tr><td>+ session creation</td><td>+2 lock files</td></tr>
+<tr><td>+ memory write</td><td>+2 (<code>.md</code> and its <code>.lock</code>)</td></tr>
+</table>
+<p>Idle baseline: 0 changes over 30 minutes, 12 samples.</p>
+<p>Memory formation is detectable from file deltas without reading the database.</p>
+<h2>7. Agent internals</h2>
+<table><tr><th>Measure</th><th>Value</th></tr>
+<tr><td>Internal events extracted</td><td>927</td></tr>
+<tr><td>Tool calls</td><td>102 across 8 tools</td></tr>
+<tr><td>API calls (from logs)</td><td>456</td></tr>
+<tr><td>Ratio</td><td>4.5× more model work than the conversation shows</td></tr>
+</table>
+<p>Tools: memory 38, terminal 30, write_file 8, read_file 7, execute_code 6, skill_manage 6, patch 4, search_files 3.</p>
+<p><code>execute_code</code> and <code>skill_manage</code> were never scripted. The agent wrote itself a skill: <code>skills/productivity/csv-column-total/SKILL.md</code>.</p>
+<h2>8. Nondeterminism, 10 identical runs</h2>
+<table><tr><th>Layer</th><th>Result</th></tr>
+<tr><td>Which files written</td><td>identical, Jaccard 1.000</td></tr>
+<tr><td>File sizes</td><td>identical, <code>state.db</code> 204,800 bytes, SD 0</td></tr>
+<tr><td>File contents</td><td>all 10 hashes distinct</td></tr>
+</table>
+<p>Structure and allocation are deterministic. Content is not.</p>
+<h2>9. Standard carving fails</h2>
+<p>Freelist walking, the textbook method, recovered <strong>zero</strong> conversation content. Freed pages held only the system prompt and bundled skills. All recovered conversation came from unallocated space inside pages still in use.</p>
+<hr>
+<h2>How</h2>
+<p>Snapshot the agent&#x27;s state directory, run one scripted turn, snapshot again, attribute the delta. Every turn carries a unique marker so a capture is verified rather than assumed. Reset to a clean snapshot between runs.</p>
+<p>Then delete the session and compare the before and after databases, per artifact, by raw byte search.</p>
+<p>Reconstruction runs blind: it reads only the seized disk state, never the activity log, and is scored against it afterwards.</p>
+<h2>Tools used</h2>
+<p>Hermes v0.19.0 pinned. Anthropic API. Python 3.11.9 with SQLite 3.45.1. Custom harness for capture and differential analysis. No third-party forensic tooling; output is written in log2timeline <code>l2tcsv</code> format for comparability.</p>
+<h2>Caveats</h2>
+<p>Single model, single OS, single agent. Sessions compressed in time, not longitudinal. One deletion route tested (<code>sessions delete</code>); <code>sessions prune</code> deleted nothing in 3 runs and is unexplained. Decay figure rests on 3 runs. Scripted sessions have not yet been validated against interactive ones.</p>
+<p>Absolute percentages move with the match threshold; the orderings do not. Full sweep in <code>survival/SENSITIVITY.md</code>.</p>
+<p>An earlier draft reported that agent reasoning outlives the user&#x27;s own words. That was a length artifact and does not survive adjustment: user text 60.5% against reasoning 58.9%, a difference within noise. Full analysis in <code>survival/LENGTH_SURVIVAL.md</code>.</p>
+<h2>Prior work</h2>
+<p>Gruber &amp; Hilgert (arXiv:2604.05589) analysed OpenClaw, which <strong>soft-deletes</strong> (renames the transcript file). Hermes <strong>hard-deletes</strong> SQLite rows. They state two gaps this fills: they did not assess evidence durability over time, and called for analysis of additional agentic systems.</p></body></html>
