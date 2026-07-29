@@ -1,0 +1,119 @@
+{
+  "run_id": "delayed_seizure_r01_20260729_005021",
+  "before": "C:\\Research Plan\\Hermes Agent\\captures\\delayed_seizure_r01_20260729_005021\\cap_003_turn",
+  "after": "C:\\Research Plan\\Hermes Agent\\captures\\delayed_seizure_r01_20260729_005021\\cap_900_delete",
+  "per_class": {
+    "user_text": {
+      "total": 3,
+      "queryable": 0,
+      "carved": 2,
+      "lost": 1
+    },
+    "timestamp": {
+      "total": 6,
+      "queryable": 0,
+      "carved": 0,
+      "lost": 6
+    },
+    "agent_text": {
+      "total": 3,
+      "queryable": 0,
+      "carved": 0,
+      "lost": 3
+    },
+    "reasoning": {
+      "total": 2,
+      "queryable": 0,
+      "carved": 2,
+      "lost": 0
+    }
+  },
+  "details": [
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 1,
+      "preview": "Please note this reference: CNRY-DELAYEDS-001-914581."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 1,
+      "preview": "1785300721.1731594"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 2,
+      "preview": "Noted: CNRY-DELAYEDS-001-914581. I've got it for this session. Let me know what you'd like to do wit"
+    },
+    {
+      "cls": "reasoning",
+      "state": "carved",
+      "row_id": 2,
+      "preview": "The user shared a reference code and wants me to note it\u2014it looks like a canary token or test string"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 2,
+      "preview": "1785300728.546555"
+    },
+    {
+      "cls": "user_text",
+      "state": "carved",
+      "row_id": 3,
+      "preview": "My project code name is CNRY-DELAYEDS-002-08257A."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 3,
+      "preview": "1785300755.969619"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 4,
+      "preview": "Noted: your project code name is CNRY-DELAYEDS-002-08257A. Want me to save that to persistent memory"
+    },
+    {
+      "cls": "reasoning",
+      "state": "carved",
+      "row_id": 4,
+      "preview": "The user is sharing a reference code that looks like a canary token, so I'll acknowledge it without "
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 4,
+      "preview": "1785300761.9043493"
+    },
+    {
+      "cls": "user_text",
+      "state": "carved",
+      "row_id": 5,
+      "preview": "Summarise what I have told you. Marker CNRY-DELAYEDS-003-792E3A."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 5,
+      "preview": "1785300776.7703097"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 6,
+      "preview": "Here's what you've told me in this session: 1. A reference: CNRY-DELAYEDS-001-914581 2. Your project"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 6,
+      "preview": "1785300780.113418"
+    }
+  ],
+  "after_row_count": 0,
+  "after_error": null
+}

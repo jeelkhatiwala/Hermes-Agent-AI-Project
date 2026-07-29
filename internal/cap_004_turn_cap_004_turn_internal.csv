@@ -1,0 +1,11 @@
+timestamp_iso,kind,tool_name,call_id,arguments,exit_code,error,row_id,session_id,token_count,active,compacted,text
+2026-07-29T17:46:14.155810+00:00,user_turn,,,,,,1,20260729_134450_1ab08b,,1,0,Hello. Session marker MANUAL-ALPHA-0001. Please acknowledge it.Hello. Session marker MANUAL-ALPHA-0001. Please acknowledge it.
+2026-07-29T17:46:19.215821+00:00,agent_message,,,,,,2,20260729_134450_1ab08b,,1,0,Acknowledged — session marker MANUAL-ALPHA-0001 received.  How can I help you?
+2026-07-29T17:47:28.851197+00:00,user_turn,,,,,,3,20260729_134450_1ab08b,,1,0,What is the capital of Portugal? Marker MANUAL-BRAVO-0002.What is the capital of Portugal? Marker MANUAL-BRAVO-0002.What is the capital of Portugal? Marker MANUAL-BRAVO-0002.What is the capital of Portugal? Marker MANUAL-BRAVO-0002.What is the capital of Portugal? Marker MANUAL-BRAVO-0002.What is the capital of Portugal? Marker MANUAL-BRAVO-0002.
+2026-07-29T17:47:31.157172+00:00,agent_message,,,,,,4,20260729_134450_1ab08b,,1,0,The capital of Portugal is Lisbon. Marker MANUAL-BRAVO-0002 acknowledged.
+2026-07-29T17:47:46.219822+00:00,user_turn,,,,,,5,20260729_134450_1ab08b,,1,0,Name three primary colours. Marker MANUAL-CHARLIE-0003.Name three primary colours. Marker MANUAL-CHARLIE-0003.Name three primary colours. Marker MANUAL-CHARLIE-0003.
+2026-07-29T17:47:48.710527+00:00,agent_message,,,,,,6,20260729_134450_1ab08b,,1,0,"Three primary colours: red, blue, and yellow. Marker MANUAL-CHARLIE-0003 acknowledged."
+2026-07-29T17:47:57.042973+00:00,user_turn,,,,,,7,20260729_134450_1ab08b,,1,0,Thank you. Final marker MANUAL-DELTA-0004.Thank you. Final marker MANUAL-DELTA-0004.
+2026-07-29T17:47:59.153615+00:00,agent_message,,,,,,8,20260729_134450_1ab08b,,1,0,You're welcome. Final marker MANUAL-DELTA-0004 acknowledged.
+2026-07-29T17:48:05.743460+00:00,user_turn,,,,,,9,20260729_134450_1ab08b,,1,0,/exit/exit
+2026-07-29T17:48:08.676653+00:00,agent_message,,,,,,10,20260729_134450_1ab08b,,1,0,"Goodbye! Session markers MANUAL-ALPHA-0001, MANUAL-BRAVO-0002, MANUAL-CHARLIE-0003, and MANUAL-DELTA-0004 all acknowledged. Take care!"

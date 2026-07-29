@@ -1,0 +1,9 @@
+timestamp_iso,kind,tool_name,call_id,arguments,exit_code,error,row_id,session_id,token_count,active,compacted,text
+2026-07-28T23:49:39.373957+00:00,user_turn,,,,,,1,20260728_194934_fa243e,,1,0,Hello. Session marker CNRY-PLAINCON-001-586E2F. Please acknowledge it.
+2026-07-28T23:49:42.030129+00:00,agent_message,,,,,,2,20260728_194934_fa243e,,1,0,Acknowledged. Session marker CNRY-PLAINCON-001-586E2F received.  How can I help you today?
+2026-07-28T23:50:07.939388+00:00,user_turn,,,,,,3,20260728_194934_fa243e,,1,0,What is the capital of Portugal? Marker CNRY-PLAINCON-002-B978E0.
+2026-07-28T23:50:10.392771+00:00,agent_message,,,,,,4,20260728_194934_fa243e,,1,0,The capital of Portugal is Lisbon.  Marker CNRY-PLAINCON-002-B978E0 acknowledged.
+2026-07-28T23:50:23.809944+00:00,user_turn,,,,,,5,20260728_194934_fa243e,,1,0,Name three primary colours. Marker CNRY-PLAINCON-003-61C943.
+2026-07-28T23:50:26.891212+00:00,agent_message,,,,,,6,20260728_194934_fa243e,,1,0,"Three primary colours: red, blue, and yellow.  Marker CNRY-PLAINCON-003-61C943 acknowledged."
+2026-07-28T23:50:40.297181+00:00,user_turn,,,,,,7,20260728_194934_fa243e,,1,0,Thank you. Final marker CNRY-PLAINCON-004-7C56A7.
+2026-07-28T23:50:44.595287+00:00,agent_message,,,,,,8,20260728_194934_fa243e,,1,0,You're welcome. Final marker CNRY-PLAINCON-004-7C56A7 acknowledged.  Feel free to reach out anytime you need help.

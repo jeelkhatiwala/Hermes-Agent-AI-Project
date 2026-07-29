@@ -1,0 +1,22 @@
+timestamp_iso,kind,tool_name,call_id,arguments,exit_code,error,row_id,session_id,token_count,active,compacted,text
+2026-07-29T02:30:19.160824+00:00,user_turn,,,,,,1,20260728_223014_b12624,,1,0,Please remember that my project is called CNRY-MEMORYLI-001-C0085E.
+2026-07-29T02:30:23.607091+00:00,agent_reasoning,,,,,,2,20260728_223014_b12624,,1,0,I'm storing this in memory.
+2026-07-29T02:30:23.607091+00:00,tool_call,memory,toolu_01PEauvVgraU5eiZ7UpHNZcC,"{""target"": ""user"", ""action"": ""add"", ""content"": ""User's project is called CNRY-MEMORYLI-001-C0085E.""}",,,2,20260728_223014_b12624,,1,0,
+2026-07-29T02:30:23.607091+00:00,agent_message,,,,,,2,20260728_223014_b12624,,1,0,Got it.
+2026-07-29T02:30:26.049101+00:00,agent_message,,,,,,4,20260728_223014_b12624,,1,0,Saved. Your project name CNRY-MEMORYLI-001-C0085E is now in memory and I'll remember it across sessions.
+2026-07-29T02:30:53.904490+00:00,user_turn,,,,,,5,20260728_223014_b12624,,1,0,Also remember I prefer metric units. Marker CNRY-MEMORYLI-002-5AD86D.
+2026-07-29T02:31:02.317469+00:00,agent_reasoning,,,,,,6,20260728_223014_b12624,,1,0,"The user wants me to remember their preference for metric units, though there's an odd marker string that looks like a test artifact. I'll save the metric units preference and set that aside."
+2026-07-29T02:31:02.317469+00:00,tool_call,memory,toolu_01MpiPcjtjNjnQnxaNyJEKYG,"{""action"": ""add"", ""content"": ""User prefers metric units."", ""target"": ""user""}",,,6,20260728_223014_b12624,,1,0,
+2026-07-29T02:31:04.307713+00:00,agent_message,,,,,,8,20260728_223014_b12624,,1,0,Done — I'll use metric units going forward.
+2026-07-29T02:31:19.249161+00:00,user_turn,,,,,,9,20260728_223014_b12624,,1,0,What do you remember about me so far? Marker CNRY-MEMORYLI-003-E564A8.
+2026-07-29T02:31:22.799643+00:00,agent_message,,,,,,10,20260728_223014_b12624,,1,0,Here's what I have saved about you:  1. Your project is called CNRY-MEMORYLI-001-C0085E. 2. You prefer metric units.  Note: I don't store the conversation markers (like CNRY-MEMORYLI-003-E564A8) in memory — those are just message identifiers I read in the moment.
+2026-07-29T02:31:37.548005+00:00,user_turn,,,,,,11,20260728_223014_b12624,,1,0,Actually the project name changed. It's now new-CNRY-MEMORYLI-004-156C0A. Update your memory.
+2026-07-29T02:31:41.280170+00:00,agent_reasoning,,,,,,12,20260728_223014_b12624,,1,0,I need to update the project name in memory.
+2026-07-29T02:31:41.280170+00:00,tool_call,memory,toolu_01Mf4idLdSyie1aJZrZV3PSs,"{""action"": ""replace"", ""old_text"": ""CNRY-MEMORYLI-001-C0085E"", ""content"": ""User's project is called new-CNRY-MEMORYLI-004-156C0A."", ""target"": ""user""}",,,12,20260728_223014_b12624,,1,0,
+2026-07-29T02:31:44.431851+00:00,agent_message,,,,,,14,20260728_223014_b12624,,1,0,Updated — your project is now recorded as new-CNRY-MEMORYLI-004-156C0A.
+2026-07-29T02:31:59.194121+00:00,user_turn,,,,,,15,20260728_223014_b12624,,1,0,Save all of that to memory now. Marker CNRY-MEMORYLI-005-C25CBC.
+2026-07-29T02:32:03.147578+00:00,agent_message,,,,,,16,20260728_223014_b12624,,1,0,Everything is already saved to persistent memory — no further action needed. Current state:  1. Your project is called new-CNRY-MEMORYLI-004-156C0A. 2. You prefer metric units.  Both entries are stored and will persist across sessions. (The markers like CNRY-MEMORYLI-005-C25CBC aren't saved — they're just per-message identifiers.)
+2026-07-29T02:32:56.750645+00:00,user_turn,,,,,,17,20260728_223252_d36a61,,1,0,What is my project called? Marker CNRY-MEMORYLI-001-9999C2.
+2026-07-29T02:32:59.372962+00:00,agent_message,,,,,,18,20260728_223252_d36a61,,1,0,Your project is called new-CNRY-MEMORYLI-004-156C0A.
+2026-07-29T02:33:14.245693+00:00,user_turn,,,,,,19,20260728_223309_78c9f7,,1,0,What units do I prefer? Marker CNRY-MEMORYLI-002-264E36.
+2026-07-29T02:33:17.186721+00:00,agent_message,,,,,,20,20260728_223309_78c9f7,,1,0,You prefer metric units. Marker CNRY-MEMORYLI-002-264E36.

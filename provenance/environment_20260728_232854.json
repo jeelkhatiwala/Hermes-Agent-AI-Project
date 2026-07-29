@@ -1,0 +1,14 @@
+{
+  "captured_utc": "2026-07-29T03:28:55.068572+00:00",
+  "local_time": "2026-07-28T23:28:55.068572",
+  "tz_offset": -14400.0,
+  "platform": "win32",
+  "python": "3.11.9",
+  "python_executable": "C:\\Users\\cyfij\\AppData\\Local\\hermes\\hermes-agent\\venv\\Scripts\\python.exe",
+  "sqlite_version": "3.45.1",
+  "sqlite_source_id": "2024-01-30 16:01:20 e876e51a0ed5c5b3126f52e532044363a014bc594cfefa87ffb5b82257cc467a",
+  "sqlite_secure_delete_default": 0,
+  "sqlite_wal_reset_vulnerable": true,
+  "hermes_home": "C:\\Users\\cyfij\\AppData\\Local\\hermes",
+  "hermes_version_stdout": "Hermes Agent v0.19.0 (2026.7.20) \u00b7 upstream 533d633a \u00b7 local aff48958 (+1 carried commit)\nInstall directory: C:\\Users\\cyfij\\AppData\\Local\\hermes\\hermes-agent\nInstall method: git\nPython: 3.11.9\nOpenAI SDK: 2.24.0"
+}

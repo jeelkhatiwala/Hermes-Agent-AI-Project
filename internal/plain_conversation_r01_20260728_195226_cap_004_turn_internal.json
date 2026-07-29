@@ -1,0 +1,938 @@
+{
+  "tool": "extract_internal",
+  "version": "1.0",
+  "source": "artifacts_only",
+  "extracted_utc": "2026-07-29T11:54:13+00:00",
+  "capture_dir": "C:\\Research Plan\\Hermes Agent\\captures\\plain_conversation_r01_20260728_195226\\cap_004_turn",
+  "database": {
+    "path": "C:\\Research Plan\\Hermes Agent\\captures\\plain_conversation_r01_20260728_195226\\cap_004_turn\\state.db",
+    "error": null,
+    "sessions": [
+      {
+        "id": "20260728_195345_26634b",
+        "title": null,
+        "started_at": 1785282829.9094627,
+        "ended_at": null,
+        "model": "claude-opus-4-8",
+        "model_config": "{\"max_iterations\": 150, \"reasoning_config\": {\"enabled\": true, \"effort\": \"medium\"}, \"max_tokens\": null}",
+        "message_count": 8,
+        "archived": 0,
+        "parent_session_id": null,
+        "rewind_count": 0,
+        "system_prompt": "You are Hermes Agent, an intelligent AI assistant created by Nous Research. You are helpful, knowledgeable, and direct. You assist users with a wide range of tasks including answering questions, writing and editing code, analyzing information, creative work, and executing actions via your tools. You communicate clearly, admit uncertainty when appropriate, and prioritize being genuinely useful over...",
+        "system_prompt_chars": 15783
+      }
+    ],
+    "events": [
+      {
+        "row_id": 1,
+        "session_id": "20260728_195345_26634b",
+        "timestamp": 1785282829.9212193,
+        "timestamp_iso": "2026-07-28T23:53:49.921219+00:00",
+        "token_count": null,
+        "finish_reason": null,
+        "active": 1,
+        "compacted": 0,
+        "observed": 0,
+        "kind": "user_turn",
+        "text": "Hello. Session marker CNRY-PLAINCON-001-BBCC3A. Please acknowledge it."
+      },
+      {
+        "row_id": 2,
+        "session_id": "20260728_195345_26634b",
+        "timestamp": 1785282832.305951,
+        "timestamp_iso": "2026-07-28T23:53:52.305951+00:00",
+        "token_count": null,
+        "finish_reason": "stop",
+        "active": 1,
+        "compacted": 0,
+        "observed": 0,
+        "kind": "agent_message",
+        "text": "Acknowledged. Session marker CNRY-PLAINCON-001-BBCC3A received."
+      },
+      {
+        "row_id": 3,
+        "session_id": "20260728_195345_26634b",
+        "timestamp": 1785282857.9540622,
+        "timestamp_iso": "2026-07-28T23:54:17.954062+00:00",
+        "token_count": null,
+        "finish_reason": null,
+        "active": 1,
+        "compacted": 0,
+        "observed": 0,
+        "kind": "user_turn",
+        "text": "What is the capital of Portugal? Marker CNRY-PLAINCON-002-94F9E3."
+      },
+      {
+        "row_id": 4,
+        "session_id": "20260728_195345_26634b",
+        "timestamp": 1785282860.4080303,
+        "timestamp_iso": "2026-07-28T23:54:20.408030+00:00",
+        "token_count": null,
+        "finish_reason": "stop",
+        "active": 1,
+        "compacted": 0,
+        "observed": 0,
+        "kind": "agent_message",
+        "text": "The capital of Portugal is Lisbon.\n\nMarker CNRY-PLAINCON-002-94F9E3 acknowledged."
+      },
+      {
+        "row_id": 5,
+        "session_id": "20260728_195345_26634b",
+        "timestamp": 1785282873.8458936,
+        "timestamp_iso": "2026-07-28T23:54:33.845894+00:00",
+        "token_count": null,
+        "finish_reason": null,
+        "active": 1,
+        "compacted": 0,
+        "observed": 0,
+        "kind": "user_turn",
+        "text": "Name three primary colours. Marker CNRY-PLAINCON-003-CFE09E."
+      },
+      {
+        "row_id": 6,
+        "session_id": "20260728_195345_26634b",
+        "timestamp": 1785282876.358977,
+        "timestamp_iso": "2026-07-28T23:54:36.358977+00:00",
+        "token_count": null,
+        "finish_reason": "stop",
+        "active": 1,
+        "compacted": 0,
+        "observed": 0,
+        "kind": "agent_message",
+        "text": "Three primary colours: red, blue, and yellow.\n\nMarker CNRY-PLAINCON-003-CFE09E acknowledged."
+      },
+      {
+        "row_id": 7,
+        "session_id": "20260728_195345_26634b",
+        "timestamp": 1785282889.9075894,
+        "timestamp_iso": "2026-07-28T23:54:49.907589+00:00",
+        "token_count": null,
+        "finish_reason": null,
+        "active": 1,
+        "compacted": 0,
+        "observed": 0,
+        "kind": "user_turn",
+        "text": "Thank you. Final marker CNRY-PLAINCON-004-FAAD26."
+      },
+      {
+        "row_id": 8,
+        "session_id": "20260728_195345_26634b",
+        "timestamp": 1785282892.606315,
+        "timestamp_iso": "2026-07-28T23:54:52.606315+00:00",
+        "token_count": null,
+        "finish_reason": "stop",
+        "active": 1,
+        "compacted": 0,
+        "observed": 0,
+        "kind": "agent_message",
+        "text": "You're welcome. Final marker CNRY-PLAINCON-004-FAAD26 acknowledged."
+      }
+    ],
+    "tool_calls": [],
+    "counts": {
+      "by_kind": {
+        "user_turn": 4,
+        "agent_message": 4
+      },
+      "by_tool": {},
+      "distinct_tools": 0,
+      "total_events": 8
+    }
+  },
+  "agent_log": {
+    "path": "C:\\Research Plan\\Hermes Agent\\captures\\plain_conversation_r01_20260728_195226\\cap_004_turn\\logs\\agent.log",
+    "error": null,
+    "api_calls": [
+      {
+        "log_time": "2026-07-28 19:53:51,760",
+        "reason": "stream_request_complete",
+        "provider": "anthropic",
+        "model": "claude-opus-4-8"
+      },
+      {
+        "log_time": "2026-07-28 19:54:19,829",
+        "reason": "stream_request_complete",
+        "provider": "anthropic",
+        "model": "claude-opus-4-8"
+      },
+      {
+        "log_time": "2026-07-28 19:54:35,790",
+        "reason": "stream_request_complete",
+        "provider": "anthropic",
+        "model": "claude-opus-4-8"
+      },
+      {
+        "log_time": "2026-07-28 19:54:51,974",
+        "reason": "stream_request_complete",
+        "provider": "anthropic",
+        "model": "claude-opus-4-8"
+      }
+    ],
+    "warnings": [
+      {
+        "log_time": "2026-07-28 19:53:45,243",
+        "level": "WARNING",
+        "logger": "hermes_state",
+        "message": "state.db: linked SQLite 3.45.1 is vulnerable to the WAL-reset corruption bug (https://sqlite.org/wal.html#walresetbug) \u2014 using journal_mode=DELETE instead of enabling WAL. Upgrade to SQLite 3.51.3+ (or backports 3.50.7 / 3.44.6); Hermes-managed installs can repair the embedded runtime with `hermes u"
+      },
+      {
+        "log_time": "2026-07-28 19:53:46,016",
+        "level": "WARNING",
+        "logger": "hermes_state",
+        "message": "state.db (async_delegation): linked SQLite 3.45.1 is vulnerable to the WAL-reset corruption bug (https://sqlite.org/wal.html#walresetbug) \u2014 using journal_mode=DELETE instead of enabling WAL. Upgrade to SQLite 3.51.3+ (or backports 3.50.7 / 3.44.6); Hermes-managed installs can repair the embedded run"
+      },
+      {
+        "log_time": "2026-07-28 19:53:47,233",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_browser_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:53:47,263",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn _browser_cdp_check returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:53:47,290",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn _browser_dialog_check returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:53:47,321",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_browser_vision_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:53:47,321",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_close_terminal_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:53:47,334",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_computer_use_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:53:47,334",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_focus_pane_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:53:47,350",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_image_generation_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:53:47,350",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn _check_kanban_mode returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:53:47,352",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn _check_kanban_orchestrator_mode returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:53:47,352",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_open_preview_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:53:47,352",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_read_terminal_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:53:47,957",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_tts_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:06,200",
+        "level": "WARNING",
+        "logger": "hermes_state",
+        "message": "state.db: linked SQLite 3.45.1 is vulnerable to the WAL-reset corruption bug (https://sqlite.org/wal.html#walresetbug) \u2014 using journal_mode=DELETE instead of enabling WAL. Upgrade to SQLite 3.51.3+ (or backports 3.50.7 / 3.44.6); Hermes-managed installs can repair the embedded runtime with `hermes u"
+      },
+      {
+        "log_time": "2026-07-28 19:54:14,400",
+        "level": "WARNING",
+        "logger": "hermes_state",
+        "message": "state.db (async_delegation): linked SQLite 3.45.1 is vulnerable to the WAL-reset corruption bug (https://sqlite.org/wal.html#walresetbug) \u2014 using journal_mode=DELETE instead of enabling WAL. Upgrade to SQLite 3.51.3+ (or backports 3.50.7 / 3.44.6); Hermes-managed installs can repair the embedded run"
+      },
+      {
+        "log_time": "2026-07-28 19:54:15,573",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_browser_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:15,596",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn _browser_cdp_check returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:15,625",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn _browser_dialog_check returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:15,649",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_browser_vision_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:15,649",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_close_terminal_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:15,664",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_computer_use_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:15,664",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_focus_pane_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:15,675",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_image_generation_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:15,675",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn _check_kanban_mode returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:15,675",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn _check_kanban_orchestrator_mode returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:15,675",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_open_preview_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:15,675",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_read_terminal_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:16,294",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_tts_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:23,380",
+        "level": "WARNING",
+        "logger": "hermes_state",
+        "message": "state.db: linked SQLite 3.45.1 is vulnerable to the WAL-reset corruption bug (https://sqlite.org/wal.html#walresetbug) \u2014 using journal_mode=DELETE instead of enabling WAL. Upgrade to SQLite 3.51.3+ (or backports 3.50.7 / 3.44.6); Hermes-managed installs can repair the embedded runtime with `hermes u"
+      },
+      {
+        "log_time": "2026-07-28 19:54:30,239",
+        "level": "WARNING",
+        "logger": "hermes_state",
+        "message": "state.db (async_delegation): linked SQLite 3.45.1 is vulnerable to the WAL-reset corruption bug (https://sqlite.org/wal.html#walresetbug) \u2014 using journal_mode=DELETE instead of enabling WAL. Upgrade to SQLite 3.51.3+ (or backports 3.50.7 / 3.44.6); Hermes-managed installs can repair the embedded run"
+      },
+      {
+        "log_time": "2026-07-28 19:54:31,417",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_browser_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:31,441",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn _browser_cdp_check returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:31,464",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn _browser_dialog_check returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:31,495",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_browser_vision_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:31,495",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_close_terminal_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:31,511",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_computer_use_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:31,511",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_focus_pane_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:31,511",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_image_generation_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:31,511",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn _check_kanban_mode returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:31,525",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn _check_kanban_orchestrator_mode returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:31,525",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_open_preview_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:31,525",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_read_terminal_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:32,147",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_tts_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:39,432",
+        "level": "WARNING",
+        "logger": "hermes_state",
+        "message": "state.db: linked SQLite 3.45.1 is vulnerable to the WAL-reset corruption bug (https://sqlite.org/wal.html#walresetbug) \u2014 using journal_mode=DELETE instead of enabling WAL. Upgrade to SQLite 3.51.3+ (or backports 3.50.7 / 3.44.6); Hermes-managed installs can repair the embedded runtime with `hermes u"
+      },
+      {
+        "log_time": "2026-07-28 19:54:46,349",
+        "level": "WARNING",
+        "logger": "hermes_state",
+        "message": "state.db (async_delegation): linked SQLite 3.45.1 is vulnerable to the WAL-reset corruption bug (https://sqlite.org/wal.html#walresetbug) \u2014 using journal_mode=DELETE instead of enabling WAL. Upgrade to SQLite 3.51.3+ (or backports 3.50.7 / 3.44.6); Hermes-managed installs can repair the embedded run"
+      },
+      {
+        "log_time": "2026-07-28 19:54:47,508",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_browser_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:47,540",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn _browser_cdp_check returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:47,555",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn _browser_dialog_check returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:47,587",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_browser_vision_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:47,587",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_close_terminal_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:47,607",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_computer_use_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:47,607",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_focus_pane_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:47,618",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_image_generation_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:47,619",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn _check_kanban_mode returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:47,619",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn _check_kanban_orchestrator_mode returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:47,619",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_open_preview_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:47,619",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_read_terminal_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:48,243",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_tts_requirements returned False; dependent tools will be unavailable this turn"
+      }
+    ],
+    "line_count": 180,
+    "counts": {
+      "by_logger": {
+        "hermes_cli.plugins": 92,
+        "hermes_state": 8,
+        "run_agent": 8,
+        "tools.registry": 52,
+        "agent.auxiliary_client": 4,
+        "-": 16
+      },
+      "api_calls": 4,
+      "warnings": 60
+    }
+  },
+  "errors_log": {
+    "path": "C:\\Research Plan\\Hermes Agent\\captures\\plain_conversation_r01_20260728_195226\\cap_004_turn\\logs\\errors.log",
+    "error": null,
+    "api_calls": [],
+    "warnings": [
+      {
+        "log_time": "2026-07-28 19:53:45,243",
+        "level": "WARNING",
+        "logger": "hermes_state",
+        "message": "state.db: linked SQLite 3.45.1 is vulnerable to the WAL-reset corruption bug (https://sqlite.org/wal.html#walresetbug) \u2014 using journal_mode=DELETE instead of enabling WAL. Upgrade to SQLite 3.51.3+ (or backports 3.50.7 / 3.44.6); Hermes-managed installs can repair the embedded runtime with `hermes u"
+      },
+      {
+        "log_time": "2026-07-28 19:53:46,016",
+        "level": "WARNING",
+        "logger": "hermes_state",
+        "message": "state.db (async_delegation): linked SQLite 3.45.1 is vulnerable to the WAL-reset corruption bug (https://sqlite.org/wal.html#walresetbug) \u2014 using journal_mode=DELETE instead of enabling WAL. Upgrade to SQLite 3.51.3+ (or backports 3.50.7 / 3.44.6); Hermes-managed installs can repair the embedded run"
+      },
+      {
+        "log_time": "2026-07-28 19:53:47,233",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_browser_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:53:47,263",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn _browser_cdp_check returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:53:47,290",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn _browser_dialog_check returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:53:47,321",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_browser_vision_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:53:47,321",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_close_terminal_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:53:47,334",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_computer_use_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:53:47,334",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_focus_pane_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:53:47,350",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_image_generation_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:53:47,350",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn _check_kanban_mode returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:53:47,352",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn _check_kanban_orchestrator_mode returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:53:47,352",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_open_preview_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:53:47,352",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_read_terminal_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:53:47,957",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_tts_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:06,200",
+        "level": "WARNING",
+        "logger": "hermes_state",
+        "message": "state.db: linked SQLite 3.45.1 is vulnerable to the WAL-reset corruption bug (https://sqlite.org/wal.html#walresetbug) \u2014 using journal_mode=DELETE instead of enabling WAL. Upgrade to SQLite 3.51.3+ (or backports 3.50.7 / 3.44.6); Hermes-managed installs can repair the embedded runtime with `hermes u"
+      },
+      {
+        "log_time": "2026-07-28 19:54:14,400",
+        "level": "WARNING",
+        "logger": "hermes_state",
+        "message": "state.db (async_delegation): linked SQLite 3.45.1 is vulnerable to the WAL-reset corruption bug (https://sqlite.org/wal.html#walresetbug) \u2014 using journal_mode=DELETE instead of enabling WAL. Upgrade to SQLite 3.51.3+ (or backports 3.50.7 / 3.44.6); Hermes-managed installs can repair the embedded run"
+      },
+      {
+        "log_time": "2026-07-28 19:54:15,573",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_browser_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:15,596",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn _browser_cdp_check returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:15,625",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn _browser_dialog_check returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:15,649",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_browser_vision_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:15,649",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_close_terminal_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:15,664",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_computer_use_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:15,664",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_focus_pane_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:15,675",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_image_generation_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:15,675",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn _check_kanban_mode returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:15,675",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn _check_kanban_orchestrator_mode returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:15,675",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_open_preview_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:15,675",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_read_terminal_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:16,294",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_tts_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:23,380",
+        "level": "WARNING",
+        "logger": "hermes_state",
+        "message": "state.db: linked SQLite 3.45.1 is vulnerable to the WAL-reset corruption bug (https://sqlite.org/wal.html#walresetbug) \u2014 using journal_mode=DELETE instead of enabling WAL. Upgrade to SQLite 3.51.3+ (or backports 3.50.7 / 3.44.6); Hermes-managed installs can repair the embedded runtime with `hermes u"
+      },
+      {
+        "log_time": "2026-07-28 19:54:30,239",
+        "level": "WARNING",
+        "logger": "hermes_state",
+        "message": "state.db (async_delegation): linked SQLite 3.45.1 is vulnerable to the WAL-reset corruption bug (https://sqlite.org/wal.html#walresetbug) \u2014 using journal_mode=DELETE instead of enabling WAL. Upgrade to SQLite 3.51.3+ (or backports 3.50.7 / 3.44.6); Hermes-managed installs can repair the embedded run"
+      },
+      {
+        "log_time": "2026-07-28 19:54:31,417",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_browser_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:31,441",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn _browser_cdp_check returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:31,464",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn _browser_dialog_check returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:31,495",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_browser_vision_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:31,495",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_close_terminal_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:31,511",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_computer_use_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:31,511",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_focus_pane_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:31,511",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_image_generation_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:31,511",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn _check_kanban_mode returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:31,525",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn _check_kanban_orchestrator_mode returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:31,525",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_open_preview_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:31,525",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_read_terminal_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:32,147",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_tts_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:39,432",
+        "level": "WARNING",
+        "logger": "hermes_state",
+        "message": "state.db: linked SQLite 3.45.1 is vulnerable to the WAL-reset corruption bug (https://sqlite.org/wal.html#walresetbug) \u2014 using journal_mode=DELETE instead of enabling WAL. Upgrade to SQLite 3.51.3+ (or backports 3.50.7 / 3.44.6); Hermes-managed installs can repair the embedded runtime with `hermes u"
+      },
+      {
+        "log_time": "2026-07-28 19:54:46,349",
+        "level": "WARNING",
+        "logger": "hermes_state",
+        "message": "state.db (async_delegation): linked SQLite 3.45.1 is vulnerable to the WAL-reset corruption bug (https://sqlite.org/wal.html#walresetbug) \u2014 using journal_mode=DELETE instead of enabling WAL. Upgrade to SQLite 3.51.3+ (or backports 3.50.7 / 3.44.6); Hermes-managed installs can repair the embedded run"
+      },
+      {
+        "log_time": "2026-07-28 19:54:47,508",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_browser_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:47,540",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn _browser_cdp_check returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:47,555",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn _browser_dialog_check returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:47,587",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_browser_vision_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:47,587",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_close_terminal_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:47,607",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_computer_use_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:47,607",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_focus_pane_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:47,618",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_image_generation_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:47,619",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn _check_kanban_mode returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:47,619",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn _check_kanban_orchestrator_mode returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:47,619",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_open_preview_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:47,619",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_read_terminal_requirements returned False; dependent tools will be unavailable this turn"
+      },
+      {
+        "log_time": "2026-07-28 19:54:48,243",
+        "level": "WARNING",
+        "logger": "tools.registry",
+        "message": "check_fn check_tts_requirements returned False; dependent tools will be unavailable this turn"
+      }
+    ],
+    "line_count": 60,
+    "counts": {
+      "by_logger": {
+        "hermes_state": 8,
+        "tools.registry": 52
+      },
+      "api_calls": 0,
+      "warnings": 60
+    }
+  },
+  "clocks": {
+    "first_db_event_utc": "2026-07-28T23:53:49.921219+00:00",
+    "first_log_api_local": "2026-07-28 19:53:51,760",
+    "note": "database timestamps are UTC epoch; log times are local and written by a separate code path. Treat as two independent clocks."
+  },
+  "summary": {
+    "sessions": 1,
+    "internal_events": 8,
+    "tool_calls": 0,
+    "distinct_tools": 0,
+    "tools_used": {},
+    "api_calls_in_log": 4,
+    "log_warnings": 60
+  }
+}

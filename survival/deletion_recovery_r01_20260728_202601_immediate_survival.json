@@ -1,0 +1,191 @@
+{
+  "run_id": "deletion_recovery_r01_20260728_202601",
+  "before": "C:\\Research Plan\\Hermes Agent\\captures\\deletion_recovery_r01_20260728_202601\\cap_003_turn",
+  "after": "C:\\Research Plan\\Hermes Agent\\captures\\deletion_recovery_r01_20260728_202601\\cap_900_delete",
+  "per_class": {
+    "user_text": {
+      "total": 3,
+      "queryable": 0,
+      "carved": 1,
+      "lost": 2
+    },
+    "timestamp": {
+      "total": 10,
+      "queryable": 0,
+      "carved": 0,
+      "lost": 10
+    },
+    "reasoning": {
+      "total": 3,
+      "queryable": 0,
+      "carved": 2,
+      "lost": 1
+    },
+    "call_id": {
+      "total": 2,
+      "queryable": 0,
+      "carved": 1,
+      "lost": 1
+    },
+    "tool_argument": {
+      "total": 2,
+      "queryable": 0,
+      "carved": 1,
+      "lost": 1
+    },
+    "agent_text": {
+      "total": 4,
+      "queryable": 0,
+      "carved": 1,
+      "lost": 3
+    }
+  },
+  "details": [
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 1,
+      "preview": "Please remember this reference number: CNRY-DELETION-001-D87FDD."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 1,
+      "preview": "1785284844.3584652"
+    },
+    {
+      "cls": "reasoning",
+      "state": "lost",
+      "row_id": 2,
+      "preview": "The user is asking me to save a reference number to memory, which is a straightforward request I sho"
+    },
+    {
+      "cls": "call_id",
+      "state": "lost",
+      "row_id": 2,
+      "preview": "toolu_01G2qPeWsMEj1wFZUGb6YoVh"
+    },
+    {
+      "cls": "tool_argument",
+      "state": "lost",
+      "row_id": 2,
+      "preview": "Reference number to remember: CNRY-DELETION-001-D87FDD"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 2,
+      "preview": "1785284849.7654376"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 3,
+      "preview": "1785284849.7949855"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 4,
+      "preview": "Saved. Reference number CNRY-DELETION-001-D87FDD is now in my persistent memory and will carry acros"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 4,
+      "preview": "1785284852.5440254"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 5,
+      "preview": "My project code name is CNRY-DELETION-002-AD4AEA. Acknowledge it."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 5,
+      "preview": "1785284879.900409"
+    },
+    {
+      "cls": "agent_text",
+      "state": "carved",
+      "row_id": 6,
+      "preview": "Acknowledged. Your project code name is CNRY-DELETION-002-AD4AEA. I've noted it."
+    },
+    {
+      "cls": "reasoning",
+      "state": "carved",
+      "row_id": 6,
+      "preview": "I'm noting this project code name as an important reference to keep track of."
+    },
+    {
+      "cls": "call_id",
+      "state": "carved",
+      "row_id": 6,
+      "preview": "toolu_015QeYt1f1freW4jeTZKe1yx"
+    },
+    {
+      "cls": "tool_argument",
+      "state": "carved",
+      "row_id": 6,
+      "preview": "Project code name: CNRY-DELETION-002-AD4AEA"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 6,
+      "preview": "1785284884.3906243"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 7,
+      "preview": "1785284884.42357"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 8,
+      "preview": "Both are now stored: - Reference number: CNRY-DELETION-001-D87FDD - Project code name: CNRY-DELETION"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 8,
+      "preview": "1785284886.7503886"
+    },
+    {
+      "cls": "user_text",
+      "state": "carved",
+      "row_id": 9,
+      "preview": "Summarise what I have told you so far. Marker CNRY-DELETION-003-443A70."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 9,
+      "preview": "1785284901.3544748"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 10,
+      "preview": "Here's a summary of what you've told me so far: 1. A reference number to remember: CNRY-DELETION-001"
+    },
+    {
+      "cls": "reasoning",
+      "state": "carved",
+      "row_id": 10,
+      "preview": "I'm reviewing what's been shared with me so far."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 10,
+      "preview": "1785284905.413196"
+    }
+  ],
+  "after_row_count": 0,
+  "after_error": null
+}

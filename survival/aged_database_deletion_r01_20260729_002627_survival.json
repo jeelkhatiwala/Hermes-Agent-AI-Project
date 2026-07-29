@@ -1,0 +1,317 @@
+{
+  "run_id": "aged_database_deletion_r01_20260729_002627",
+  "before": "C:\\Research Plan\\Hermes Agent\\captures\\aged_database_deletion_r01_20260729_002627\\cap_00a_prefill",
+  "after": "C:\\Research Plan\\Hermes Agent\\captures\\aged_database_deletion_r01_20260729_002627\\cap_900_delete",
+  "per_class": {
+    "user_text": {
+      "total": 12,
+      "queryable": 12,
+      "carved": 0,
+      "lost": 0
+    },
+    "timestamp": {
+      "total": 24,
+      "queryable": 0,
+      "carved": 0,
+      "lost": 24
+    },
+    "agent_text": {
+      "total": 12,
+      "queryable": 12,
+      "carved": 0,
+      "lost": 0
+    }
+  },
+  "details": [
+    {
+      "cls": "user_text",
+      "state": "queryable",
+      "row_id": 1,
+      "preview": "Filler session 1. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 1,
+      "preview": "1785299287.0824027"
+    },
+    {
+      "cls": "agent_text",
+      "state": "queryable",
+      "row_id": 2,
+      "preview": "Ready when you are."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 2,
+      "preview": "1785299299.2812648"
+    },
+    {
+      "cls": "user_text",
+      "state": "queryable",
+      "row_id": 3,
+      "preview": "Filler session 2. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 3,
+      "preview": "1785299319.0974927"
+    },
+    {
+      "cls": "agent_text",
+      "state": "queryable",
+      "row_id": 4,
+      "preview": "Ready when you are."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 4,
+      "preview": "1785299321.2466438"
+    },
+    {
+      "cls": "user_text",
+      "state": "queryable",
+      "row_id": 5,
+      "preview": "Filler session 3. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 5,
+      "preview": "1785299334.9037573"
+    },
+    {
+      "cls": "agent_text",
+      "state": "queryable",
+      "row_id": 6,
+      "preview": "Done \u2014 filler session 3 acknowledged."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 6,
+      "preview": "1785299337.3119423"
+    },
+    {
+      "cls": "user_text",
+      "state": "queryable",
+      "row_id": 7,
+      "preview": "Filler session 4. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 7,
+      "preview": "1785299350.9638171"
+    },
+    {
+      "cls": "agent_text",
+      "state": "queryable",
+      "row_id": 8,
+      "preview": "Ready when you are \u2014 what's the task?"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 8,
+      "preview": "1785299353.131728"
+    },
+    {
+      "cls": "user_text",
+      "state": "queryable",
+      "row_id": 9,
+      "preview": "Filler session 5. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 9,
+      "preview": "1785299366.6505766"
+    },
+    {
+      "cls": "agent_text",
+      "state": "queryable",
+      "row_id": 10,
+      "preview": "Done \u2014 filler session 5 acknowledged."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 10,
+      "preview": "1785299368.848229"
+    },
+    {
+      "cls": "user_text",
+      "state": "queryable",
+      "row_id": 11,
+      "preview": "Filler session 6. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 11,
+      "preview": "1785299382.351185"
+    },
+    {
+      "cls": "agent_text",
+      "state": "queryable",
+      "row_id": 12,
+      "preview": "Filler session 6 acknowledged \u2014 ready when you are."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 12,
+      "preview": "1785299385.6609318"
+    },
+    {
+      "cls": "user_text",
+      "state": "queryable",
+      "row_id": 13,
+      "preview": "Filler session 7. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 13,
+      "preview": "1785299399.5512617"
+    },
+    {
+      "cls": "agent_text",
+      "state": "queryable",
+      "row_id": 14,
+      "preview": "Understood, filler session 7 noted."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 14,
+      "preview": "1785299401.71749"
+    },
+    {
+      "cls": "user_text",
+      "state": "queryable",
+      "row_id": 15,
+      "preview": "Filler session 8. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 15,
+      "preview": "1785299415.2973032"
+    },
+    {
+      "cls": "agent_text",
+      "state": "queryable",
+      "row_id": 16,
+      "preview": "Done \u2014 filler session 8 acknowledged."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 16,
+      "preview": "1785299417.4873056"
+    },
+    {
+      "cls": "user_text",
+      "state": "queryable",
+      "row_id": 17,
+      "preview": "Filler session 9. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 17,
+      "preview": "1785299431.0380275"
+    },
+    {
+      "cls": "agent_text",
+      "state": "queryable",
+      "row_id": 18,
+      "preview": "Filler session 9 acknowledged \u2014 ready when you are."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 18,
+      "preview": "1785299433.1246865"
+    },
+    {
+      "cls": "user_text",
+      "state": "queryable",
+      "row_id": 19,
+      "preview": "Filler session 10. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 19,
+      "preview": "1785299446.7557478"
+    },
+    {
+      "cls": "agent_text",
+      "state": "queryable",
+      "row_id": 20,
+      "preview": "Done \u2014 filler session 10 acknowledged."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 20,
+      "preview": "1785299448.9688454"
+    },
+    {
+      "cls": "user_text",
+      "state": "queryable",
+      "row_id": 21,
+      "preview": "Filler session 11. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 21,
+      "preview": "1785299462.7055502"
+    },
+    {
+      "cls": "agent_text",
+      "state": "queryable",
+      "row_id": 22,
+      "preview": "Done \u2014 filler session 11 acknowledged."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 22,
+      "preview": "1785299465.3599007"
+    },
+    {
+      "cls": "user_text",
+      "state": "queryable",
+      "row_id": 23,
+      "preview": "Filler session 12. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 23,
+      "preview": "1785299478.9597266"
+    },
+    {
+      "cls": "agent_text",
+      "state": "queryable",
+      "row_id": 24,
+      "preview": "Done \u2014 filler session 12 acknowledged."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 24,
+      "preview": "1785299481.2317564"
+    }
+  ],
+  "after_row_count": 24,
+  "after_error": null
+}

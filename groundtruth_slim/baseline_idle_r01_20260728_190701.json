@@ -1,0 +1,499 @@
+{
+ "run_id": "baseline_idle_r01_20260728_190701",
+ "scenario": "baseline_idle",
+ "description": "No activity. Establishes the noise floor. Anything that changes here is not attributable to any activity and is subtracted before attribution.",
+ "repetition": 1,
+ "started_utc": "2026-07-28T23:07:01.275234+00:00",
+ "environment": {
+  "captured_utc": "2026-07-28T23:07:02.247882+00:00",
+  "local_time": "2026-07-28T19:07:02.247882",
+  "tz_offset": -14400.0,
+  "platform": "win32",
+  "python": "3.11.9",
+  "python_executable": "C:\\Users\\cyfij\\AppData\\Local\\hermes\\hermes-agent\\venv\\Scripts\\python.exe",
+  "sqlite_version": "3.45.1",
+  "sqlite_source_id": "2024-01-30 16:01:20 e876e51a0ed5c5b3126f52e532044363a014bc594cfefa87ffb5b82257cc467a",
+  "sqlite_secure_delete_default": 0,
+  "sqlite_wal_reset_vulnerable": true,
+  "hermes_home": "C:\\Users\\cyfij\\AppData\\Local\\hermes",
+  "hermes_version_stdout": "Hermes Agent v0.19.0 (2026.7.20) \u00b7 upstream 38574a73 \u00b7 local aff48958 (+1 carried commit)\nInstall directory: C:\\Users\\cyfij\\AppData\\Local\\hermes\\hermes-agent\nInstall method: git\nPython: 3.11.9\nOpenAI SDK: 2.24.0"
+ },
+ "pacing": {
+  "turn_delay_range_s": [
+   3.0,
+   12.0
+  ],
+  "session_gap_range_s": [
+   15.0,
+   45.0
+  ],
+  "turn_retries": 2,
+  "time_compression_note": "seconds standing in for hours; corpus is not longitudinal"
+ },
+ "static_trees_at_start": {
+  ".git": {
+   "present": false
+  },
+  "bin": {
+   "present": true,
+   "file_count": 3,
+   "total_bytes": 77222912,
+   "tree_sha256": "c1ea155f3a6c742c2e9f84e324404b5d64f80d6b8ebfc4048b6041c64831a01c"
+  },
+  "git": {
+   "present": false
+  },
+  "hermes-agent": {
+   "present": true,
+   "file_count": 122231,
+   "total_bytes": 1769680375,
+   "tree_sha256": "1b424bb21f36d9ab8e916c1bd2877b7c7aae7ab31dbec33918b8bc6a019a1c65"
+  },
+  "node_modules": {
+   "present": false
+  }
+ },
+ "activities": [
+  {
+   "index": 1,
+   "type": "idle",
+   "canary": null,
+   "utc": "2026-07-28T23:10:43.512717+00:00"
+  },
+  {
+   "index": 2,
+   "type": "idle",
+   "canary": null,
+   "utc": "2026-07-28T23:13:13.546338+00:00"
+  },
+  {
+   "index": 3,
+   "type": "idle",
+   "canary": null,
+   "utc": "2026-07-28T23:15:43.580320+00:00"
+  },
+  {
+   "index": 4,
+   "type": "idle",
+   "canary": null,
+   "utc": "2026-07-28T23:18:12.215530+00:00"
+  },
+  {
+   "index": 5,
+   "type": "idle",
+   "canary": null,
+   "utc": "2026-07-28T23:20:42.246608+00:00"
+  },
+  {
+   "index": 6,
+   "type": "idle",
+   "canary": null,
+   "utc": "2026-07-28T23:23:12.271208+00:00"
+  },
+  {
+   "index": 7,
+   "type": "idle",
+   "canary": null,
+   "utc": "2026-07-28T23:25:42.292052+00:00"
+  },
+  {
+   "index": 8,
+   "type": "idle",
+   "canary": null,
+   "utc": "2026-07-28T23:28:12.319693+00:00"
+  },
+  {
+   "index": 9,
+   "type": "idle",
+   "canary": null,
+   "utc": "2026-07-28T23:30:42.339854+00:00"
+  },
+  {
+   "index": 10,
+   "type": "idle",
+   "canary": null,
+   "utc": "2026-07-28T23:33:12.355817+00:00"
+  },
+  {
+   "index": 11,
+   "type": "idle",
+   "canary": null,
+   "utc": "2026-07-28T23:35:42.391366+00:00"
+  },
+  {
+   "index": 12,
+   "type": "idle",
+   "canary": null,
+   "utc": "2026-07-28T23:38:12.413134+00:00"
+  }
+ ],
+ "diffs": [
+  {
+   "from": "pre",
+   "to": "idle_1",
+   "added": [],
+   "removed": [],
+   "modified": [],
+   "change_count": 0
+  },
+  {
+   "from": "idle_1",
+   "to": "idle_2",
+   "added": [],
+   "removed": [],
+   "modified": [],
+   "change_count": 0
+  },
+  {
+   "from": "idle_2",
+   "to": "idle_3",
+   "added": [],
+   "removed": [],
+   "modified": [],
+   "change_count": 0
+  },
+  {
+   "from": "idle_3",
+   "to": "idle_4",
+   "added": [],
+   "removed": [],
+   "modified": [],
+   "change_count": 0
+  },
+  {
+   "from": "idle_4",
+   "to": "idle_5",
+   "added": [],
+   "removed": [],
+   "modified": [],
+   "change_count": 0
+  },
+  {
+   "from": "idle_5",
+   "to": "idle_6",
+   "added": [],
+   "removed": [],
+   "modified": [],
+   "change_count": 0
+  },
+  {
+   "from": "idle_6",
+   "to": "idle_7",
+   "added": [],
+   "removed": [],
+   "modified": [],
+   "change_count": 0
+  },
+  {
+   "from": "idle_7",
+   "to": "idle_8",
+   "added": [],
+   "removed": [],
+   "modified": [],
+   "change_count": 0
+  },
+  {
+   "from": "idle_8",
+   "to": "idle_9",
+   "added": [],
+   "removed": [],
+   "modified": [],
+   "change_count": 0
+  },
+  {
+   "from": "idle_9",
+   "to": "idle_10",
+   "added": [],
+   "removed": [],
+   "modified": [],
+   "change_count": 0
+  },
+  {
+   "from": "idle_10",
+   "to": "idle_11",
+   "added": [],
+   "removed": [],
+   "modified": [],
+   "change_count": 0
+  },
+  {
+   "from": "idle_11",
+   "to": "idle_12",
+   "added": [],
+   "removed": [],
+   "modified": [],
+   "change_count": 0
+  }
+ ],
+ "ended_utc": "2026-07-28T23:38:12.413134+00:00",
+ "static_trees_at_end": {
+  ".git": {
+   "present": false
+  },
+  "bin": {
+   "present": true,
+   "file_count": 3,
+   "total_bytes": 77222912,
+   "tree_sha256": "c1ea155f3a6c742c2e9f84e324404b5d64f80d6b8ebfc4048b6041c64831a01c"
+  },
+  "git": {
+   "present": false
+  },
+  "hermes-agent": {
+   "present": true,
+   "file_count": 122231,
+   "total_bytes": 1769680375,
+   "tree_sha256": "1b424bb21f36d9ab8e916c1bd2877b7c7aae7ab31dbec33918b8bc6a019a1c65"
+  },
+  "node_modules": {
+   "present": false
+  }
+ },
+ "static_trees_changed": [],
+ "verification": {
+  "captures_total": 13,
+  "captures_expecting_canary": 0,
+  "captures_canary_verified": 0,
+  "all_canaries_verified": true,
+  "activities_logged": 12,
+  "journal_modes_seen": [],
+  "side_files_ever_present": []
+ },
+ "captures": [
+  {
+   "label": "pre",
+   "captured_utc": "2026-07-28T23:08:13.491511+00:00",
+   "monotonic": 1070164.14,
+   "file_count": 16,
+   "total_bytes": 3460535,
+   "files_copied": 16,
+   "files_linked": 0,
+   "journal_mode_on_disk": null,
+   "canary": null,
+   "canary_found_in": [],
+   "canary_verified": null,
+   "side_files_present": [],
+   "files": [],
+   "files_omitted": 16,
+   "full_manifest_sha256": "55bcd09ce97adbde2b2e368ba4cd0324e9af39814a735de917695ca871eeaaa9",
+   "_note": "unchanged files omitted; full_manifest_sha256 covers all files as originally recorded"
+  },
+  {
+   "label": "idle_1",
+   "captured_utc": "2026-07-28T23:10:43.512717+00:00",
+   "monotonic": 1070314.156,
+   "file_count": 16,
+   "total_bytes": 3460535,
+   "files_copied": 0,
+   "files_linked": 16,
+   "journal_mode_on_disk": null,
+   "canary": null,
+   "canary_found_in": [],
+   "canary_verified": null,
+   "side_files_present": [],
+   "files": [],
+   "files_omitted": 16,
+   "full_manifest_sha256": "55bcd09ce97adbde2b2e368ba4cd0324e9af39814a735de917695ca871eeaaa9",
+   "_note": "unchanged files omitted; full_manifest_sha256 covers all files as originally recorded"
+  },
+  {
+   "label": "idle_2",
+   "captured_utc": "2026-07-28T23:13:13.546338+00:00",
+   "monotonic": 1070464.187,
+   "file_count": 16,
+   "total_bytes": 3460535,
+   "files_copied": 0,
+   "files_linked": 16,
+   "journal_mode_on_disk": null,
+   "canary": null,
+   "canary_found_in": [],
+   "canary_verified": null,
+   "side_files_present": [],
+   "files": [],
+   "files_omitted": 16,
+   "full_manifest_sha256": "55bcd09ce97adbde2b2e368ba4cd0324e9af39814a735de917695ca871eeaaa9",
+   "_note": "unchanged files omitted; full_manifest_sha256 covers all files as originally recorded"
+  },
+  {
+   "label": "idle_3",
+   "captured_utc": "2026-07-28T23:15:43.580320+00:00",
+   "monotonic": 1070614.234,
+   "file_count": 16,
+   "total_bytes": 3460535,
+   "files_copied": 0,
+   "files_linked": 16,
+   "journal_mode_on_disk": null,
+   "canary": null,
+   "canary_found_in": [],
+   "canary_verified": null,
+   "side_files_present": [],
+   "files": [],
+   "files_omitted": 16,
+   "full_manifest_sha256": "55bcd09ce97adbde2b2e368ba4cd0324e9af39814a735de917695ca871eeaaa9",
+   "_note": "unchanged files omitted; full_manifest_sha256 covers all files as originally recorded"
+  },
+  {
+   "label": "idle_4",
+   "captured_utc": "2026-07-28T23:18:12.215530+00:00",
+   "monotonic": 1070764.265,
+   "file_count": 16,
+   "total_bytes": 3460535,
+   "files_copied": 0,
+   "files_linked": 16,
+   "journal_mode_on_disk": null,
+   "canary": null,
+   "canary_found_in": [],
+   "canary_verified": null,
+   "side_files_present": [],
+   "files": [],
+   "files_omitted": 16,
+   "full_manifest_sha256": "55bcd09ce97adbde2b2e368ba4cd0324e9af39814a735de917695ca871eeaaa9",
+   "_note": "unchanged files omitted; full_manifest_sha256 covers all files as originally recorded"
+  },
+  {
+   "label": "idle_5",
+   "captured_utc": "2026-07-28T23:20:42.246608+00:00",
+   "monotonic": 1070914.296,
+   "file_count": 16,
+   "total_bytes": 3460535,
+   "files_copied": 0,
+   "files_linked": 16,
+   "journal_mode_on_disk": null,
+   "canary": null,
+   "canary_found_in": [],
+   "canary_verified": null,
+   "side_files_present": [],
+   "files": [],
+   "files_omitted": 16,
+   "full_manifest_sha256": "55bcd09ce97adbde2b2e368ba4cd0324e9af39814a735de917695ca871eeaaa9",
+   "_note": "unchanged files omitted; full_manifest_sha256 covers all files as originally recorded"
+  },
+  {
+   "label": "idle_6",
+   "captured_utc": "2026-07-28T23:23:12.271208+00:00",
+   "monotonic": 1071064.312,
+   "file_count": 16,
+   "total_bytes": 3460535,
+   "files_copied": 0,
+   "files_linked": 16,
+   "journal_mode_on_disk": null,
+   "canary": null,
+   "canary_found_in": [],
+   "canary_verified": null,
+   "side_files_present": [],
+   "files": [],
+   "files_omitted": 16,
+   "full_manifest_sha256": "55bcd09ce97adbde2b2e368ba4cd0324e9af39814a735de917695ca871eeaaa9",
+   "_note": "unchanged files omitted; full_manifest_sha256 covers all files as originally recorded"
+  },
+  {
+   "label": "idle_7",
+   "captured_utc": "2026-07-28T23:25:42.292052+00:00",
+   "monotonic": 1071214.343,
+   "file_count": 16,
+   "total_bytes": 3460535,
+   "files_copied": 0,
+   "files_linked": 16,
+   "journal_mode_on_disk": null,
+   "canary": null,
+   "canary_found_in": [],
+   "canary_verified": null,
+   "side_files_present": [],
+   "files": [],
+   "files_omitted": 16,
+   "full_manifest_sha256": "55bcd09ce97adbde2b2e368ba4cd0324e9af39814a735de917695ca871eeaaa9",
+   "_note": "unchanged files omitted; full_manifest_sha256 covers all files as originally recorded"
+  },
+  {
+   "label": "idle_8",
+   "captured_utc": "2026-07-28T23:28:12.319693+00:00",
+   "monotonic": 1071364.359,
+   "file_count": 16,
+   "total_bytes": 3460535,
+   "files_copied": 0,
+   "files_linked": 16,
+   "journal_mode_on_disk": null,
+   "canary": null,
+   "canary_found_in": [],
+   "canary_verified": null,
+   "side_files_present": [],
+   "files": [],
+   "files_omitted": 16,
+   "full_manifest_sha256": "55bcd09ce97adbde2b2e368ba4cd0324e9af39814a735de917695ca871eeaaa9",
+   "_note": "unchanged files omitted; full_manifest_sha256 covers all files as originally recorded"
+  },
+  {
+   "label": "idle_9",
+   "captured_utc": "2026-07-28T23:30:42.339854+00:00",
+   "monotonic": 1071514.39,
+   "file_count": 16,
+   "total_bytes": 3460535,
+   "files_copied": 0,
+   "files_linked": 16,
+   "journal_mode_on_disk": null,
+   "canary": null,
+   "canary_found_in": [],
+   "canary_verified": null,
+   "side_files_present": [],
+   "files": [],
+   "files_omitted": 16,
+   "full_manifest_sha256": "55bcd09ce97adbde2b2e368ba4cd0324e9af39814a735de917695ca871eeaaa9",
+   "_note": "unchanged files omitted; full_manifest_sha256 covers all files as originally recorded"
+  },
+  {
+   "label": "idle_10",
+   "captured_utc": "2026-07-28T23:33:12.355817+00:00",
+   "monotonic": 1071664.406,
+   "file_count": 16,
+   "total_bytes": 3460535,
+   "files_copied": 0,
+   "files_linked": 16,
+   "journal_mode_on_disk": null,
+   "canary": null,
+   "canary_found_in": [],
+   "canary_verified": null,
+   "side_files_present": [],
+   "files": [],
+   "files_omitted": 16,
+   "full_manifest_sha256": "55bcd09ce97adbde2b2e368ba4cd0324e9af39814a735de917695ca871eeaaa9",
+   "_note": "unchanged files omitted; full_manifest_sha256 covers all files as originally recorded"
+  },
+  {
+   "label": "idle_11",
+   "captured_utc": "2026-07-28T23:35:42.391366+00:00",
+   "monotonic": 1071814.437,
+   "file_count": 16,
+   "total_bytes": 3460535,
+   "files_copied": 0,
+   "files_linked": 16,
+   "journal_mode_on_disk": null,
+   "canary": null,
+   "canary_found_in": [],
+   "canary_verified": null,
+   "side_files_present": [],
+   "files": [],
+   "files_omitted": 16,
+   "full_manifest_sha256": "55bcd09ce97adbde2b2e368ba4cd0324e9af39814a735de917695ca871eeaaa9",
+   "_note": "unchanged files omitted; full_manifest_sha256 covers all files as originally recorded"
+  },
+  {
+   "label": "idle_12",
+   "captured_utc": "2026-07-28T23:38:12.413134+00:00",
+   "monotonic": 1071964.453,
+   "file_count": 16,
+   "total_bytes": 3460535,
+   "files_copied": 0,
+   "files_linked": 16,
+   "journal_mode_on_disk": null,
+   "canary": null,
+   "canary_found_in": [],
+   "canary_verified": null,
+   "side_files_present": [],
+   "files": [],
+   "files_omitted": 16,
+   "full_manifest_sha256": "55bcd09ce97adbde2b2e368ba4cd0324e9af39814a735de917695ca871eeaaa9",
+   "_note": "unchanged files omitted; full_manifest_sha256 covers all files as originally recorded"
+  }
+ ],
+ "_slimmed_utc": "2026-07-29T19:27:18+00:00"
+}

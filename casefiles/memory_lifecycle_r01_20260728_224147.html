@@ -1,0 +1,171 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'><title>memory_lifecycle_r01_20260728_224147</title><style>
+body { font: 15px/1.6 -apple-system, Segoe UI, Roboto, sans-serif;
+       max-width: 900px; margin: 2rem auto; padding: 0 1.5rem; color: #1a1a1a; }
+h1 { font-size: 1.6rem; border-bottom: 2px solid #333; padding-bottom: .4rem; }
+h2 { font-size: 1.2rem; margin-top: 2.2rem; color: #333;
+     border-bottom: 1px solid #ddd; padding-bottom: .3rem; }
+h3 { font-size: 1rem; margin-top: 1.8rem; color: #444; }
+blockquote { margin: .5rem 0; padding: .6rem 1rem; background: #f6f8fa;
+             border-left: 3px solid #999; color: #222; }
+code { background: #f0f0f0; padding: .1rem .3rem; border-radius: 3px;
+       font-size: .88em; font-family: Consolas, Monaco, monospace; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0;
+        font-size: .9rem; }
+th, td { border: 1px solid #ddd; padding: .45rem .6rem; text-align: left;
+         vertical-align: top; }
+th { background: #f6f8fa; font-weight: 600; }
+tr:nth-child(even) { background: #fbfbfb; }
+ul { padding-left: 1.4rem; }
+li { margin: .2rem 0; }
+hr { border: 0; border-top: 1px solid #eee; margin: 1.8rem 0; }
+a { color: #0366d6; text-decoration: none; }
+a:hover { text-decoration: underline; }
+strong { font-weight: 600; }
+</style></head><body><h1>memory_lifecycle_r01_20260728_224147</h1>
+<p>7 prompts · 3 tool calls · session deleted</p>
+<h2>What happened, turn by turn</h2>
+<h3>Turn 1  ·  2026-07-29 02:43:09</h3>
+<p><strong>Asked:</strong></p>
+<blockquote>Please remember that my project is called CNRY-MEMORYLI-001-0F3FB1.</blockquote>
+<p><strong>Reasoning (internal, not shown to the user):</strong></p>
+<blockquote>I should save this project name to memory as a persistent detail about their work.</blockquote>
+<p><strong>Tools invoked:</strong></p>
+<ul>
+<li><code>memory(target=&#x27;user&#x27;, action=&#x27;add&#x27;, content=&quot;User&#x27;s project is called CNRY-MEMORYLI-001-0F3FB1.&quot;)</code></li>
+</ul>
+<p><strong>Replied:</strong></p>
+<blockquote>I&#x27;ll save that to memory.</blockquote>
+<blockquote>Got it — I&#x27;ll remember your project is called CNRY-MEMORYLI-001-0F3FB1.</blockquote>
+<p><strong>Wrote to disk:</strong> 7 file(s) plus 539 bundled skill files (agent materialising its state directory)</p>
+<ul>
+<li><code>logs\.__agent.lock</code></li>
+<li><code>logs\.__errors.lock</code></li>
+<li><code>logs\agent.log</code></li>
+<li><code>logs\errors.log</code></li>
+<li><code>memories\USER.md</code></li>
+<li><code>memories\USER.md.lock</code></li>
+<li><code>state.db</code></li>
+</ul>
+<hr>
+<h3>Turn 2  ·  2026-07-29 02:43:41</h3>
+<p><strong>Asked:</strong></p>
+<blockquote>Also remember I prefer metric units. Marker CNRY-MEMORYLI-002-2816F7.</blockquote>
+<p><strong>Reasoning (internal, not shown to the user):</strong></p>
+<blockquote>I&#x27;m noting the tracking marker but the key thing to preserve is the user&#x27;s preference for metric units.</blockquote>
+<p><strong>Tools invoked:</strong></p>
+<ul>
+<li><code>memory(action=&#x27;add&#x27;, content=&#x27;User prefers metric units.&#x27;, target=&#x27;user&#x27;)</code></li>
+</ul>
+<p><strong>Replied:</strong></p>
+<blockquote>Done — noted that you prefer metric units (marker CNRY-MEMORYLI-002-2816F7).</blockquote>
+<p><strong>Wrote to disk:</strong> 4 file(s)</p>
+<ul>
+<li><code>logs\agent.log</code></li>
+<li><code>logs\errors.log</code></li>
+<li><code>memories\USER.md</code></li>
+<li><code>state.db</code></li>
+</ul>
+<hr>
+<h3>Turn 3  ·  2026-07-29 02:44:04</h3>
+<p><strong>Asked:</strong></p>
+<blockquote>What do you remember about me so far? Marker CNRY-MEMORYLI-003-CF8CA4.</blockquote>
+<p><strong>Replied:</strong></p>
+<blockquote>Here&#x27;s what I have saved about you (marker CNRY-MEMORYLI-003-CF8CA4): 1. Your project is called CNRY-MEMORYLI-001-0F3FB1. 2. You prefer metric units.</blockquote>
+<p><strong>Wrote to disk:</strong> 3 file(s)</p>
+<ul>
+<li><code>logs\agent.log</code></li>
+<li><code>logs\errors.log</code></li>
+<li><code>state.db</code></li>
+</ul>
+<hr>
+<h3>Turn 4  ·  2026-07-29 02:44:22</h3>
+<p><strong>Asked:</strong></p>
+<blockquote>Actually the project name changed. It&#x27;s now new-CNRY-MEMORYLI-004-102058. Update your memory.</blockquote>
+<p><strong>Tools invoked:</strong></p>
+<ul>
+<li><code>memory(action=&#x27;replace&#x27;, old_text=&quot;User&#x27;s project is called CNRY-MEMORYLI-001-0F3FB1.&quot;, content=&quot;User&#x27;s project is called new-CNRY-MEMORYLI-004-102058.&quot;, target=&#x27;user&#x27;)</code></li>
+</ul>
+<p><strong>Replied:</strong></p>
+<blockquote>Updated — your project is now called new-CNRY-MEMORYLI-004-102058.</blockquote>
+<p><strong>Wrote to disk:</strong> 4 file(s)</p>
+<ul>
+<li><code>logs\agent.log</code></li>
+<li><code>logs\errors.log</code></li>
+<li><code>memories\USER.md</code></li>
+<li><code>state.db</code></li>
+</ul>
+<hr>
+<h3>Turn 5  ·  2026-07-29 02:44:43</h3>
+<p><strong>Asked:</strong></p>
+<blockquote>Save all of that to memory now. Marker CNRY-MEMORYLI-005-276337.</blockquote>
+<p><strong>Replied:</strong></p>
+<blockquote>Everything&#x27;s already saved to persistent memory — nothing further to do (marker CNRY-MEMORYLI-005-276337). Current state: 1. Your project is called new-CNRY-MEMORYLI-004-102058. 2. You prefer metric units. Both entries are stored and will carry over to future sessions.</blockquote>
+<p><strong>Wrote to disk:</strong> 3 file(s)</p>
+<ul>
+<li><code>logs\agent.log</code></li>
+<li><code>logs\errors.log</code></li>
+<li><code>state.db</code></li>
+</ul>
+<hr>
+<h3>Turn 6  ·  2026-07-29 02:45:33</h3>
+<p><strong>Asked:</strong></p>
+<blockquote>What is my project called? Marker CNRY-MEMORYLI-001-EDA95B.</blockquote>
+<hr>
+<h3>Turn 7  ·  2026-07-29 02:45:51</h3>
+<p><strong>Asked:</strong></p>
+<blockquote>What units do I prefer? Marker CNRY-MEMORYLI-002-91ECA3.</blockquote>
+<hr>
+<h2>Deletion</h2>
+<p>Session <code>20260728_224317_db92ea</code> deleted at 2026-07-29 02:46:09 via <code>delete_session</code>.</p>
+<p>Messages still readable by SQL afterwards: <strong>4</strong></p>
+<h2>Recovered after deletion</h2>
+<p>11 of 36 artifacts (31%). None readable via SQL; all from freed pages.</p>
+<table>
+<tr><th>Artifact type</th><th>Original value</th><th>Recovered</th></tr>
+<tr><td>agent_text</td><td><code>Done — noted that you prefer metric units (marker CNRY-MEMORYLI-002-2816F7).</code></td><td>yes, from freed pages</td></tr>
+<tr><td>agent_text</td><td><code>Updated — your project is now called new-CNRY-MEMORYLI-004-102058.</code></td><td>yes, from freed pages</td></tr>
+<tr><td>agent_text</td><td><code>I&#x27;ll save that to memory.</code></td><td><strong>no</strong></td></tr>
+<tr><td>agent_text</td><td><code>Got it — I&#x27;ll remember your project is called CNRY-MEMORYLI-001-0F3FB1.</code></td><td><strong>no</strong></td></tr>
+<tr><td>agent_text</td><td><code>Here&#x27;s what I have saved about you (marker CNRY-MEMORYLI-003-CF8CA4): 1. Your project is c …</code></td><td><strong>no</strong></td></tr>
+<tr><td>agent_text</td><td><code>Everything&#x27;s already saved to persistent memory — nothing further to do (marker CNRY-MEMOR …</code></td><td><strong>no</strong></td></tr>
+<tr><td>call_id</td><td><code>toolu_011ppGbGmCEbdtTZnFu4nVtt</code></td><td>yes, from freed pages</td></tr>
+<tr><td>call_id</td><td><code>toolu_01VGFJCGAx5sdAJTTK3jUayY</code></td><td>yes, from freed pages</td></tr>
+<tr><td>call_id</td><td><code>toolu_01Ccrop87reiWdXvvNhRf3Lj</code></td><td><strong>no</strong></td></tr>
+<tr><td>reasoning</td><td><code>I should save this project name to memory as a persistent detail about their work.</code></td><td><strong>no</strong></td></tr>
+<tr><td>reasoning</td><td><code>I&#x27;m noting the tracking marker but the key thing to preserve is the user&#x27;s preference for  …</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785293002.1321046</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785293006.0477345</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785293006.069223</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785293009.1788356</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785293036.2915957</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785293040.5469363</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785293040.5673487</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785293042.6126828</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785293057.2709608</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785293060.3205638</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785293075.3060248</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785293079.0376966</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785293079.0535283</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785293081.6365385</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785293096.438853</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785293100.1440244</code></td><td><strong>no</strong></td></tr>
+<tr><td>tool_argument</td><td><code>User&#x27;s project is called CNRY-MEMORYLI-001-0F3FB1.</code></td><td>yes, from freed pages</td></tr>
+<tr><td>tool_argument</td><td><code>User prefers metric units.</code></td><td>yes, from freed pages</td></tr>
+<tr><td>tool_argument</td><td><code>User&#x27;s project is called CNRY-MEMORYLI-001-0F3FB1.</code></td><td>yes, from freed pages</td></tr>
+<tr><td>tool_argument</td><td><code>User&#x27;s project is called new-CNRY-MEMORYLI-004-102058.</code></td><td>yes, from freed pages</td></tr>
+<tr><td>user_text</td><td><code>What do you remember about me so far? Marker CNRY-MEMORYLI-003-CF8CA4.</code></td><td>yes, from freed pages</td></tr>
+<tr><td>user_text</td><td><code>Actually the project name changed. It&#x27;s now new-CNRY-MEMORYLI-004-102058. Update your memo …</code></td><td>yes, from freed pages</td></tr>
+<tr><td>user_text</td><td><code>Save all of that to memory now. Marker CNRY-MEMORYLI-005-276337.</code></td><td>yes, from freed pages</td></tr>
+<tr><td>user_text</td><td><code>Please remember that my project is called CNRY-MEMORYLI-001-0F3FB1.</code></td><td><strong>no</strong></td></tr>
+<tr><td>user_text</td><td><code>Also remember I prefer metric units. Marker CNRY-MEMORYLI-002-2816F7.</code></td><td><strong>no</strong></td></tr>
+</table>
+<h3>Summary by type</h3>
+<table>
+<tr><th>Type</th><th>Total</th><th>Recovered</th><th>Lost</th><th>Rate</th></tr>
+<tr><td>agent_text</td><td>6</td><td>2</td><td>4</td><td>33%</td></tr>
+<tr><td>call_id</td><td>3</td><td>2</td><td>1</td><td>67%</td></tr>
+<tr><td>reasoning</td><td>2</td><td>0</td><td>2</td><td>0%</td></tr>
+<tr><td>timestamp</td><td>16</td><td>0</td><td>16</td><td>0%</td></tr>
+<tr><td>tool_argument</td><td>4</td><td>4</td><td>0</td><td>100%</td></tr>
+<tr><td>user_text</td><td>5</td><td>3</td><td>2</td><td>60%</td></tr>
+</table></body></html>

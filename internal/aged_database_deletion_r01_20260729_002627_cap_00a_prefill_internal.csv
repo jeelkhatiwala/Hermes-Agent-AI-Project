@@ -1,0 +1,25 @@
+timestamp_iso,kind,tool_name,call_id,arguments,exit_code,error,row_id,session_id,token_count,active,compacted,text
+2026-07-29T04:28:07.082403+00:00,user_turn,,,,,,1,20260729_002802_f76118,,1,0,Filler session 1. Reply with one short sentence.
+2026-07-29T04:28:19.281265+00:00,agent_message,,,,,,2,20260729_002802_f76118,,1,0,Ready when you are.
+2026-07-29T04:28:39.097493+00:00,user_turn,,,,,,3,20260729_002834_5a4465,,1,0,Filler session 2. Reply with one short sentence.
+2026-07-29T04:28:41.246644+00:00,agent_message,,,,,,4,20260729_002834_5a4465,,1,0,Ready when you are.
+2026-07-29T04:28:54.903757+00:00,user_turn,,,,,,5,20260729_002850_47a39f,,1,0,Filler session 3. Reply with one short sentence.
+2026-07-29T04:28:57.311942+00:00,agent_message,,,,,,6,20260729_002850_47a39f,,1,0,Done — filler session 3 acknowledged.
+2026-07-29T04:29:10.963817+00:00,user_turn,,,,,,7,20260729_002906_64fc9f,,1,0,Filler session 4. Reply with one short sentence.
+2026-07-29T04:29:13.131728+00:00,agent_message,,,,,,8,20260729_002906_64fc9f,,1,0,Ready when you are — what's the task?
+2026-07-29T04:29:26.650577+00:00,user_turn,,,,,,9,20260729_002922_88f49f,,1,0,Filler session 5. Reply with one short sentence.
+2026-07-29T04:29:28.848229+00:00,agent_message,,,,,,10,20260729_002922_88f49f,,1,0,Done — filler session 5 acknowledged.
+2026-07-29T04:29:42.351185+00:00,user_turn,,,,,,11,20260729_002938_75be26,,1,0,Filler session 6. Reply with one short sentence.
+2026-07-29T04:29:45.660932+00:00,agent_message,,,,,,12,20260729_002938_75be26,,1,0,Filler session 6 acknowledged — ready when you are.
+2026-07-29T04:29:59.551262+00:00,user_turn,,,,,,13,20260729_002954_afaa79,,1,0,Filler session 7. Reply with one short sentence.
+2026-07-29T04:30:01.717490+00:00,agent_message,,,,,,14,20260729_002954_afaa79,,1,0,"Understood, filler session 7 noted."
+2026-07-29T04:30:15.297303+00:00,user_turn,,,,,,15,20260729_003010_b993fc,,1,0,Filler session 8. Reply with one short sentence.
+2026-07-29T04:30:17.487306+00:00,agent_message,,,,,,16,20260729_003010_b993fc,,1,0,Done — filler session 8 acknowledged.
+2026-07-29T04:30:31.038028+00:00,user_turn,,,,,,17,20260729_003026_330b18,,1,0,Filler session 9. Reply with one short sentence.
+2026-07-29T04:30:33.124686+00:00,agent_message,,,,,,18,20260729_003026_330b18,,1,0,Filler session 9 acknowledged — ready when you are.
+2026-07-29T04:30:46.755748+00:00,user_turn,,,,,,19,20260729_003042_0af74b,,1,0,Filler session 10. Reply with one short sentence.
+2026-07-29T04:30:48.968845+00:00,agent_message,,,,,,20,20260729_003042_0af74b,,1,0,Done — filler session 10 acknowledged.
+2026-07-29T04:31:02.705550+00:00,user_turn,,,,,,21,20260729_003058_bf26ec,,1,0,Filler session 11. Reply with one short sentence.
+2026-07-29T04:31:05.359901+00:00,agent_message,,,,,,22,20260729_003058_bf26ec,,1,0,Done — filler session 11 acknowledged.
+2026-07-29T04:31:18.959727+00:00,user_turn,,,,,,23,20260729_003114_433c05,,1,0,Filler session 12. Reply with one short sentence.
+2026-07-29T04:31:21.231756+00:00,agent_message,,,,,,24,20260729_003114_433c05,,1,0,Done — filler session 12 acknowledged.

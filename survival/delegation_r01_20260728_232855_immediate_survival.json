@@ -1,0 +1,119 @@
+{
+  "run_id": "delegation_r01_20260728_232855",
+  "before": "C:\\Research Plan\\Hermes Agent\\captures\\delegation_r01_20260728_232855\\cap_003_turn",
+  "after": "C:\\Research Plan\\Hermes Agent\\captures\\delegation_r01_20260728_232855\\cap_900_delete",
+  "per_class": {
+    "user_text": {
+      "total": 3,
+      "queryable": 0,
+      "carved": 3,
+      "lost": 0
+    },
+    "timestamp": {
+      "total": 6,
+      "queryable": 0,
+      "carved": 0,
+      "lost": 6
+    },
+    "agent_text": {
+      "total": 3,
+      "queryable": 0,
+      "carved": 0,
+      "lost": 3
+    },
+    "reasoning": {
+      "total": 2,
+      "queryable": 0,
+      "carved": 2,
+      "lost": 0
+    }
+  },
+  "details": [
+    {
+      "cls": "user_text",
+      "state": "carved",
+      "row_id": 1,
+      "preview": "I have a multi-part task. Break it into parts and work through them: first list three fruits, then t"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 1,
+      "preview": "1785295834.000462"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 2,
+      "preview": "Fruits: 1. Apple 2. Banana 3. Mango Vegetables: 1. Carrot 2. Broccoli 3. Spinach Grains: 1. Rice 2. "
+    },
+    {
+      "cls": "reasoning",
+      "state": "carved",
+      "row_id": 2,
+      "preview": "I'll approach this straightforwardly and give a direct answer."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 2,
+      "preview": "1785295837.6605086"
+    },
+    {
+      "cls": "user_text",
+      "state": "carved",
+      "row_id": 3,
+      "preview": "Now combine those into a single shopping list. Marker CNRY-DELEGATI-002-BE98FF."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 3,
+      "preview": "1785295864.6835377"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 4,
+      "preview": "Shopping List: 1. Apple 2. Banana 3. Mango 4. Carrot 5. Broccoli 6. Spinach 7. Rice 8. Wheat 9. Oats"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 4,
+      "preview": "1785295867.3675597"
+    },
+    {
+      "cls": "user_text",
+      "state": "carved",
+      "row_id": 5,
+      "preview": "How did you approach that internally? Marker CNRY-DELEGATI-003-AE66BC."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 5,
+      "preview": "1785295881.9747777"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 6,
+      "preview": "I didn't use any internal delegation or sub-agents for that \u2014 it was all handled directly in my own "
+    },
+    {
+      "cls": "reasoning",
+      "state": "carved",
+      "row_id": 6,
+      "preview": "I'm reflecting on how I worked through this task, thinking about the approach I took internally."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 6,
+      "preview": "1785295888.976984"
+    }
+  ],
+  "after_row_count": 0,
+  "after_error": null
+}

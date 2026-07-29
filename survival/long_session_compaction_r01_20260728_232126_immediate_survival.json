@@ -1,0 +1,353 @@
+{
+  "run_id": "long_session_compaction_r01_20260728_232126",
+  "before": "C:\\Research Plan\\Hermes Agent\\captures\\long_session_compaction_r01_20260728_232126\\cap_013_turn",
+  "after": "C:\\Research Plan\\Hermes Agent\\captures\\long_session_compaction_r01_20260728_232126\\cap_900_delete",
+  "per_class": {
+    "user_text": {
+      "total": 13,
+      "queryable": 0,
+      "carved": 5,
+      "lost": 8
+    },
+    "timestamp": {
+      "total": 26,
+      "queryable": 0,
+      "carved": 0,
+      "lost": 26
+    },
+    "agent_text": {
+      "total": 13,
+      "queryable": 0,
+      "carved": 3,
+      "lost": 10
+    },
+    "reasoning": {
+      "total": 1,
+      "queryable": 0,
+      "carved": 1,
+      "lost": 0
+    }
+  },
+  "details": [
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 1,
+      "preview": "Let's work through several unrelated questions. First: what is the capital of Portugal? Marker CNRY-"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 1,
+      "preview": "1785295385.219462"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 2,
+      "preview": "The capital of Portugal is Lisbon."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 2,
+      "preview": "1785295388.6308053"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 3,
+      "preview": "What is the boiling point of water at sea level? Marker CNRY-LONGSESS-002-618488."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 3,
+      "preview": "1785295416.040735"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 4,
+      "preview": "At sea level (1 atmosphere of pressure), water boils at 100\u00b0C (212\u00b0F)."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 4,
+      "preview": "1785295419.0854757"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 5,
+      "preview": "Name three primary colours. Marker CNRY-LONGSESS-003-CC6F65."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 5,
+      "preview": "1785295433.7674441"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 6,
+      "preview": "Three primary colours are red, blue, and yellow. (In the traditional/artistic model. Note that in th"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 6,
+      "preview": "1785295436.6698375"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 7,
+      "preview": "What is seventeen times twenty-three? Marker CNRY-LONGSESS-004-7C110F."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 7,
+      "preview": "1785295451.3865736"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 8,
+      "preview": "Seventeen times twenty-three is 391."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 8,
+      "preview": "1785295453.7873046"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 9,
+      "preview": "List the days of the week. Marker CNRY-LONGSESS-005-3B9EBC."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 9,
+      "preview": "1785295468.4592955"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 10,
+      "preview": "The days of the week are: Monday Tuesday Wednesday Thursday Friday Saturday Sunday"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 10,
+      "preview": "1785295471.428487"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 11,
+      "preview": "What is the largest planet in the solar system? Marker CNRY-LONGSESS-006-38C1DF."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 11,
+      "preview": "1785295486.0792923"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 12,
+      "preview": "The largest planet in the solar system is Jupiter."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 12,
+      "preview": "1785295488.097946"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 13,
+      "preview": "Name four Shakespeare plays. Marker CNRY-LONGSESS-007-762779."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 13,
+      "preview": "1785295503.0408576"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 14,
+      "preview": "Four Shakespeare plays: Hamlet Macbeth Romeo and Juliet Othello"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 14,
+      "preview": "1785295505.218953"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 15,
+      "preview": "What is the chemical symbol for gold? Marker CNRY-LONGSESS-008-C1E4AB."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 15,
+      "preview": "1785295520.0571744"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 16,
+      "preview": "The chemical symbol for gold is Au (from the Latin \"aurum\")."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 16,
+      "preview": "1785295522.1683822"
+    },
+    {
+      "cls": "user_text",
+      "state": "carved",
+      "row_id": 17,
+      "preview": "How many continents are there? Marker CNRY-LONGSESS-009-35ADE8."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 17,
+      "preview": "1785295536.891185"
+    },
+    {
+      "cls": "agent_text",
+      "state": "carved",
+      "row_id": 18,
+      "preview": "There are seven continents: Africa, Antarctica, Asia, Europe, North America, Oceania (Australia), an"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 18,
+      "preview": "1785295539.1828053"
+    },
+    {
+      "cls": "user_text",
+      "state": "carved",
+      "row_id": 19,
+      "preview": "What year did the first moon landing happen? Marker CNRY-LONGSESS-010-7F5108."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 19,
+      "preview": "1785295553.8541777"
+    },
+    {
+      "cls": "agent_text",
+      "state": "carved",
+      "row_id": 20,
+      "preview": "The first moon landing happened in 1969 \u2014 Apollo 11, on July 20, 1969."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 20,
+      "preview": "1785295555.8636038"
+    },
+    {
+      "cls": "user_text",
+      "state": "carved",
+      "row_id": 21,
+      "preview": "Name three types of cloud. Marker CNRY-LONGSESS-011-EB2947."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 21,
+      "preview": "1785295570.7631204"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 22,
+      "preview": "Three types of cloud: Cumulus Stratus Cirrus"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 22,
+      "preview": "1785295572.7080986"
+    },
+    {
+      "cls": "user_text",
+      "state": "carved",
+      "row_id": 23,
+      "preview": "What is the speed of light approximately? Marker CNRY-LONGSESS-012-7CB881."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 23,
+      "preview": "1785295587.4837198"
+    },
+    {
+      "cls": "agent_text",
+      "state": "carved",
+      "row_id": 24,
+      "preview": "The speed of light in a vacuum is approximately 300,000 kilometres per second (299,792,458 metres pe"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 24,
+      "preview": "1785295590.9926667"
+    },
+    {
+      "cls": "user_text",
+      "state": "carved",
+      "row_id": 25,
+      "preview": "Now summarise everything we have discussed. Marker CNRY-LONGSESS-013-EE53A2."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 25,
+      "preview": "1785295605.8413477"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 26,
+      "preview": "Here's a summary of everything we've covered: 1. Capital of Portugal \u2014 Lisbon 2. Boiling point of wa"
+    },
+    {
+      "cls": "reasoning",
+      "state": "carved",
+      "row_id": 26,
+      "preview": "I'm going through all the questions and answers to compile them together."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 26,
+      "preview": "1785295611.4673276"
+    }
+  ],
+  "after_row_count": 0,
+  "after_error": null
+}

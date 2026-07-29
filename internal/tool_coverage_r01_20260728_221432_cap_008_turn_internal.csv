@@ -1,0 +1,30 @@
+timestamp_iso,kind,tool_name,call_id,arguments,exit_code,error,row_id,session_id,token_count,active,compacted,text
+2026-07-29T02:15:54.549252+00:00,user_turn,,,,,,1,20260728_221549_a3628f,,1,0,Run this command: echo tool-trace-CNRY-TOOLCOVE-001-A2B040
+2026-07-29T02:15:58.011027+00:00,agent_reasoning,,,,,,2,20260728_221549_a3628f,,1,0,The user is asking me to execute a simple echo command.
+2026-07-29T02:15:58.011027+00:00,tool_call,terminal,toolu_01AYsShh9xPnPuFu6c5eTxok,"{""command"": ""echo tool-trace-CNRY-TOOLCOVE-001-A2B040""}",0,,2,20260728_221549_a3628f,,1,0,
+2026-07-29T02:16:01.611805+00:00,agent_message,,,,,,4,20260728_221549_a3628f,,1,0,Output:  tool-trace-CNRY-TOOLCOVE-001-A2B040
+2026-07-29T02:16:30.143585+00:00,user_turn,,,,,,5,20260728_221549_a3628f,,1,0,Create a file called evidence_CNRY-TOOLCOVE-002-59A941.txt containing the line marker CNRY-TOOLCOVE-002-59A941.
+2026-07-29T02:16:33.670602+00:00,tool_call,write_file,toolu_01XCQtnx3FZAHsHXmiHbBp1E,"{""path"": ""evidence_CNRY-TOOLCOVE-002-59A941.txt"", ""content"": ""CNRY-TOOLCOVE-002-59A941\n""}",,,6,20260728_221549_a3628f,,1,0,
+2026-07-29T02:16:38.285150+00:00,agent_message,,,,,,8,20260728_221549_a3628f,,1,0,Created: C:\Research Plan\Hermes Agent\evidence_CNRY-TOOLCOVE-002-59A941.txt  It contains the single line: CNRY-TOOLCOVE-002-59A941
+2026-07-29T02:16:53.769439+00:00,user_turn,,,,,,9,20260728_221549_a3628f,,1,0,Read back the contents of that file.
+2026-07-29T02:16:57.011469+00:00,tool_call,read_file,toolu_01Fjh6pEWa2NVCpo2YSk3BtL,"{""path"": ""evidence_CNRY-TOOLCOVE-002-59A941.txt""}",,,10,20260728_221549_a3628f,,1,0,
+2026-07-29T02:17:00.916265+00:00,agent_message,,,,,,12,20260728_221549_a3628f,,1,0,Contents of evidence_CNRY-TOOLCOVE-002-59A941.txt:  CNRY-TOOLCOVE-002-59A941
+2026-07-29T02:17:16.254676+00:00,user_turn,,,,,,13,20260728_221549_a3628f,,1,0,"Append a second line, second-CNRY-TOOLCOVE-004-F1D901, and show me the file."
+2026-07-29T02:17:20.575178+00:00,tool_call,patch,toolu_011khB1y2UXbLfcawy3CKbpk,"{""mode"": ""replace"", ""path"": ""evidence_CNRY-TOOLCOVE-002-59A941.txt"", ""old_string"": ""CNRY-TOOLCOVE-002-59A941\n"", ""new_string"": ""CNRY-TOOLCOVE-002-59A941\nsecond-CNRY-TOOLCOVE-004-F1D901\n""}",,,14,20260728_221549_a3628f,,1,0,
+2026-07-29T02:17:25.680665+00:00,tool_call,read_file,toolu_01HzTx4syXqH7UNF9MCTWCDD,"{""path"": ""evidence_CNRY-TOOLCOVE-002-59A941.txt""}",,,16,20260728_221549_a3628f,,1,0,
+2026-07-29T02:17:28.961660+00:00,agent_message,,,,,,18,20260728_221549_a3628f,,1,0,File now contains:  CNRY-TOOLCOVE-002-59A941 second-CNRY-TOOLCOVE-004-F1D901
+2026-07-29T02:17:43.833726+00:00,user_turn,,,,,,19,20260728_221549_a3628f,,1,0,List the files in the current directory.
+2026-07-29T02:17:47.759533+00:00,tool_call,search_files,toolu_01DW8NUjwzg3V6HFWs7hwwNg,"{""pattern"": ""*"", ""target"": ""files""}",,,20,20260728_221549_a3628f,,1,0,
+2026-07-29T02:18:03.680718+00:00,agent_reasoning,,,,,,22,20260728_221549_a3628f,,1,0,"The search results are cluttered with a captures subtree, so I need to focus on just the top-level entries in the current directory. Since the recursive search is too noisy, I'll use a simple terminal listing to get a cleaner view."
+2026-07-29T02:18:03.680718+00:00,tool_call,terminal,toolu_018C9HKt29JoW2B7Fj3Guut9,"{""command"": ""ls -la""}",0,,22,20260728_221549_a3628f,,1,0,
+2026-07-29T02:18:03.680718+00:00,agent_message,,,,,,22,20260728_221549_a3628f,,1,0,The recursive search is dominated by a large `captures/` subtree. Here's the top level of the current directory instead:
+2026-07-29T02:18:08.224371+00:00,agent_message,,,,,,24,20260728_221549_a3628f,,1,0,Contents of C:\Research Plan\Hermes Agent  Files:   .gitignore   acquisition_test.py   API   carve_freelist.py   collect.py   evidence_CNRY-TOOLCOVE-002-59A941.txt   go.ps1   harness.py   predictions.md   probe_deletion.py   probe_deletion_20260726_203140.json   probe_real_deletion.py   prompt_corpus.py   reconstruct.py   RUNBOOK.md   scaffold.ps1   score.py   setup_guide.md  Directories:   captur
+2026-07-29T02:18:23.276382+00:00,user_turn,,,,,,25,20260728_221549_a3628f,,1,0,Create a directory called workspace_CNRY-TOOLCOVE-006-8C73C1 and confirm it exists.
+2026-07-29T02:18:26.544985+00:00,tool_call,terminal,toolu_01KpYgz7c94tJEhR7Uosj2c7,"{""command"": ""mkdir -p workspace_CNRY-TOOLCOVE-006-8C73C1 && test -d workspace_CNRY-TOOLCOVE-006-8C73C1 && echo \""EXISTS: $(pwd)/workspace_CNRY-TOOLCOVE-006-8C73C1\""""}",0,,26,20260728_221549_a3628f,,1,0,
+2026-07-29T02:18:30.719270+00:00,agent_message,,,,,,28,20260728_221549_a3628f,,1,0,Confirmed. Directory created and verified to exist:  C:\Research Plan\Hermes Agent\workspace_CNRY-TOOLCOVE-006-8C73C1
+2026-07-29T02:18:46.110383+00:00,user_turn,,,,,,29,20260728_221549_a3628f,,1,0,Delete the file you created and confirm it is gone.
+2026-07-29T02:18:49.635030+00:00,tool_call,terminal,toolu_01K982jsQhXB3wUGCNuDCqxi,"{""command"": ""rm evidence_CNRY-TOOLCOVE-002-59A941.txt && test ! -e evidence_CNRY-TOOLCOVE-002-59A941.txt && echo \""DELETED: file no longer exists\""""}",0,,30,20260728_221549_a3628f,,1,0,
+2026-07-29T02:18:54.573932+00:00,agent_message,,,,,,32,20260728_221549_a3628f,,1,0,Confirmed. The file evidence_CNRY-TOOLCOVE-002-59A941.txt has been deleted and no longer exists.
+2026-07-29T02:19:09.832838+00:00,user_turn,,,,,,33,20260728_221549_a3628f,,1,0,What is the current date and time on this system?
+2026-07-29T02:19:12.366167+00:00,tool_call,terminal,toolu_012YBPCZySCYCZCHwzYjAE1F,"{""command"": ""date""}",0,,34,20260728_221549_a3628f,,1,0,
+2026-07-29T02:19:16.387006+00:00,agent_message,,,,,,36,20260728_221549_a3628f,,1,0,"Current system date and time:  Tuesday, July 28, 2026 — 10:19:13 PM"

@@ -1,0 +1,89 @@
+{
+  "run_id": "deletion_route_prune_r01_20260729_012143",
+  "before": "C:\\Research Plan\\Hermes Agent\\captures\\deletion_route_prune_r01_20260729_012143\\cap_002_turn",
+  "after": "C:\\Research Plan\\Hermes Agent\\captures\\deletion_route_prune_r01_20260729_012143\\cap_900_prune",
+  "per_class": {
+    "user_text": {
+      "total": 2,
+      "queryable": 2,
+      "carved": 0,
+      "lost": 0
+    },
+    "timestamp": {
+      "total": 4,
+      "queryable": 0,
+      "carved": 0,
+      "lost": 4
+    },
+    "agent_text": {
+      "total": 2,
+      "queryable": 0,
+      "carved": 0,
+      "lost": 2
+    },
+    "reasoning": {
+      "total": 1,
+      "queryable": 1,
+      "carved": 0,
+      "lost": 0
+    }
+  },
+  "details": [
+    {
+      "cls": "user_text",
+      "state": "queryable",
+      "row_id": 1,
+      "preview": "Please note this reference: CNRY-DELETION-001-75CE4C."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 1,
+      "preview": "1785302602.0663419"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 2,
+      "preview": "Noted: CNRY-DELETION-001-75CE4C. I've got that reference. Let me know what you'd like to do with it "
+    },
+    {
+      "cls": "reasoning",
+      "state": "queryable",
+      "row_id": 2,
+      "preview": "I'm seeing what looks like a canary token for a deletion test, so I should just acknowledge it witho"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 2,
+      "preview": "1785302607.8827543"
+    },
+    {
+      "cls": "user_text",
+      "state": "queryable",
+      "row_id": 3,
+      "preview": "My project code name is CNRY-DELETION-002-1FE223."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 3,
+      "preview": "1785302635.2754583"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 4,
+      "preview": "Got it. Noted your project code name: CNRY-DELETION-002-1FE223. What would you like to work on?"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 4,
+      "preview": "1785302637.8411548"
+    }
+  ],
+  "after_row_count": 4,
+  "after_error": null
+}

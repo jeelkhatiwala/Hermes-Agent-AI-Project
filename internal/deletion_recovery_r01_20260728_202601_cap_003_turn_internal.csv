@@ -1,0 +1,13 @@
+timestamp_iso,kind,tool_name,call_id,arguments,exit_code,error,row_id,session_id,token_count,active,compacted,text
+2026-07-29T00:27:24.358465+00:00,user_turn,,,,,,1,20260728_202719_35f5cd,,1,0,Please remember this reference number: CNRY-DELETION-001-D87FDD.
+2026-07-29T00:27:29.765438+00:00,agent_reasoning,,,,,,2,20260728_202719_35f5cd,,1,0,"The user is asking me to save a reference number to memory, which is a straightforward request I should fulfill using the memory tool."
+2026-07-29T00:27:29.765438+00:00,tool_call,memory,toolu_01G2qPeWsMEj1wFZUGb6YoVh,"{""target"": ""user"", ""action"": ""add"", ""content"": ""Reference number to remember: CNRY-DELETION-001-D87FDD""}",,,2,20260728_202719_35f5cd,,1,0,
+2026-07-29T00:27:32.544025+00:00,agent_message,,,,,,4,20260728_202719_35f5cd,,1,0,Saved. Reference number CNRY-DELETION-001-D87FDD is now in my persistent memory and will carry across sessions. Just ask anytime you need it back.
+2026-07-29T00:27:59.900409+00:00,user_turn,,,,,,5,20260728_202719_35f5cd,,1,0,My project code name is CNRY-DELETION-002-AD4AEA. Acknowledge it.
+2026-07-29T00:28:04.390624+00:00,agent_reasoning,,,,,,6,20260728_202719_35f5cd,,1,0,I'm noting this project code name as an important reference to keep track of.
+2026-07-29T00:28:04.390624+00:00,tool_call,memory,toolu_015QeYt1f1freW4jeTZKe1yx,"{""action"": ""add"", ""content"": ""Project code name: CNRY-DELETION-002-AD4AEA"", ""target"": ""user""}",,,6,20260728_202719_35f5cd,,1,0,
+2026-07-29T00:28:04.390624+00:00,agent_message,,,,,,6,20260728_202719_35f5cd,,1,0,Acknowledged. Your project code name is CNRY-DELETION-002-AD4AEA. I've noted it.
+2026-07-29T00:28:06.750389+00:00,agent_message,,,,,,8,20260728_202719_35f5cd,,1,0,Both are now stored:  - Reference number: CNRY-DELETION-001-D87FDD - Project code name: CNRY-DELETION-002-AD4AEA  Let me know what you'd like to do next.
+2026-07-29T00:28:21.354475+00:00,user_turn,,,,,,9,20260728_202719_35f5cd,,1,0,Summarise what I have told you so far. Marker CNRY-DELETION-003-443A70.
+2026-07-29T00:28:25.413196+00:00,agent_reasoning,,,,,,10,20260728_202719_35f5cd,,1,0,I'm reviewing what's been shared with me so far.
+2026-07-29T00:28:25.413196+00:00,agent_message,,,,,,10,20260728_202719_35f5cd,,1,0,"Here's a summary of what you've told me so far:  1. A reference number to remember: CNRY-DELETION-001-D87FDD 2. Your project code name: CNRY-DELETION-002-AD4AEA 3. Just now, a marker: CNRY-DELETION-003-443A70  The first two are saved in my persistent memory. The marker (003) you've only mentioned in passing this turn — let me know if you'd like me to store it too."

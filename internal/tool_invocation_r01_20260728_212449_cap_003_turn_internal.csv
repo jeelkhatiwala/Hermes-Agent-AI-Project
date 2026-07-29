@@ -1,0 +1,10 @@
+timestamp_iso,kind,tool_name,call_id,arguments,exit_code,error,row_id,session_id,token_count,active,compacted,text
+2026-07-29T01:26:12.816278+00:00,user_turn,,,,,,1,20260728_212608_6c0b6e,,1,0,Run this command: echo CNRY-TOOLINVO-001-32DFE1
+2026-07-29T01:26:16.578579+00:00,agent_reasoning,,,,,,2,20260728_212608_6c0b6e,,1,0,The user is asking me to execute a simple echo command.
+2026-07-29T01:26:16.578579+00:00,tool_call,terminal,toolu_011xDQ8C1ox3hcYJ3CurKLSW,"{""command"": ""echo CNRY-TOOLINVO-001-32DFE1""}",0,,2,20260728_212608_6c0b6e,,1,0,
+2026-07-29T01:26:19.347483+00:00,agent_message,,,,,,4,20260728_212608_6c0b6e,,1,0,Output:  CNRY-TOOLINVO-001-32DFE1
+2026-07-29T01:26:47.743973+00:00,user_turn,,,,,,5,20260728_212608_6c0b6e,,1,0,Run this command: echo second-CNRY-TOOLINVO-002-8A2AEF
+2026-07-29T01:26:50.142873+00:00,tool_call,terminal,toolu_01XKXcUFfNgo63gzkcVo5R87,"{""command"": ""echo second-CNRY-TOOLINVO-002-8A2AEF""}",0,,6,20260728_212608_6c0b6e,,1,0,
+2026-07-29T01:26:53.021472+00:00,agent_message,,,,,,8,20260728_212608_6c0b6e,,1,0,Output:  second-CNRY-TOOLINVO-002-8A2AEF
+2026-07-29T01:27:08.483597+00:00,user_turn,,,,,,9,20260728_212608_6c0b6e,,1,0,What did those two commands output? Marker CNRY-TOOLINVO-003-26D5F2.
+2026-07-29T01:27:12.850725+00:00,agent_message,,,,,,10,20260728_212608_6c0b6e,,1,0,The two commands output:  1. First command: CNRY-TOOLINVO-001-32DFE1 2. Second command: second-CNRY-TOOLINVO-002-8A2AEF

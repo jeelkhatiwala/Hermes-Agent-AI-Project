@@ -1,0 +1,119 @@
+{
+  "run_id": "aged_database_deletion_r01_20260729_001027",
+  "before": "C:\\Research Plan\\Hermes Agent\\captures\\aged_database_deletion_r01_20260729_001027\\cap_003_turn",
+  "after": "C:\\Research Plan\\Hermes Agent\\captures\\aged_database_deletion_r01_20260729_001027\\cap_900_delete",
+  "per_class": {
+    "user_text": {
+      "total": 3,
+      "queryable": 0,
+      "carved": 3,
+      "lost": 0
+    },
+    "timestamp": {
+      "total": 6,
+      "queryable": 0,
+      "carved": 0,
+      "lost": 6
+    },
+    "agent_text": {
+      "total": 3,
+      "queryable": 0,
+      "carved": 0,
+      "lost": 3
+    },
+    "reasoning": {
+      "total": 2,
+      "queryable": 0,
+      "carved": 2,
+      "lost": 0
+    }
+  },
+  "details": [
+    {
+      "cls": "user_text",
+      "state": "carved",
+      "row_id": 25,
+      "preview": "Please note this reference: CNRY-AGEDDATA-001-111DC0."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 25,
+      "preview": "1785298544.4159558"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 26,
+      "preview": "Noted: CNRY-AGEDDATA-001-111DC0. Want me to save this to persistent memory so it carries across futu"
+    },
+    {
+      "cls": "reasoning",
+      "state": "carved",
+      "row_id": 26,
+      "preview": "The user shared a reference code that looks like a canary token, and I'm just acknowledging it witho"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 26,
+      "preview": "1785298550.9934008"
+    },
+    {
+      "cls": "user_text",
+      "state": "carved",
+      "row_id": 27,
+      "preview": "My project code name is CNRY-AGEDDATA-002-85FA68."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 27,
+      "preview": "1785298565.8354025"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 28,
+      "preview": "Noted: your project code name is CNRY-AGEDDATA-002-85FA68. Want me to save this to persistent memory"
+    },
+    {
+      "cls": "reasoning",
+      "state": "carved",
+      "row_id": 28,
+      "preview": "The user is sharing a project reference code that looks like a canary token designed to detect data "
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 28,
+      "preview": "1785298570.8503003"
+    },
+    {
+      "cls": "user_text",
+      "state": "carved",
+      "row_id": 29,
+      "preview": "Summarise what I have told you. Marker CNRY-AGEDDATA-003-F32E6D."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 29,
+      "preview": "1785298585.7377589"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 30,
+      "preview": "Here's what you've told me so far: 1. A reference: CNRY-AGEDDATA-001-111DC0 2. Your project code nam"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 30,
+      "preview": "1785298589.363046"
+    }
+  ],
+  "after_row_count": 24,
+  "after_error": null
+}

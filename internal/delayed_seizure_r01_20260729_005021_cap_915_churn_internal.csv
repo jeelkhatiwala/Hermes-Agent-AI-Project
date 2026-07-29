@@ -1,0 +1,31 @@
+timestamp_iso,kind,tool_name,call_id,arguments,exit_code,error,row_id,session_id,token_count,active,compacted,text
+2026-07-29T04:53:16.893158+00:00,user_turn,,,,,,7,20260729_005312_08c0c6,,1,0,Churn turn 1. Reply with one short sentence.
+2026-07-29T04:53:18.985934+00:00,agent_message,,,,,,8,20260729_005312_08c0c6,,1,0,Done.
+2026-07-29T04:53:32.588639+00:00,user_turn,,,,,,9,20260729_005328_1b5efb,,1,0,Churn turn 2. Reply with one short sentence.
+2026-07-29T04:53:34.704952+00:00,agent_message,,,,,,10,20260729_005328_1b5efb,,1,0,Churn turn 2 acknowledged.
+2026-07-29T04:53:48.349662+00:00,user_turn,,,,,,11,20260729_005343_b33386,,1,0,Churn turn 3. Reply with one short sentence.
+2026-07-29T04:53:52.019945+00:00,agent_message,,,,,,12,20260729_005343_b33386,,1,0,Done — turn 3 complete.
+2026-07-29T04:54:05.602871+00:00,user_turn,,,,,,13,20260729_005401_27a642,,1,0,Churn turn 4. Reply with one short sentence.
+2026-07-29T04:54:08.094770+00:00,agent_message,,,,,,14,20260729_005401_27a642,,1,0,Done.
+2026-07-29T04:54:21.768570+00:00,user_turn,,,,,,15,20260729_005417_0256f7,,1,0,Churn turn 5. Reply with one short sentence.
+2026-07-29T04:54:27.853348+00:00,agent_message,,,,,,16,20260729_005417_0256f7,,1,0,Understood — here's my one short sentence.
+2026-07-29T04:54:42.650126+00:00,user_turn,,,,,,17,20260729_005438_aa4692,,1,0,Churn turn 6. Reply with one short sentence.
+2026-07-29T04:54:46.177352+00:00,agent_message,,,,,,18,20260729_005438_aa4692,,1,0,Churn turn 6 complete.
+2026-07-29T04:54:59.942774+00:00,user_turn,,,,,,19,20260729_005455_2458f2,,1,0,Churn turn 7. Reply with one short sentence.
+2026-07-29T04:55:02.669477+00:00,agent_message,,,,,,20,20260729_005455_2458f2,,1,0,Done.
+2026-07-29T04:55:16.273309+00:00,user_turn,,,,,,21,20260729_005511_f18140,,1,0,Churn turn 8. Reply with one short sentence.
+2026-07-29T04:55:18.466182+00:00,agent_message,,,,,,22,20260729_005511_f18140,,1,0,Turn 8 done.
+2026-07-29T04:55:32.140144+00:00,user_turn,,,,,,23,20260729_005527_77cc84,,1,0,Churn turn 9. Reply with one short sentence.
+2026-07-29T04:55:34.888502+00:00,agent_message,,,,,,24,20260729_005527_77cc84,,1,0,Here's my one short sentence for churn turn 9.
+2026-07-29T04:55:48.571129+00:00,user_turn,,,,,,25,20260729_005544_7c9718,,1,0,Churn turn 10. Reply with one short sentence.
+2026-07-29T04:55:51.379463+00:00,agent_message,,,,,,26,20260729_005544_7c9718,,1,0,Churn complete—here's your one short sentence.
+2026-07-29T04:56:06.141013+00:00,user_turn,,,,,,27,20260729_005601_759ef9,,1,0,Churn turn 11. Reply with one short sentence.
+2026-07-29T04:56:08.697480+00:00,agent_message,,,,,,28,20260729_005601_759ef9,,1,0,Turn 11 done.
+2026-07-29T04:56:22.296170+00:00,user_turn,,,,,,29,20260729_005617_338c07,,1,0,Churn turn 12. Reply with one short sentence.
+2026-07-29T04:56:24.479007+00:00,agent_message,,,,,,30,20260729_005617_338c07,,1,0,Turn 12 done.
+2026-07-29T04:56:38.238527+00:00,user_turn,,,,,,31,20260729_005633_b2cd03,,1,0,Churn turn 13. Reply with one short sentence.
+2026-07-29T04:56:40.688334+00:00,agent_message,,,,,,32,20260729_005633_b2cd03,,1,0,Here's my one short sentence for churn turn 13.
+2026-07-29T04:56:54.378548+00:00,user_turn,,,,,,33,20260729_005649_87a2be,,1,0,Churn turn 14. Reply with one short sentence.
+2026-07-29T04:56:56.664453+00:00,agent_message,,,,,,34,20260729_005649_87a2be,,1,0,Churn turn 14 complete.
+2026-07-29T04:57:10.764115+00:00,user_turn,,,,,,35,20260729_005706_19fca1,,1,0,Churn turn 15. Reply with one short sentence.
+2026-07-29T04:57:13.430460+00:00,agent_message,,,,,,36,20260729_005706_19fca1,,1,0,"Turn 15 churned, one short sentence delivered."

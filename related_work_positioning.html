@@ -1,0 +1,127 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'><title>Related work and positioning</title><style>
+body{font:15px/1.65 -apple-system,Segoe UI,Roboto,sans-serif;max-width:880px;margin:2rem auto;padding:0 1.5rem;color:#1a1a1a}
+h1{font-size:1.7rem;border-bottom:2px solid #333;padding-bottom:.4rem}
+h2{font-size:1.2rem;margin-top:2rem;border-bottom:1px solid #ddd;padding-bottom:.3rem}
+h3{font-size:1.02rem;margin-top:1.5rem;color:#444}
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.92rem}
+th,td{border:1px solid #ddd;padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:#f6f8fa;font-weight:600}tr:nth-child(even){background:#fbfbfb}
+code{background:#f0f0f0;padding:.1rem .3rem;border-radius:3px;font-size:.88em;font-family:Consolas,monospace}
+blockquote{margin:.5rem 0;padding:.6rem 1rem;background:#f6f8fa;border-left:3px solid #999}
+ul{padding-left:1.4rem}li{margin:.25rem 0}hr{border:0;border-top:1px solid #eee;margin:1.6rem 0}
+a{color:#0366d6;text-decoration:none}
+</style></head><body><h1>Related work and positioning</h1>
+<p>Four prior papers bound this study. All four were checked directly rather than</p>
+<p>from memory. Where a claim below rests on an abstract rather than the full</p>
+<p>text, it says so.</p>
+<hr>
+<h2>The four</h2>
+<h3>Gruber &amp; Hilgert, &quot;Foundations for Agentic AI Investigations from the Forensic Analysis of OpenClaw&quot;, arXiv:2604.05589</h3>
+<p>Read in full. The closest prior work and the paper the advisor endorsed.</p>
+<p>Studies OpenClaw, a self-hosted personal AI assistant, using static code</p>
+<p>analysis plus Garfinkel differential forensic analysis over full disk images</p>
+<p>in a VirtualBox VM on Debian 13, with DFXML, Sleuthkit and <code>idifference2.py</code>.</p>
+<p>Proposes an <strong>Agent Artifact Taxonomy</strong> of five planes: Reasoning &amp; Cognition,</p>
+<p>Identity &amp; Configuration, Knowledge &amp; Recall, Communication &amp; I/O, Actions &amp;</p>
+<p>Effects. Validates it against AutoGen and ChatGPT mobile. Ships an open-source</p>
+<p><code>artifact-examiner</code> tool.</p>
+<p>Two findings matter for positioning.</p>
+<p><strong>OpenClaw soft-deletes.</strong> When a session is deleted the transcript file is</p>
+<p>renamed in place with a <code>.deleted.&lt;timestamp&gt;</code> suffix and dropped from the</p>
+<p><code>sessions.json</code> index, rather than being expunged. Storage is JSONL transcripts</p>
+<p>plus Markdown memory files plus an SQLite database with <code>sqlite-vec</code>.</p>
+<p><strong>They state two gaps explicitly.</strong> In their limitations: &quot;We also did not</p>
+<p>assess the durability of this evidence over extended periods.&quot; And: &quot;hands-on</p>
+<p>forensic analysis of additional agentic systems is needed to fully validate</p>
+<p>its generalizability.&quot;</p>
+<h3>Jeong, Lee &amp; Park, &quot;LangurTrace: Forensic analysis of local LLM applications&quot;, FSI:DI vol 54, art 301987, DFRWS APAC 2025</h3>
+<p>Abstract and published excerpts checked; full text not obtained.</p>
+<p>Studies LLM <strong>applications</strong> rather than agents: chat clients, backend</p>
+<p>runtimes, integrated platforms. Proposes a structured environment model</p>
+<p>splitting applications into backend runtime, client interface and integrated</p>
+<p>platform components, then classifies artifacts: chat records, uploaded files,</p>
+<p>generated files, model setup histories. Releases a KAPE-based open-source</p>
+<p>collection tool.</p>
+<p>Marks some components &quot;generally not recoverable&quot; as a qualitative judgement.</p>
+<p>Does not quantify how much survives, or how that changes with time or</p>
+<p>subsequent use. No tool execution, no agent memory, no autonomous behaviour,</p>
+<p>because the systems studied have none.</p>
+<p>An earlier note in this project claimed LangurTrace &quot;handles deletion</p>
+<p>recovery&quot;. That overstates it. It classifies recoverability qualitatively.</p>
+<h3>Murtuza, &quot;Forensic Implications of Localized AI: Artifact Analysis of Ollama, LM Studio, and llama.cpp&quot;, arXiv:2603.23996</h3>
+<p>Abstract checked; full text not obtained.</p>
+<p>Cross-platform analysis of local LLM <strong>runners</strong> on Windows and Linux, covering</p>
+<p>disk and memory artifacts: installation footprints, configuration files, model</p>
+<p>caches, prompt histories, network activity. Recovers plaintext prompt histories</p>
+<p>in structured JSON, model usage logs and file signatures.</p>
+<p>Reports &quot;significant differences in evidence persistence and location based on</p>
+<p>application architecture&quot;, but persistence here means where evidence lives and</p>
+<p>whether the architecture retains it, not how long it survives deletion.</p>
+<h3>Studiawan, Breitinger &amp; Scanlon, &quot;Towards a standardized methodology and dataset for evaluating LLM-based digital forensic timeline analysis&quot;, arXiv:2505.03100, FSI:DI vol 54, art 301982</h3>
+<p>Abstract and methodology excerpts checked; full text not obtained.</p>
+<p>Proposes, after the NIST Computer Forensic Tool Testing Program, a standardised</p>
+<p>way to evaluate LLMs performing timeline analysis. An LLM is given a Plaso</p>
+<p>super-timeline as CSV and asked to detect events, returning JSON with</p>
+<p>timestamp, event, matched keyword and log message. Evaluated with BLEU and</p>
+<p>ROUGE against ground truth.</p>
+<p><strong>This measures whether a model can read a timeline that already exists.</strong> This</p>
+<p>study measures whether the timeline exists on disk at all. Different objects.</p>
+<p>BLEU and ROUGE compare generated text against reference text and say nothing</p>
+<p>about byte survival in freed pages, so they are not adopted here. The paper is</p>
+<p>relevant for one thing: it centres log2timeline and Plaso, which is why this</p>
+<p>study emits <code>l2tcsv</code>.</p>
+<hr>
+<h2>Where this study sits</h2>
+<p>Prior work has built <strong>inventories</strong>: what artifacts exist and where. Murtuza</p>
+<p>and LangurTrace do this for LLM runners and applications; Gruber &amp; Hilgert do</p>
+<p>it for one agent and generalise it into a taxonomy.</p>
+<p>None measures <strong>durability</strong>: how much of what an agent recorded is still</p>
+<p>recoverable after a user deletes it, and how that changes as the agent keeps</p>
+<p>running.</p>
+<p>That is what this study measures, on a second agentic system, using an</p>
+<p>architecture that contrasts directly with the first.</p>
+<h2>The contrast worth leading with</h2>
+<table><tr><th></th><th>OpenClaw</th><th>Hermes</th></tr>
+<tr><td>Deletion</td><td>soft: transcript renamed <code>.deleted.&lt;ts&gt;</code></td><td>hard: <code>DELETE FROM</code> SQLite rows</td></tr>
+<tr><td>Conversation storage</td><td>JSONL transcript files</td><td>SQLite <code>messages</code> table</td></tr>
+<tr><td>Recovery after deletion</td><td>file is still on disk</td><td>requires carving freed pages</td></tr>
+<tr><td>Journal mode</td><td>not reported</td><td><code>delete</code>, WAL refused on buggy SQLite</td></tr>
+</table>
+<p>Two widely used self-hosted agents, opposite deletion architectures, entirely</p>
+<p>different recovery problems. That contrast is stronger positioning than</p>
+<p>&quot;nobody has studied Hermes&quot;, and it is checkable.</p>
+<h2>What is genuinely new here</h2>
+<p>Stated conservatively, with the basis for each.</p>
+<p>1. <strong>Quantitative durability of an agent&#x27;s execution record after deletion</strong>,</p>
+<p>per artifact class, with parameter sensitivity. Gruber &amp; Hilgert name this</p>
+<p>as something they did not do.</p>
+<p>2. <strong>A recovery window.</strong> Roughly 30% survives immediate seizure, 5.6% after</p>
+<p>continued agent use. No prior work in this area measures decay with</p>
+<p>subsequent activity.</p>
+<p>3. <strong>Timestamps never survive.</strong> 0 of 400, every scenario, every threshold at</p>
+<p>which they are measurable. Structural: stored as binary floats, so no string</p>
+<p>exists to carve. This is the answer to the question the project is named</p>
+<p>after, and it is a negative result.</p>
+<p>4. <strong>Survival falls with artifact length, monotonically.</strong> 71.4% at under 16</p>
+<p>characters down to 0% above 512. The opposite of the intuition, and it</p>
+<p>explains 44% of the apparent differences between artifact classes.</p>
+<p>5. <strong>Recoverability is a compile-time property.</strong> <code>secure_delete</code> is off in the</p>
+<p>Windows SQLite 3.45.1 build and on in the Debian build of the same version,</p>
+<p>giving opposite outcomes from identical version strings. An examiner cannot</p>
+<p>infer recoverability from a version number.</p>
+<p>6. <strong>Freelist carving recovers nothing.</strong> The textbook method, implemented by</p>
+<p>most SQLite carvers, returned zero conversation content. Everything</p>
+<p>recovered came from unallocated space inside pages still in use.</p>
+<p>7. <strong>A second agentic system</strong>, which Gruber &amp; Hilgert explicitly called for.</p>
+<h2>What is not new, and should not be claimed as such</h2>
+<p>The differential method is Garfinkel&#x27;s, applied to agents by Gruber &amp; Hilgert.</p>
+<p>The five-plane artifact taxonomy is theirs. Agent-generated artifacts being</p>
+<p>nondeterministic while structural artifacts stay deterministic is their</p>
+<p>finding; this study replicates it on a second system and adds that file</p>
+<p>*allocation* is deterministic too, sitting between the two layers they named.</p>
+<p>That agents keep recoverable local state is established by all three artifact</p>
+<p>papers. The contribution here is measuring how long it lasts.</p>
+<h2>Open</h2>
+<p>An unexplained asymmetry: agent replies survive at 22.3% while user prompts</p>
+<p>survive at 60.5% at equal length, and the gap holds inside every length bin.</p>
+<p>No mechanism has been established for this and none should be asserted.</p></body></html>

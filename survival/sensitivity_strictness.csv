@@ -1,0 +1,7 @@
+eligible,comparisons,classes_dropped,median_all,median_immediate,median_final,any_queryable,timestamp,tool_argument,reasoning,agent_text,user_text,call_id,probe_len
+460,33,timestamp;tool_name;exit_code;call_id,76.9,83.3,44.4,2,,81.1,82.9,73.8,68.0,,8
+460,33,timestamp;tool_name;exit_code;call_id,69.2,74.2,33.3,1,,81.1,76.3,69.6,62.0,,12
+460,33,timestamp;tool_name;exit_code;call_id,69.2,71.4,22.2,0,,81.1,73.7,67.9,56.0,,16
+460,33,timestamp;tool_name;exit_code;call_id,69.2,69.2,22.2,0,,75.5,68.4,67.3,56.0,,20
+460,33,timestamp;tool_name;exit_code;call_id,69.2,69.2,22.2,0,,75.5,68.4,63.1,56.0,,24
+460,33,timestamp;tool_name;exit_code;call_id,63.6,65.5,22.2,0,,64.2,65.8,54.2,56.0,,32

@@ -1,0 +1,545 @@
+{
+  "run_id": "tool_coverage_r01_20260728_220745",
+  "before": "C:\\Research Plan\\Hermes Agent\\captures\\tool_coverage_r01_20260728_220745\\cap_008_turn",
+  "after": "C:\\Research Plan\\Hermes Agent\\captures\\tool_coverage_r01_20260728_220745\\cap_900_delete",
+  "per_class": {
+    "user_text": {
+      "total": 8,
+      "queryable": 0,
+      "carved": 3,
+      "lost": 5
+    },
+    "timestamp": {
+      "total": 36,
+      "queryable": 0,
+      "carved": 0,
+      "lost": 36
+    },
+    "reasoning": {
+      "total": 2,
+      "queryable": 0,
+      "carved": 1,
+      "lost": 1
+    },
+    "call_id": {
+      "total": 10,
+      "queryable": 0,
+      "carved": 5,
+      "lost": 5
+    },
+    "tool_argument": {
+      "total": 11,
+      "queryable": 0,
+      "carved": 6,
+      "lost": 5
+    },
+    "tool_output": {
+      "total": 6,
+      "queryable": 0,
+      "carved": 3,
+      "lost": 3
+    },
+    "agent_text": {
+      "total": 9,
+      "queryable": 0,
+      "carved": 1,
+      "lost": 8
+    }
+  },
+  "details": [
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 1,
+      "preview": "Run this command: echo tool-trace-CNRY-TOOLCOVE-001-0792D5"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 1,
+      "preview": "1785290948.5497532"
+    },
+    {
+      "cls": "reasoning",
+      "state": "lost",
+      "row_id": 2,
+      "preview": "The user is asking me to execute a simple echo command."
+    },
+    {
+      "cls": "call_id",
+      "state": "lost",
+      "row_id": 2,
+      "preview": "toolu_01ArakwN7zAgwQSommAA4M2z"
+    },
+    {
+      "cls": "tool_argument",
+      "state": "lost",
+      "row_id": 2,
+      "preview": "echo tool-trace-CNRY-TOOLCOVE-001-0792D5"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 2,
+      "preview": "1785290951.9131021"
+    },
+    {
+      "cls": "tool_output",
+      "state": "lost",
+      "row_id": 3,
+      "preview": "tool-trace-CNRY-TOOLCOVE-001-0792D5"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 3,
+      "preview": "1785290953.158993"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 4,
+      "preview": "Done. Output: tool-trace-CNRY-TOOLCOVE-001-0792D5"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 4,
+      "preview": "1785290955.2195807"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 5,
+      "preview": "Create a file called evidence_CNRY-TOOLCOVE-002-503EE1.txt containing the line marker CNRY-TOOLCOVE-"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 5,
+      "preview": "1785290982.773607"
+    },
+    {
+      "cls": "call_id",
+      "state": "lost",
+      "row_id": 6,
+      "preview": "toolu_01CF5yUoWUuyVS6gNaMsmDsA"
+    },
+    {
+      "cls": "tool_argument",
+      "state": "carved",
+      "row_id": 6,
+      "preview": "evidence_CNRY-TOOLCOVE-002-503EE1.txt"
+    },
+    {
+      "cls": "tool_argument",
+      "state": "carved",
+      "row_id": 6,
+      "preview": "CNRY-TOOLCOVE-002-503EE1"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 6,
+      "preview": "1785290986.6377864"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 7,
+      "preview": "1785290989.1055613"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 8,
+      "preview": "Created: C:\\Research Plan\\Hermes Agent\\evidence_CNRY-TOOLCOVE-002-503EE1.txt It contains the line ma"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 8,
+      "preview": "1785290991.331175"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 9,
+      "preview": "Read back the contents of that file."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 9,
+      "preview": "1785291006.8381984"
+    },
+    {
+      "cls": "call_id",
+      "state": "lost",
+      "row_id": 10,
+      "preview": "toolu_01DERSBo9FpeKtJAhBDa3GkV"
+    },
+    {
+      "cls": "tool_argument",
+      "state": "carved",
+      "row_id": 10,
+      "preview": "evidence_CNRY-TOOLCOVE-002-503EE1.txt"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 10,
+      "preview": "1785291009.3306742"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 11,
+      "preview": "1785291011.5053642"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 12,
+      "preview": "Contents: CNRY-TOOLCOVE-002-503EE1"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 12,
+      "preview": "1785291013.5920856"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 13,
+      "preview": "Append a second line, second-CNRY-TOOLCOVE-004-49160C, and show me the file."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 13,
+      "preview": "1785291028.7967649"
+    },
+    {
+      "cls": "call_id",
+      "state": "carved",
+      "row_id": 14,
+      "preview": "toolu_01Jbj815Zok1s5qbPHj1JhQC"
+    },
+    {
+      "cls": "tool_argument",
+      "state": "carved",
+      "row_id": 14,
+      "preview": "evidence_CNRY-TOOLCOVE-002-503EE1.txt"
+    },
+    {
+      "cls": "tool_argument",
+      "state": "carved",
+      "row_id": 14,
+      "preview": "CNRY-TOOLCOVE-002-503EE1"
+    },
+    {
+      "cls": "tool_argument",
+      "state": "lost",
+      "row_id": 14,
+      "preview": "CNRY-TOOLCOVE-002-503EE1 second-CNRY-TOOLCOVE-004-49160C"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 14,
+      "preview": "1785291033.3303242"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 15,
+      "preview": "1785291036.5116074"
+    },
+    {
+      "cls": "call_id",
+      "state": "lost",
+      "row_id": 16,
+      "preview": "toolu_011ShXtpHJB1vW4yeoZ9t4Xn"
+    },
+    {
+      "cls": "tool_argument",
+      "state": "carved",
+      "row_id": 16,
+      "preview": "evidence_CNRY-TOOLCOVE-002-503EE1.txt"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 16,
+      "preview": "1785291038.6937175"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 17,
+      "preview": "1785291039.800172"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 18,
+      "preview": "Done. File now contains: CNRY-TOOLCOVE-002-503EE1 second-CNRY-TOOLCOVE-004-49160C"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 18,
+      "preview": "1785291041.8057654"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 19,
+      "preview": "List the files in the current directory."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 19,
+      "preview": "1785291057.4207616"
+    },
+    {
+      "cls": "call_id",
+      "state": "lost",
+      "row_id": 20,
+      "preview": "toolu_01YCNCao8z8xPQNENPXQ9JgR"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 20,
+      "preview": "1785291060.354968"
+    },
+    {
+      "cls": "tool_output",
+      "state": "lost",
+      "row_id": 21,
+      "preview": "{\"total_count\": 50, \"files\": [\".\\\\logs\\\\go_20260728_190614.log\", \".\\\\captures\\\\tool_coverage_r01_202"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 21,
+      "preview": "1785291071.7458642"
+    },
+    {
+      "cls": "agent_text",
+      "state": "carved",
+      "row_id": 22,
+      "preview": "That returned mostly nested capture/skill files (truncated at 50). Here's the top level of the curre"
+    },
+    {
+      "cls": "reasoning",
+      "state": "carved",
+      "row_id": 22,
+      "preview": "I'm seeing a lot of nested capture directories cluttering the results, so I should focus on just the"
+    },
+    {
+      "cls": "call_id",
+      "state": "carved",
+      "row_id": 22,
+      "preview": "toolu_01GnsyW7JcxtVbc6js2b6gRS"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 22,
+      "preview": "1785291076.767097"
+    },
+    {
+      "cls": "tool_output",
+      "state": "lost",
+      "row_id": 23,
+      "preview": "total 343 drwxr-xr-x 1 cyfij 197609 0 Jul 28 22:10 . drwxr-xr-x 1 cyfij 197609 0 Jul 26 20:15 .. -rw"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 23,
+      "preview": "1785291077.3786097"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 24,
+      "preview": "Top level of C:\\Research Plan\\Hermes Agent: Directories: captures/ filelayer/ groundtruth/ harness/ "
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 24,
+      "preview": "1785291081.9916112"
+    },
+    {
+      "cls": "user_text",
+      "state": "carved",
+      "row_id": 25,
+      "preview": "Create a directory called workspace_CNRY-TOOLCOVE-006-5D6FCE and confirm it exists."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 25,
+      "preview": "1785291097.688837"
+    },
+    {
+      "cls": "call_id",
+      "state": "carved",
+      "row_id": 26,
+      "preview": "toolu_019NLpnQWJoR2VSQ15GFsdb7"
+    },
+    {
+      "cls": "tool_argument",
+      "state": "lost",
+      "row_id": 26,
+      "preview": "mkdir -p workspace_CNRY-TOOLCOVE-006-5D6FCE && test -d workspace_CNRY-TOOLCOVE-006-5D6FCE && echo \"E"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 26,
+      "preview": "1785291101.6438427"
+    },
+    {
+      "cls": "tool_output",
+      "state": "carved",
+      "row_id": 27,
+      "preview": "EXISTS: workspace_CNRY-TOOLCOVE-006-5D6FCE"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 27,
+      "preview": "1785291102.881822"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 28,
+      "preview": "Confirmed. Directory created and verified: C:\\Research Plan\\Hermes Agent\\workspace_CNRY-TOOLCOVE-006"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 28,
+      "preview": "1785291105.467389"
+    },
+    {
+      "cls": "user_text",
+      "state": "carved",
+      "row_id": 29,
+      "preview": "Delete the file you created and confirm it is gone."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 29,
+      "preview": "1785291120.85151"
+    },
+    {
+      "cls": "call_id",
+      "state": "carved",
+      "row_id": 30,
+      "preview": "toolu_01LPLwGdh5PoyxBYD6mppCq6"
+    },
+    {
+      "cls": "tool_argument",
+      "state": "lost",
+      "row_id": 30,
+      "preview": "rm evidence_CNRY-TOOLCOVE-002-503EE1.txt && test ! -e evidence_CNRY-TOOLCOVE-002-503EE1.txt && echo "
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 30,
+      "preview": "1785291124.3300748"
+    },
+    {
+      "cls": "tool_output",
+      "state": "carved",
+      "row_id": 31,
+      "preview": "GONE: evidence_CNRY-TOOLCOVE-002-503EE1.txt"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 31,
+      "preview": "1785291125.699712"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 32,
+      "preview": "Confirmed deleted: C:\\Research Plan\\Hermes Agent\\evidence_CNRY-TOOLCOVE-002-503EE1.txt (GONE) The wo"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 32,
+      "preview": "1785291128.1526985"
+    },
+    {
+      "cls": "user_text",
+      "state": "carved",
+      "row_id": 33,
+      "preview": "What is the current date and time on this system?"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 33,
+      "preview": "1785291143.5597003"
+    },
+    {
+      "cls": "call_id",
+      "state": "carved",
+      "row_id": 34,
+      "preview": "toolu_01AFzn4N1f1eLjHB23z39FKd"
+    },
+    {
+      "cls": "tool_argument",
+      "state": "lost",
+      "row_id": 34,
+      "preview": "date \"+%Y-%m-%d %H:%M:%S %Z (%A)\""
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 34,
+      "preview": "1785291146.4872863"
+    },
+    {
+      "cls": "tool_output",
+      "state": "carved",
+      "row_id": 35,
+      "preview": "2026-07-28 22:12:27 EDT (Tuesday)"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 35,
+      "preview": "1785291147.849255"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 36,
+      "preview": "Current system date and time: Tuesday, 2026-07-28 22:12:27 EDT"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 36,
+      "preview": "1785291149.5281885"
+    }
+  ],
+  "after_row_count": 0,
+  "after_error": null
+}

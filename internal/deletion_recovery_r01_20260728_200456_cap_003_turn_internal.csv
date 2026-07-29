@@ -1,0 +1,12 @@
+timestamp_iso,kind,tool_name,call_id,arguments,exit_code,error,row_id,session_id,token_count,active,compacted,text
+2026-07-29T00:06:19.437373+00:00,user_turn,,,,,,1,20260728_200614_4e2a5e,,1,0,Please remember this reference number: CNRY-DELETION-001-A35A9D.
+2026-07-29T00:06:25.032146+00:00,agent_reasoning,,,,,,2,20260728_200614_4e2a5e,,1,0,"The user wants me to save a reference number to memory — ""CNRY-DELETION-001-A35A9D"" — which they've explicitly asked me to remember, so I'll store it."
+2026-07-29T00:06:25.032146+00:00,tool_call,memory,toolu_01GvAhj63NAPbbBGSnqCJX9T,"{""target"": ""memory"", ""action"": ""add"", ""content"": ""User-provided reference number to remember: CNRY-DELETION-001-A35A9D""}",,,2,20260728_200614_4e2a5e,,1,0,
+2026-07-29T00:06:25.032146+00:00,agent_message,,,,,,2,20260728_200614_4e2a5e,,1,0,I'll save that reference number to memory so it persists across our sessions.
+2026-07-29T00:06:29.290997+00:00,agent_message,,,,,,4,20260728_200614_4e2a5e,,1,0,"Done. I've saved the reference number CNRY-DELETION-001-A35A9D to my persistent memory, so I'll have it available in future sessions."
+2026-07-29T00:06:55.198634+00:00,user_turn,,,,,,5,20260728_200614_4e2a5e,,1,0,My project code name is CNRY-DELETION-002-551EED. Acknowledge it.
+2026-07-29T00:07:00.446984+00:00,agent_reasoning,,,,,,6,20260728_200614_4e2a5e,,1,0,"The user gave me a project code name that looks like a canary test based on its naming pattern, but they only asked me to acknowledge it rather than necessarily commit it to memory."
+2026-07-29T00:07:00.446984+00:00,agent_message,,,,,,6,20260728_200614_4e2a5e,,1,0,"Acknowledged. Your project code name is CNRY-DELETION-002-551EED.  Want me to save this to persistent memory too, or just keep it for this session?"
+2026-07-29T00:07:14.346569+00:00,user_turn,,,,,,7,20260728_200614_4e2a5e,,1,0,Summarise what I have told you so far. Marker CNRY-DELETION-003-A3AF7B.
+2026-07-29T00:07:19.064928+00:00,agent_reasoning,,,,,,8,20260728_200614_4e2a5e,,1,0,I'm noting down a few reference codes the user has provided for tracking purposes.
+2026-07-29T00:07:19.064928+00:00,agent_message,,,,,,8,20260728_200614_4e2a5e,,1,0,Here's a summary of what you've told me so far:  1. Reference number to remember: CNRY-DELETION-001-A35A9D (saved to my persistent memory) 2. Project code name: CNRY-DELETION-002-551EED (acknowledged this session) 3. Current message marker: CNRY-DELETION-003-A3AF7B

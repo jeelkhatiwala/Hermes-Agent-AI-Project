@@ -1,0 +1,23 @@
+﻿# Captured evidence and ground truth never belong in a shared repo.
+captures/
+filelayer/
+evidence/
+groundtruth/
+reconstruction/
+scoring/
+workdir/
+
+# Credentials. Hermes config carries API keys.
+*.env
+.env
+auth.json
+**/config.yaml
+
+# Acquisition test output contains full paths and hashes.
+provenance/acquisition/*/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

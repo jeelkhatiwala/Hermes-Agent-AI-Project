@@ -1,0 +1,6 @@
+timestamp_iso,kind,tool_name,call_id,arguments,exit_code,error,row_id,session_id,token_count,active,compacted,text
+2026-07-29T01:42:05.147619+00:00,user_turn,,,,,,1,20260728_214200_a1ae34,,1,0,List the days of the week. Marker CNRY-NONDETER-001-A950F7.
+2026-07-29T01:42:09.227750+00:00,agent_reasoning,,,,,,2,20260728_214200_a1ae34,,1,0,"The user is asking me to list the days of the week, and they've included a marker string along with that request."
+2026-07-29T01:42:09.227750+00:00,agent_message,,,,,,2,20260728_214200_a1ae34,,1,0,Monday Tuesday Wednesday Thursday Friday Saturday Sunday  Marker CNRY-NONDETER-001-A950F7.
+2026-07-29T01:42:36.646767+00:00,user_turn,,,,,,3,20260728_214200_a1ae34,,1,0,Now list the months. Marker CNRY-NONDETER-002-1A3CA6.
+2026-07-29T01:42:39.485943+00:00,agent_message,,,,,,4,20260728_214200_a1ae34,,1,0,January February March April May June July August September October November December  Marker CNRY-NONDETER-002-1A3CA6.

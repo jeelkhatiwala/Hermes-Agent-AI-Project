@@ -1,0 +1,125 @@
+{
+  "run_id": "aged_database_deletion_r01_20260729_004229",
+  "before": "C:\\Research Plan\\Hermes Agent\\captures\\aged_database_deletion_r01_20260729_004229\\cap_003_turn",
+  "after": "C:\\Research Plan\\Hermes Agent\\captures\\aged_database_deletion_r01_20260729_004229\\cap_900_delete",
+  "per_class": {
+    "user_text": {
+      "total": 3,
+      "queryable": 0,
+      "carved": 3,
+      "lost": 0
+    },
+    "timestamp": {
+      "total": 6,
+      "queryable": 0,
+      "carved": 0,
+      "lost": 6
+    },
+    "agent_text": {
+      "total": 3,
+      "queryable": 0,
+      "carved": 0,
+      "lost": 3
+    },
+    "reasoning": {
+      "total": 3,
+      "queryable": 0,
+      "carved": 3,
+      "lost": 0
+    }
+  },
+  "details": [
+    {
+      "cls": "user_text",
+      "state": "carved",
+      "row_id": 25,
+      "preview": "Please note this reference: CNRY-AGEDDATA-001-F40CD4."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 25,
+      "preview": "1785300454.680084"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 26,
+      "preview": "Noted: CNRY-AGEDDATA-001-F40CD4. I've got it recorded for this conversation. Let me know what you'd "
+    },
+    {
+      "cls": "reasoning",
+      "state": "carved",
+      "row_id": 26,
+      "preview": "The user has provided what appears to be a test or canary token rather than an actual request, so I'"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 26,
+      "preview": "1785300459.6088996"
+    },
+    {
+      "cls": "user_text",
+      "state": "carved",
+      "row_id": 27,
+      "preview": "My project code name is CNRY-AGEDDATA-002-5061D4."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 27,
+      "preview": "1785300474.5202408"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 28,
+      "preview": "Got it \u2014 your project code name is CNRY-AGEDDATA-002-5061D4. I'll keep that in mind. What would you "
+    },
+    {
+      "cls": "reasoning",
+      "state": "carved",
+      "row_id": 28,
+      "preview": "The user is sharing a reference code with me to acknowledge."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 28,
+      "preview": "1785300477.627231"
+    },
+    {
+      "cls": "user_text",
+      "state": "carved",
+      "row_id": 29,
+      "preview": "Summarise what I have told you. Marker CNRY-AGEDDATA-003-8A225D."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 29,
+      "preview": "1785300492.5513632"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 30,
+      "preview": "Here's a summary of what you've told me so far: 1. Reference: CNRY-AGEDDATA-001-F40CD4 2. Project co"
+    },
+    {
+      "cls": "reasoning",
+      "state": "carved",
+      "row_id": 30,
+      "preview": "Looking at what you've shared with me so far."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 30,
+      "preview": "1785300496.2376513"
+    }
+  ],
+  "after_row_count": 24,
+  "after_error": null
+}

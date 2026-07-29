@@ -1,0 +1,471 @@
+{
+ "run_id": "aged_database_deletion_r01_20260729_002627",
+ "scenario": "aged_database_deletion",
+ "description": "Fills the database with prior sessions before the test session, so deletion is measured against a fragmented store rather than an almost empty one. Controls for the objection that a clean database is a best case.",
+ "repetition": 1,
+ "started_utc": "2026-07-29T04:26:27.493124+00:00",
+ "environment": {
+  "captured_utc": "2026-07-29T04:26:28.532716+00:00",
+  "local_time": "2026-07-29T00:26:28.532716",
+  "tz_offset": -14400.0,
+  "platform": "win32",
+  "python": "3.11.9",
+  "python_executable": "C:\\Users\\cyfij\\AppData\\Local\\hermes\\hermes-agent\\venv\\Scripts\\python.exe",
+  "sqlite_version": "3.45.1",
+  "sqlite_source_id": "2024-01-30 16:01:20 e876e51a0ed5c5b3126f52e532044363a014bc594cfefa87ffb5b82257cc467a",
+  "sqlite_secure_delete_default": 0,
+  "sqlite_wal_reset_vulnerable": true,
+  "hermes_home": "C:\\Users\\cyfij\\AppData\\Local\\hermes",
+  "hermes_version_stdout": "Hermes Agent v0.19.0 (2026.7.20) \u00b7 upstream 533d633a \u00b7 local aff48958 (+1 carried commit)\nInstall directory: C:\\Users\\cyfij\\AppData\\Local\\hermes\\hermes-agent\nInstall method: git\nPython: 3.11.9\nOpenAI SDK: 2.24.0"
+ },
+ "pacing": {
+  "turn_delay_range_s": [
+   3.0,
+   12.0
+  ],
+  "session_gap_range_s": [
+   15.0,
+   45.0
+  ],
+  "turn_retries": 2,
+  "time_compression_note": "seconds standing in for hours; corpus is not longitudinal"
+ },
+ "static_trees_at_start": {
+  ".git": {
+   "present": false
+  },
+  "bin": {
+   "present": true,
+   "file_count": 3,
+   "total_bytes": 77222912,
+   "tree_sha256": "c1ea155f3a6c742c2e9f84e324404b5d64f80d6b8ebfc4048b6041c64831a01c"
+  },
+  "git": {
+   "present": false
+  },
+  "hermes-agent": {
+   "present": true,
+   "file_count": 122236,
+   "total_bytes": 1776332518,
+   "tree_sha256": "3289f5a5635b3473dc4f79d47f65b9b587528ce27a309aa58ed67cbce49ebf22"
+  },
+  "node_modules": {
+   "present": false
+  }
+ },
+ "activities": [
+  {
+   "index": 0,
+   "type": "pre_fill",
+   "canary": null,
+   "sessions_created": 12,
+   "utc": "2026-07-29T04:31:29.916871+00:00"
+  },
+  {
+   "index": 1,
+   "type": "user_turn",
+   "canary": "CNRY-AGEDDATA-001-A82528",
+   "prompt": "Please note this reference: CNRY-AGEDDATA-001-A82528.",
+   "sent_utc": "2026-07-29T04:31:29.916871+00:00",
+   "completed_utc": "2026-07-29T04:31:52.252733+00:00",
+   "duration_seconds": 22.328,
+   "returncode": 0,
+   "timed_out": false,
+   "stdout_len": 420,
+   "stderr": "\nsession_id: 20260729_003138_3d7205\n",
+   "attempts": [
+    {
+     "attempt": 1,
+     "returncode": 0,
+     "timed_out": false,
+     "seconds": 22.336
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "type": "user_turn",
+   "canary": "CNRY-AGEDDATA-002-78B36B",
+   "prompt": "My project code name is CNRY-AGEDDATA-002-78B36B.",
+   "sent_utc": "2026-07-29T04:31:53.314577+00:00",
+   "completed_utc": "2026-07-29T04:32:16.830549+00:00",
+   "duration_seconds": 23.516,
+   "returncode": 0,
+   "timed_out": false,
+   "stdout_len": 347,
+   "stderr": "\u21bb Resumed session 20260729_003138_3d7205 (1 user message, 2 total messages)\n\nsession_id: 20260729_003138_3d7205\n",
+   "attempts": [
+    {
+     "attempt": 1,
+     "returncode": 0,
+     "timed_out": false,
+     "seconds": 23.516
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "type": "user_turn",
+   "canary": "CNRY-AGEDDATA-003-5DD141",
+   "prompt": "Summarise what I have told you. Marker CNRY-AGEDDATA-003-5DD141.",
+   "sent_utc": "2026-07-29T04:32:17.897566+00:00",
+   "completed_utc": "2026-07-29T04:32:35.345425+00:00",
+   "duration_seconds": 17.453,
+   "returncode": 0,
+   "timed_out": false,
+   "stdout_len": 374,
+   "stderr": "\u21bb Resumed session 20260729_003138_3d7205 (2 user messages, 4 total messages)\n\nsession_id: 20260729_003138_3d7205\n",
+   "attempts": [
+    {
+     "attempt": 1,
+     "returncode": 0,
+     "timed_out": false,
+     "seconds": 17.448
+    }
+   ]
+  },
+  {
+   "index": 900,
+   "type": "delete_session",
+   "canary": null,
+   "target_session": "20260729_003138_3d7205",
+   "sent_utc": "2026-07-29T04:32:36.399172+00:00",
+   "completed_utc": "2026-07-29T04:32:37.360538+00:00",
+   "returncode": 0,
+   "stdout": "Deleted session '20260729_003138_3d7205'.\n",
+   "stderr": ""
+  }
+ ],
+ "diffs": [
+  {
+   "from": "prefill",
+   "to": "turn_1",
+   "added": [],
+   "removed": [],
+   "modified": [
+    "logs\\agent.log",
+    "logs\\errors.log",
+    "state.db"
+   ],
+   "change_count": 3
+  },
+  {
+   "from": "turn_1",
+   "to": "turn_2",
+   "added": [],
+   "removed": [],
+   "modified": [
+    "logs\\agent.log",
+    "logs\\errors.log",
+    "state.db"
+   ],
+   "change_count": 3
+  },
+  {
+   "from": "turn_2",
+   "to": "turn_3",
+   "added": [],
+   "removed": [],
+   "modified": [
+    "logs\\agent.log",
+    "logs\\errors.log",
+    "state.db"
+   ],
+   "change_count": 3
+  },
+  {
+   "from": "turn_3",
+   "to": "post_delete",
+   "added": [],
+   "removed": [],
+   "modified": [
+    "logs\\agent.log",
+    "logs\\errors.log",
+    "state.db"
+   ],
+   "change_count": 3
+  }
+ ],
+ "session_id": "20260729_003138_3d7205",
+ "ended_utc": "2026-07-29T04:32:38.417996+00:00",
+ "static_trees_at_end": {
+  ".git": {
+   "present": false
+  },
+  "bin": {
+   "present": true,
+   "file_count": 3,
+   "total_bytes": 77222912,
+   "tree_sha256": "c1ea155f3a6c742c2e9f84e324404b5d64f80d6b8ebfc4048b6041c64831a01c"
+  },
+  "git": {
+   "present": false
+  },
+  "hermes-agent": {
+   "present": true,
+   "file_count": 122236,
+   "total_bytes": 1776332518,
+   "tree_sha256": "3289f5a5635b3473dc4f79d47f65b9b587528ce27a309aa58ed67cbce49ebf22"
+  },
+  "node_modules": {
+   "present": false
+  }
+ },
+ "static_trees_changed": [],
+ "verification": {
+  "captures_total": 6,
+  "captures_expecting_canary": 3,
+  "captures_canary_verified": 3,
+  "all_canaries_verified": true,
+  "activities_logged": 5,
+  "journal_modes_seen": [
+   "rollback"
+  ],
+  "side_files_ever_present": []
+ },
+ "captures": [
+  {
+   "label": "pre",
+   "captured_utc": "2026-07-29T04:27:52.684262+00:00",
+   "monotonic": 1089344.734,
+   "file_count": 16,
+   "total_bytes": 3461346,
+   "files_copied": 16,
+   "files_linked": 0,
+   "journal_mode_on_disk": null,
+   "canary": null,
+   "canary_found_in": [],
+   "canary_verified": null,
+   "side_files_present": [],
+   "files": [],
+   "files_omitted": 16,
+   "full_manifest_sha256": "7d9500576faac34df6db2d158e54acd37147d7e2a2c60b471146532d3bd297e8",
+   "_note": "unchanged files omitted; full_manifest_sha256 covers all files as originally recorded"
+  },
+  {
+   "label": "prefill",
+   "captured_utc": "2026-07-29T04:31:29.916871+00:00",
+   "monotonic": 1089561.968,
+   "file_count": 560,
+   "total_bytes": 11080233,
+   "files_copied": 544,
+   "files_linked": 16,
+   "journal_mode_on_disk": "rollback",
+   "canary": null,
+   "canary_found_in": [],
+   "canary_verified": null,
+   "side_files_present": [],
+   "files": [
+    {
+     "path": "logs\\agent.log",
+     "bytes": 77726,
+     "sha256": "e654ffc05f7268c32baa860736d80db1b7926960bc2f87587fee18a93ab02e42",
+     "mtime_utc": "2026-07-29T04:31:21.698038+00:00",
+     "linked_from_previous": false,
+     "contained_canary": false
+    },
+    {
+     "path": "logs\\errors.log",
+     "bytes": 33696,
+     "sha256": "a4e6e50be022e7416fda00693e139de834cc1515d8ddb7d174346b2ab4a10dd2",
+     "mtime_utc": "2026-07-29T04:31:17.154597+00:00",
+     "linked_from_previous": false,
+     "contained_canary": false
+    },
+    {
+     "path": "state.db",
+     "bytes": 397312,
+     "sha256": "41ba04da1e57ef525a9fe943d3d34a0cf3a5cef64dfbb0777b224ce436afac27",
+     "mtime_utc": "2026-07-29T04:31:21.238121+00:00",
+     "linked_from_previous": false,
+     "contained_canary": false
+    }
+   ],
+   "files_omitted": 557,
+   "full_manifest_sha256": "ea93c3cc66536f7c12e368b907767b9fd4e8495f0e11b8b0ea74ec37c7dd3fae",
+   "_note": "unchanged files omitted; full_manifest_sha256 covers all files as originally recorded"
+  },
+  {
+   "label": "turn_1",
+   "captured_utc": "2026-07-29T04:31:53.306264+00:00",
+   "monotonic": 1089585.343,
+   "file_count": 560,
+   "total_bytes": 11114101,
+   "files_copied": 4,
+   "files_linked": 556,
+   "journal_mode_on_disk": "rollback",
+   "canary": "CNRY-AGEDDATA-001-A82528",
+   "canary_found_in": [
+    "logs\\agent.log",
+    "state.db"
+   ],
+   "canary_verified": true,
+   "side_files_present": [],
+   "files": [
+    {
+     "path": "logs\\agent.log",
+     "bytes": 84210,
+     "sha256": "9a83c66644b83b24c425288ad6561faa7b9fbb36b53db04cec9cbb05c87d973c",
+     "mtime_utc": "2026-07-29T04:31:51.921635+00:00",
+     "linked_from_previous": false,
+     "contained_canary": true
+    },
+    {
+     "path": "logs\\errors.log",
+     "bytes": 36504,
+     "sha256": "04725156a7674d616ae31c278fffeff959fddc81e3d5ad34e764e44bfc61c113",
+     "mtime_utc": "2026-07-29T04:31:40.932174+00:00",
+     "linked_from_previous": false,
+     "contained_canary": false
+    },
+    {
+     "path": "state.db",
+     "bytes": 421888,
+     "sha256": "ae434227859a68c42df239af32513d3cc5f7378bc07d48f88540d438715d58c3",
+     "mtime_utc": "2026-07-29T04:31:51.446751+00:00",
+     "linked_from_previous": false,
+     "contained_canary": true
+    }
+   ],
+   "files_omitted": 557,
+   "full_manifest_sha256": "e6be273e82c0b46316facac821fce565ca5a57f1a09d37a67168aa151e153b6d",
+   "_note": "unchanged files omitted; full_manifest_sha256 covers all files as originally recorded"
+  },
+  {
+   "label": "turn_2",
+   "captured_utc": "2026-07-29T04:32:17.897090+00:00",
+   "monotonic": 1089609.937,
+   "file_count": 560,
+   "total_bytes": 11127484,
+   "files_copied": 4,
+   "files_linked": 556,
+   "journal_mode_on_disk": "rollback",
+   "canary": "CNRY-AGEDDATA-002-78B36B",
+   "canary_found_in": [
+    "logs\\agent.log",
+    "state.db"
+   ],
+   "canary_verified": true,
+   "side_files_present": [],
+   "files": [
+    {
+     "path": "logs\\agent.log",
+     "bytes": 90689,
+     "sha256": "ca2ce4b48b94f67f856ace86bdbaf970d93268e5568c1c72f93b22598a24ade7",
+     "mtime_utc": "2026-07-29T04:32:16.495955+00:00",
+     "linked_from_previous": false,
+     "contained_canary": true
+    },
+    {
+     "path": "logs\\errors.log",
+     "bytes": 39312,
+     "sha256": "ba723bb312a388802d323b8f7cb53f48a54890c3152e0991bca600a60c54dfc7",
+     "mtime_utc": "2026-07-29T04:32:04.533221+00:00",
+     "linked_from_previous": false,
+     "contained_canary": false
+    },
+    {
+     "path": "state.db",
+     "bytes": 425984,
+     "sha256": "68b88e2c53cddc0f867803a98f75299620e722063ca69c2069837c4d21e7d6e2",
+     "mtime_utc": "2026-07-29T04:32:15.974988+00:00",
+     "linked_from_previous": false,
+     "contained_canary": true
+    }
+   ],
+   "files_omitted": 557,
+   "full_manifest_sha256": "1b0292a5cd567ebb1fcea0691ecdfd0f95a8a2d68ecca67e899b5546ffbafaf6",
+   "_note": "unchanged files omitted; full_manifest_sha256 covers all files as originally recorded"
+  },
+  {
+   "label": "turn_3",
+   "captured_utc": "2026-07-29T04:32:36.399172+00:00",
+   "monotonic": 1089628.437,
+   "file_count": 560,
+   "total_bytes": 11136786,
+   "files_copied": 4,
+   "files_linked": 556,
+   "journal_mode_on_disk": "rollback",
+   "canary": "CNRY-AGEDDATA-003-5DD141",
+   "canary_found_in": [
+    "logs\\agent.log",
+    "state.db"
+   ],
+   "canary_verified": true,
+   "side_files_present": [],
+   "files": [
+    {
+     "path": "logs\\agent.log",
+     "bytes": 97183,
+     "sha256": "8d963778699977ca17a628af5d9ec4f44a589db6d4a1c223f5c0d16dba7a7e3c",
+     "mtime_utc": "2026-07-29T04:32:35.013271+00:00",
+     "linked_from_previous": false,
+     "contained_canary": true
+    },
+    {
+     "path": "logs\\errors.log",
+     "bytes": 42120,
+     "sha256": "93364963432812599ff24c6f4f99155c5ccc47df2325cd3582c9d75705149d77",
+     "mtime_utc": "2026-07-29T04:32:29.011267+00:00",
+     "linked_from_previous": false,
+     "contained_canary": false
+    },
+    {
+     "path": "state.db",
+     "bytes": 425984,
+     "sha256": "4a254e7a5b94f58c4cd255828bbf89ec709e4b84dff670ee3915461f036a58f2",
+     "mtime_utc": "2026-07-29T04:32:34.510759+00:00",
+     "linked_from_previous": false,
+     "contained_canary": true
+    }
+   ],
+   "files_omitted": 557,
+   "full_manifest_sha256": "c5b70a1591bbc8539468af8740a278e7b4a64ccdb5d86572a45cc12df3f8ac6c",
+   "_note": "unchanged files omitted; full_manifest_sha256 covers all files as originally recorded"
+  },
+  {
+   "label": "post_delete",
+   "captured_utc": "2026-07-29T04:32:38.417996+00:00",
+   "monotonic": 1089630.468,
+   "file_count": 560,
+   "total_bytes": 11137642,
+   "files_copied": 3,
+   "files_linked": 557,
+   "journal_mode_on_disk": "rollback",
+   "canary": null,
+   "canary_found_in": [],
+   "canary_verified": null,
+   "side_files_present": [],
+   "files": [
+    {
+     "path": "logs\\agent.log",
+     "bytes": 97611,
+     "sha256": "fc86b35fd50db45509c00e237bf2734c8847804502c119eaeed2e17f5dea6506",
+     "mtime_utc": "2026-07-29T04:32:37.300452+00:00",
+     "linked_from_previous": false,
+     "contained_canary": false
+    },
+    {
+     "path": "logs\\errors.log",
+     "bytes": 42548,
+     "sha256": "afd0e220bfc599f59214b89cabba36f5142fa4b9543f394ed92d399aeb6c95b6",
+     "mtime_utc": "2026-07-29T04:32:37.302453+00:00",
+     "linked_from_previous": false,
+     "contained_canary": false
+    },
+    {
+     "path": "state.db",
+     "bytes": 425984,
+     "sha256": "22d9ceb45cf98c4959acc5b878f17c60df787f4b1980a491e8da7e910c3d16fc",
+     "mtime_utc": "2026-07-29T04:32:37.318099+00:00",
+     "linked_from_previous": false,
+     "contained_canary": false
+    }
+   ],
+   "files_omitted": 557,
+   "full_manifest_sha256": "3a07692c0c9b8e7e93254a1707752a9608dca377d3ead37993ca0ffae1c42234",
+   "_note": "unchanged files omitted; full_manifest_sha256 covers all files as originally recorded"
+  }
+ ],
+ "_slimmed_utc": "2026-07-29T19:27:18+00:00"
+}

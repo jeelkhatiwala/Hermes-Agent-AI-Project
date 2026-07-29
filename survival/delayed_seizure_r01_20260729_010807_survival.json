@@ -1,0 +1,437 @@
+{
+  "run_id": "delayed_seizure_r01_20260729_010807",
+  "before": "C:\\Research Plan\\Hermes Agent\\captures\\delayed_seizure_r01_20260729_010807\\cap_915_churn",
+  "after": "C:\\Research Plan\\Hermes Agent\\captures\\delayed_seizure_r01_20260729_010807\\cap_900_delete",
+  "per_class": {
+    "user_text": {
+      "total": 15,
+      "queryable": 0,
+      "carved": 0,
+      "lost": 15
+    },
+    "timestamp": {
+      "total": 30,
+      "queryable": 0,
+      "carved": 0,
+      "lost": 30
+    },
+    "agent_text": {
+      "total": 15,
+      "queryable": 0,
+      "carved": 0,
+      "lost": 15
+    },
+    "reasoning": {
+      "total": 7,
+      "queryable": 0,
+      "carved": 0,
+      "lost": 7
+    }
+  },
+  "details": [
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 9,
+      "preview": "Churn turn 1. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 9,
+      "preview": "1785301866.8780332"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 10,
+      "preview": "Got it \u2014 ready when you are."
+    },
+    {
+      "cls": "reasoning",
+      "state": "lost",
+      "row_id": 10,
+      "preview": "The user is asking for a straightforward, concise response."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 10,
+      "preview": "1785301870.8206549"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 11,
+      "preview": "Churn turn 2. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 11,
+      "preview": "1785301884.3677924"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 12,
+      "preview": "Understood, standing by for your next request."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 12,
+      "preview": "1785301886.8991566"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 13,
+      "preview": "Churn turn 3. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 13,
+      "preview": "1785301900.4900248"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 14,
+      "preview": "Understood, here's my one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 14,
+      "preview": "1785301902.9021025"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 15,
+      "preview": "Churn turn 4. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 15,
+      "preview": "1785301916.6334963"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 16,
+      "preview": "Understood, standing by for the next task."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 16,
+      "preview": "1785301918.7988608"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 17,
+      "preview": "Churn turn 5. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 17,
+      "preview": "1785301932.494763"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 18,
+      "preview": "Understood, here's my one short sentence as requested."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 18,
+      "preview": "1785301941.1940577"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 19,
+      "preview": "Churn turn 6. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 19,
+      "preview": "1785301956.0662909"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 20,
+      "preview": "Understood \u2014 standing by for your next instruction."
+    },
+    {
+      "cls": "reasoning",
+      "state": "lost",
+      "row_id": 20,
+      "preview": "The user is looking for a brief, straightforward response."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 20,
+      "preview": "1785301959.2595427"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 21,
+      "preview": "Churn turn 7. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 21,
+      "preview": "1785301972.7812514"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 22,
+      "preview": "Understood \u2014 standing by for whatever you need next."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 22,
+      "preview": "1785301975.7986102"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 23,
+      "preview": "Churn turn 8. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 23,
+      "preview": "1785301989.5397036"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 24,
+      "preview": "Understood \u2014 standing by for your next task."
+    },
+    {
+      "cls": "reasoning",
+      "state": "lost",
+      "row_id": 24,
+      "preview": "The user is asking me to keep my response brief and straightforward."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 24,
+      "preview": "1785301996.4898868"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 25,
+      "preview": "Churn turn 9. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 25,
+      "preview": "1785302010.0398092"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 26,
+      "preview": "Understood \u2014 ready for the next step whenever you are."
+    },
+    {
+      "cls": "reasoning",
+      "state": "lost",
+      "row_id": 26,
+      "preview": "This looks like a straightforward request to respond with a single sentence, though I notice the pro"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 26,
+      "preview": "1785302015.332792"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 27,
+      "preview": "Churn turn 10. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 27,
+      "preview": "1785302029.0109968"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 28,
+      "preview": "Understood\u2014here's my one short sentence as requested."
+    },
+    {
+      "cls": "reasoning",
+      "state": "lost",
+      "row_id": 28,
+      "preview": "This looks straightforward\u2014I'm being asked to respond with a short sentence, and I notice the projec"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 28,
+      "preview": "1785302034.3875885"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 29,
+      "preview": "Churn turn 11. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 29,
+      "preview": "1785302049.3802392"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 30,
+      "preview": "Nothing to churn here \u2014 ready when you are."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 30,
+      "preview": "1785302052.047915"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 31,
+      "preview": "Churn turn 12. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 31,
+      "preview": "1785302065.707249"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 32,
+      "preview": "Working steadily through turn 12 \u2014 all systems nominal."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 32,
+      "preview": "1785302068.9351337"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 33,
+      "preview": "Churn turn 13. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 33,
+      "preview": "1785302082.42607"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 34,
+      "preview": "Turn 13 acknowledged \u2014 standing by for your next instruction."
+    },
+    {
+      "cls": "reasoning",
+      "state": "lost",
+      "row_id": 34,
+      "preview": "The user is asking for a straightforward, concise response."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 34,
+      "preview": "1785302085.529783"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 35,
+      "preview": "Churn turn 14. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 35,
+      "preview": "1785302099.14037"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 36,
+      "preview": "Turn 14 done \u2014 one short sentence, as requested."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 36,
+      "preview": "1785302101.4368699"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 37,
+      "preview": "Churn turn 15. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 37,
+      "preview": "1785302115.187396"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 38,
+      "preview": "Understood \u2014 here's your short sentence for turn 15."
+    },
+    {
+      "cls": "reasoning",
+      "state": "lost",
+      "row_id": 38,
+      "preview": "The user is asking for a straightforward, concise response without elaboration."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 38,
+      "preview": "1785302118.5594118"
+    }
+  ],
+  "after_row_count": 0,
+  "after_error": null
+}

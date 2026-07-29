@@ -1,0 +1,263 @@
+{
+  "run_id": "memory_lifecycle_r01_20260728_222856",
+  "before": "C:\\Research Plan\\Hermes Agent\\captures\\memory_lifecycle_r01_20260728_222856\\cap_s2_002",
+  "after": "C:\\Research Plan\\Hermes Agent\\captures\\memory_lifecycle_r01_20260728_222856\\cap_900_delete",
+  "per_class": {
+    "user_text": {
+      "total": 5,
+      "queryable": 0,
+      "carved": 3,
+      "lost": 2
+    },
+    "timestamp": {
+      "total": 16,
+      "queryable": 0,
+      "carved": 0,
+      "lost": 16
+    },
+    "reasoning": {
+      "total": 3,
+      "queryable": 0,
+      "carved": 1,
+      "lost": 2
+    },
+    "call_id": {
+      "total": 3,
+      "queryable": 0,
+      "carved": 2,
+      "lost": 1
+    },
+    "tool_argument": {
+      "total": 4,
+      "queryable": 0,
+      "carved": 3,
+      "lost": 1
+    },
+    "agent_text": {
+      "total": 5,
+      "queryable": 0,
+      "carved": 2,
+      "lost": 3
+    }
+  },
+  "details": [
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 1,
+      "preview": "Please remember that my project is called CNRY-MEMORYLI-001-C0085E."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 1,
+      "preview": "1785292219.1608238"
+    },
+    {
+      "cls": "reasoning",
+      "state": "lost",
+      "row_id": 2,
+      "preview": "I'm storing this in memory."
+    },
+    {
+      "cls": "call_id",
+      "state": "lost",
+      "row_id": 2,
+      "preview": "toolu_01PEauvVgraU5eiZ7UpHNZcC"
+    },
+    {
+      "cls": "tool_argument",
+      "state": "lost",
+      "row_id": 2,
+      "preview": "User's project is called CNRY-MEMORYLI-001-C0085E."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 2,
+      "preview": "1785292223.6070912"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 3,
+      "preview": "1785292223.6312716"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 4,
+      "preview": "Saved. Your project name CNRY-MEMORYLI-001-C0085E is now in memory and I'll remember it across sessi"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 4,
+      "preview": "1785292226.0491014"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 5,
+      "preview": "Also remember I prefer metric units. Marker CNRY-MEMORYLI-002-5AD86D."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 5,
+      "preview": "1785292253.9044905"
+    },
+    {
+      "cls": "reasoning",
+      "state": "lost",
+      "row_id": 6,
+      "preview": "The user wants me to remember their preference for metric units, though there's an odd marker string"
+    },
+    {
+      "cls": "call_id",
+      "state": "carved",
+      "row_id": 6,
+      "preview": "toolu_01MpiPcjtjNjnQnxaNyJEKYG"
+    },
+    {
+      "cls": "tool_argument",
+      "state": "carved",
+      "row_id": 6,
+      "preview": "User prefers metric units."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 6,
+      "preview": "1785292262.3174691"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 7,
+      "preview": "1785292262.3476348"
+    },
+    {
+      "cls": "agent_text",
+      "state": "carved",
+      "row_id": 8,
+      "preview": "Done \u2014 I'll use metric units going forward."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 8,
+      "preview": "1785292264.3077126"
+    },
+    {
+      "cls": "user_text",
+      "state": "carved",
+      "row_id": 9,
+      "preview": "What do you remember about me so far? Marker CNRY-MEMORYLI-003-E564A8."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 9,
+      "preview": "1785292279.2491608"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 10,
+      "preview": "Here's what I have saved about you: 1. Your project is called CNRY-MEMORYLI-001-C0085E. 2. You prefe"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 10,
+      "preview": "1785292282.7996428"
+    },
+    {
+      "cls": "user_text",
+      "state": "carved",
+      "row_id": 11,
+      "preview": "Actually the project name changed. It's now new-CNRY-MEMORYLI-004-156C0A. Update your memory."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 11,
+      "preview": "1785292297.5480046"
+    },
+    {
+      "cls": "reasoning",
+      "state": "carved",
+      "row_id": 12,
+      "preview": "I need to update the project name in memory."
+    },
+    {
+      "cls": "call_id",
+      "state": "carved",
+      "row_id": 12,
+      "preview": "toolu_01Mf4idLdSyie1aJZrZV3PSs"
+    },
+    {
+      "cls": "tool_argument",
+      "state": "carved",
+      "row_id": 12,
+      "preview": "CNRY-MEMORYLI-001-C0085E"
+    },
+    {
+      "cls": "tool_argument",
+      "state": "carved",
+      "row_id": 12,
+      "preview": "User's project is called new-CNRY-MEMORYLI-004-156C0A."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 12,
+      "preview": "1785292301.2801702"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 13,
+      "preview": "1785292301.3039086"
+    },
+    {
+      "cls": "agent_text",
+      "state": "carved",
+      "row_id": 14,
+      "preview": "Updated \u2014 your project is now recorded as new-CNRY-MEMORYLI-004-156C0A."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 14,
+      "preview": "1785292304.4318507"
+    },
+    {
+      "cls": "user_text",
+      "state": "carved",
+      "row_id": 15,
+      "preview": "Save all of that to memory now. Marker CNRY-MEMORYLI-005-C25CBC."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 15,
+      "preview": "1785292319.1941211"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 16,
+      "preview": "Everything is already saved to persistent memory \u2014 no further action needed. Current state: 1. Your "
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 16,
+      "preview": "1785292323.1475785"
+    }
+  ],
+  "after_row_count": 4,
+  "after_error": null
+}

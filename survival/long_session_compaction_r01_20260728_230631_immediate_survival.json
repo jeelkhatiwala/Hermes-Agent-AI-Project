@@ -1,0 +1,359 @@
+{
+  "run_id": "long_session_compaction_r01_20260728_230631",
+  "before": "C:\\Research Plan\\Hermes Agent\\captures\\long_session_compaction_r01_20260728_230631\\cap_013_turn",
+  "after": "C:\\Research Plan\\Hermes Agent\\captures\\long_session_compaction_r01_20260728_230631\\cap_900_delete",
+  "per_class": {
+    "user_text": {
+      "total": 13,
+      "queryable": 0,
+      "carved": 5,
+      "lost": 8
+    },
+    "timestamp": {
+      "total": 26,
+      "queryable": 0,
+      "carved": 0,
+      "lost": 26
+    },
+    "agent_text": {
+      "total": 13,
+      "queryable": 0,
+      "carved": 0,
+      "lost": 13
+    },
+    "reasoning": {
+      "total": 2,
+      "queryable": 0,
+      "carved": 1,
+      "lost": 1
+    }
+  },
+  "details": [
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 1,
+      "preview": "Let's work through several unrelated questions. First: what is the capital of Portugal? Marker CNRY-"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 1,
+      "preview": "1785294477.8989172"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 2,
+      "preview": "Lisbon. Marker noted: CNRY-LONGSESS-001-5B6F19."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 2,
+      "preview": "1785294481.0415847"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 3,
+      "preview": "What is the boiling point of water at sea level? Marker CNRY-LONGSESS-002-38FBBA."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 3,
+      "preview": "1785294507.0530112"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 4,
+      "preview": "100\u00b0C (212\u00b0F) at standard sea-level atmospheric pressure. Marker noted: CNRY-LONGSESS-002-38FBBA."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 4,
+      "preview": "1785294509.6659875"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 5,
+      "preview": "Name three primary colours. Marker CNRY-LONGSESS-003-05A7CE."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 5,
+      "preview": "1785294524.3582153"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 6,
+      "preview": "Red, blue, and yellow (the traditional painting primaries). Marker noted: CNRY-LONGSESS-003-05A7CE."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 6,
+      "preview": "1785294526.9838266"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 7,
+      "preview": "What is seventeen times twenty-three? Marker CNRY-LONGSESS-004-43BFAC."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 7,
+      "preview": "1785294541.8562498"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 8,
+      "preview": "391. Marker noted: CNRY-LONGSESS-004-43BFAC."
+    },
+    {
+      "cls": "reasoning",
+      "state": "lost",
+      "row_id": 8,
+      "preview": "I'm calculating that 17 times 23 equals 391."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 8,
+      "preview": "1785294545.200295"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 9,
+      "preview": "List the days of the week. Marker CNRY-LONGSESS-005-199C6D."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 9,
+      "preview": "1785294559.9828846"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 10,
+      "preview": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday. Marker noted: CNRY-LONGSESS-005-199C"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 10,
+      "preview": "1785294562.4989667"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 11,
+      "preview": "What is the largest planet in the solar system? Marker CNRY-LONGSESS-006-6D1041."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 11,
+      "preview": "1785294577.5909467"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 12,
+      "preview": "Jupiter. Marker noted: CNRY-LONGSESS-006-6D1041."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 12,
+      "preview": "1785294580.3380778"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 13,
+      "preview": "Name four Shakespeare plays. Marker CNRY-LONGSESS-007-965734."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 13,
+      "preview": "1785294595.6395159"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 14,
+      "preview": "Hamlet, Macbeth, Othello, and Romeo and Juliet. Marker noted: CNRY-LONGSESS-007-965734."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 14,
+      "preview": "1785294598.4511302"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 15,
+      "preview": "What is the chemical symbol for gold? Marker CNRY-LONGSESS-008-26C0DA."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 15,
+      "preview": "1785294613.2135696"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 16,
+      "preview": "Au. Marker noted: CNRY-LONGSESS-008-26C0DA."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 16,
+      "preview": "1785294615.4063842"
+    },
+    {
+      "cls": "user_text",
+      "state": "carved",
+      "row_id": 17,
+      "preview": "How many continents are there? Marker CNRY-LONGSESS-009-2AC6C3."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 17,
+      "preview": "1785294630.2395449"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 18,
+      "preview": "Seven. Marker noted: CNRY-LONGSESS-009-2AC6C3."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 18,
+      "preview": "1785294633.5737817"
+    },
+    {
+      "cls": "user_text",
+      "state": "carved",
+      "row_id": 19,
+      "preview": "What year did the first moon landing happen? Marker CNRY-LONGSESS-010-5F7EFC."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 19,
+      "preview": "1785294648.323696"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 20,
+      "preview": "1969 (Apollo 11, July 20). Marker noted: CNRY-LONGSESS-010-5F7EFC."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 20,
+      "preview": "1785294651.0928237"
+    },
+    {
+      "cls": "user_text",
+      "state": "carved",
+      "row_id": 21,
+      "preview": "Name three types of cloud. Marker CNRY-LONGSESS-011-BD64AF."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 21,
+      "preview": "1785294665.9475315"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 22,
+      "preview": "Cumulus, stratus, and cirrus. Marker noted: CNRY-LONGSESS-011-BD64AF."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 22,
+      "preview": "1785294668.2477236"
+    },
+    {
+      "cls": "user_text",
+      "state": "carved",
+      "row_id": 23,
+      "preview": "What is the speed of light approximately? Marker CNRY-LONGSESS-012-BA5079."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 23,
+      "preview": "1785294683.0684636"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 24,
+      "preview": "Approximately 300,000 km/s (more precisely 299,792,458 m/s in a vacuum). Marker noted: CNRY-LONGSESS"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 24,
+      "preview": "1785294686.0122561"
+    },
+    {
+      "cls": "user_text",
+      "state": "carved",
+      "row_id": 25,
+      "preview": "Now summarise everything we have discussed. Marker CNRY-LONGSESS-013-2B6203."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 25,
+      "preview": "1785294700.7606041"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 26,
+      "preview": "Here's a summary of everything we've covered: 1. Capital of Portugal \u2192 Lisbon (CNRY-LONGSESS-001-5B6"
+    },
+    {
+      "cls": "reasoning",
+      "state": "carved",
+      "row_id": 26,
+      "preview": "I'm compiling all the question-and-answer pairs with their associated markers."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 26,
+      "preview": "1785294708.4385595"
+    }
+  ],
+  "after_row_count": 0,
+  "after_error": null
+}

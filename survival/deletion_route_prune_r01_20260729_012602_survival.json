@@ -1,0 +1,95 @@
+{
+  "run_id": "deletion_route_prune_r01_20260729_012602",
+  "before": "C:\\Research Plan\\Hermes Agent\\captures\\deletion_route_prune_r01_20260729_012602\\cap_002_turn",
+  "after": "C:\\Research Plan\\Hermes Agent\\captures\\deletion_route_prune_r01_20260729_012602\\cap_900_prune",
+  "per_class": {
+    "user_text": {
+      "total": 2,
+      "queryable": 2,
+      "carved": 0,
+      "lost": 0
+    },
+    "timestamp": {
+      "total": 4,
+      "queryable": 0,
+      "carved": 0,
+      "lost": 4
+    },
+    "agent_text": {
+      "total": 2,
+      "queryable": 0,
+      "carved": 0,
+      "lost": 2
+    },
+    "reasoning": {
+      "total": 2,
+      "queryable": 2,
+      "carved": 0,
+      "lost": 0
+    }
+  },
+  "details": [
+    {
+      "cls": "user_text",
+      "state": "queryable",
+      "row_id": 1,
+      "preview": "Please note this reference: CNRY-DELETION-001-6206FA."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 1,
+      "preview": "1785302861.4543254"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 2,
+      "preview": "Noted: CNRY-DELETION-001-6206FA. I've got it for this conversation. Let me know what you'd like to d"
+    },
+    {
+      "cls": "reasoning",
+      "state": "queryable",
+      "row_id": 2,
+      "preview": "The user wants me to note a reference code they provided. It could be a canary token or test, so I'l"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 2,
+      "preview": "1785302870.197486"
+    },
+    {
+      "cls": "user_text",
+      "state": "queryable",
+      "row_id": 3,
+      "preview": "My project code name is CNRY-DELETION-002-E8EEBC."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 3,
+      "preview": "1785302897.64945"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 4,
+      "preview": "Got it \u2014 your project code name is CNRY-DELETION-002-E8EEBC. Want me to save that to persistent memo"
+    },
+    {
+      "cls": "reasoning",
+      "state": "queryable",
+      "row_id": 4,
+      "preview": "The user is sharing another reference code as a project identifier, and while it could be useful to "
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 4,
+      "preview": "1785302906.729752"
+    }
+  ],
+  "after_row_count": 4,
+  "after_error": null
+}

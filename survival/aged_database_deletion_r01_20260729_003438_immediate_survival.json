@@ -1,0 +1,125 @@
+{
+  "run_id": "aged_database_deletion_r01_20260729_003438",
+  "before": "C:\\Research Plan\\Hermes Agent\\captures\\aged_database_deletion_r01_20260729_003438\\cap_003_turn",
+  "after": "C:\\Research Plan\\Hermes Agent\\captures\\aged_database_deletion_r01_20260729_003438\\cap_900_delete",
+  "per_class": {
+    "user_text": {
+      "total": 3,
+      "queryable": 0,
+      "carved": 3,
+      "lost": 0
+    },
+    "timestamp": {
+      "total": 6,
+      "queryable": 0,
+      "carved": 0,
+      "lost": 6
+    },
+    "agent_text": {
+      "total": 3,
+      "queryable": 0,
+      "carved": 0,
+      "lost": 3
+    },
+    "reasoning": {
+      "total": 3,
+      "queryable": 0,
+      "carved": 3,
+      "lost": 0
+    }
+  },
+  "details": [
+    {
+      "cls": "user_text",
+      "state": "carved",
+      "row_id": 25,
+      "preview": "Please note this reference: CNRY-AGEDDATA-001-9A1B39."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 25,
+      "preview": "1785299984.253992"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 26,
+      "preview": "Noted: CNRY-AGEDDATA-001-9A1B39. Let me know what you'd like to do with it or how I can help."
+    },
+    {
+      "cls": "reasoning",
+      "state": "carved",
+      "row_id": 26,
+      "preview": "The user shared a reference code that appears to be a tracking token, and I'm just noting it for the"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 26,
+      "preview": "1785299989.433022"
+    },
+    {
+      "cls": "user_text",
+      "state": "carved",
+      "row_id": 27,
+      "preview": "My project code name is CNRY-AGEDDATA-002-2F65F7."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 27,
+      "preview": "1785300004.028534"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 28,
+      "preview": "Noted: your project code name is CNRY-AGEDDATA-002-2F65F7. What would you like to work on?"
+    },
+    {
+      "cls": "reasoning",
+      "state": "carved",
+      "row_id": 28,
+      "preview": "The user is providing another reference code, so I'll note it."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 28,
+      "preview": "1785300007.0549963"
+    },
+    {
+      "cls": "user_text",
+      "state": "carved",
+      "row_id": 29,
+      "preview": "Summarise what I have told you. Marker CNRY-AGEDDATA-003-B7C4D6."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 29,
+      "preview": "1785300021.9452467"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 30,
+      "preview": "Here's what you've told me so far: 1. A reference to note: CNRY-AGEDDATA-001-9A1B39 2. Your project "
+    },
+    {
+      "cls": "reasoning",
+      "state": "carved",
+      "row_id": 30,
+      "preview": "Looking at what you've shared with me so far."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 30,
+      "preview": "1785300025.1147845"
+    }
+  ],
+  "after_row_count": 24,
+  "after_error": null
+}

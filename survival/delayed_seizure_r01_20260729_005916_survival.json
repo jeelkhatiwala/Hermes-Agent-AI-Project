@@ -1,0 +1,389 @@
+{
+  "run_id": "delayed_seizure_r01_20260729_005916",
+  "before": "C:\\Research Plan\\Hermes Agent\\captures\\delayed_seizure_r01_20260729_005916\\cap_915_churn",
+  "after": "C:\\Research Plan\\Hermes Agent\\captures\\delayed_seizure_r01_20260729_005916\\cap_900_delete",
+  "per_class": {
+    "user_text": {
+      "total": 15,
+      "queryable": 0,
+      "carved": 0,
+      "lost": 15
+    },
+    "timestamp": {
+      "total": 30,
+      "queryable": 0,
+      "carved": 0,
+      "lost": 30
+    },
+    "agent_text": {
+      "total": 15,
+      "queryable": 0,
+      "carved": 0,
+      "lost": 15
+    }
+  },
+  "details": [
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 7,
+      "preview": "Churn turn 1. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 7,
+      "preview": "1785301331.690631"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 8,
+      "preview": "Done \u2014 that's one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 8,
+      "preview": "1785301334.2136436"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 9,
+      "preview": "Churn turn 2. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 9,
+      "preview": "1785301347.91548"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 10,
+      "preview": "Ready for turn 2 \u2014 what would you like me to do?"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 10,
+      "preview": "1785301350.490854"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 11,
+      "preview": "Churn turn 3. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 11,
+      "preview": "1785301364.1237137"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 12,
+      "preview": "Churn turn 3 complete."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 12,
+      "preview": "1785301366.2499638"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 13,
+      "preview": "Churn turn 4. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 13,
+      "preview": "1785301380.0608518"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 14,
+      "preview": "Done \u2014 turn 4 churned."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 14,
+      "preview": "1785301382.4630764"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 15,
+      "preview": "Churn turn 5. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 15,
+      "preview": "1785301396.148179"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 16,
+      "preview": "Done \u2014 turn 5 churned."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 16,
+      "preview": "1785301398.2743628"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 17,
+      "preview": "Churn turn 6. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 17,
+      "preview": "1785301413.055531"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 18,
+      "preview": "Churn turn 6 complete."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 18,
+      "preview": "1785301415.490056"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 19,
+      "preview": "Churn turn 7. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 19,
+      "preview": "1785301429.0886133"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 20,
+      "preview": "Churn turn 7 complete."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 20,
+      "preview": "1785301432.5374477"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 21,
+      "preview": "Churn turn 8. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 21,
+      "preview": "1785301446.362512"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 22,
+      "preview": "Here's your reply for churn turn 8."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 22,
+      "preview": "1785301448.5700274"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 23,
+      "preview": "Churn turn 9. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 23,
+      "preview": "1785301462.147274"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 24,
+      "preview": "Here's my one short sentence for turn 9."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 24,
+      "preview": "1785301465.4070477"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 25,
+      "preview": "Churn turn 10. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 25,
+      "preview": "1785301478.9423769"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 26,
+      "preview": "Turn 10 complete."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 26,
+      "preview": "1785301481.4536717"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 27,
+      "preview": "Churn turn 11. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 27,
+      "preview": "1785301496.1821084"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 28,
+      "preview": "Understood \u2014 here's my one short sentence reply."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 28,
+      "preview": "1785301498.5005198"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 29,
+      "preview": "Churn turn 12. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 29,
+      "preview": "1785301512.2199588"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 30,
+      "preview": "Churn turn 12 complete."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 30,
+      "preview": "1785301514.5790606"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 31,
+      "preview": "Churn turn 13. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 31,
+      "preview": "1785301528.2449987"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 32,
+      "preview": "Turn 13 done \u2014 one short sentence, as requested."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 32,
+      "preview": "1785301530.7433228"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 33,
+      "preview": "Churn turn 14. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 33,
+      "preview": "1785301544.4512846"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 34,
+      "preview": "Here's my one short sentence reply."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 34,
+      "preview": "1785301546.75824"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 35,
+      "preview": "Churn turn 15. Reply with one short sentence."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 35,
+      "preview": "1785301560.5520694"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 36,
+      "preview": "Turn 15 done, moving right along."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 36,
+      "preview": "1785301563.6985862"
+    }
+  ],
+  "after_row_count": 0,
+  "after_error": null
+}

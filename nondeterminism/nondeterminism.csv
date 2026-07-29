@@ -1,0 +1,15 @@
+scenario,runs,structural_jaccard,structural_jaccard_steady,distinct_path_sets,alloc_files_total,alloc_files_deterministic,content_captures_total,content_captures_differing
+aged_database_deletion,5,1.0,1.0,1,560,557,9,9
+complex_task_skill,3,1.0,1.0,1,561,556,29,17
+delayed_seizure,3,0.8095,0.7333,2,562,559,15,9
+delegation,3,1.0,1.0,1,560,557,15,9
+deletion_recovery,10,0.842,0.8256,2,564,559,27,15
+deletion_route_prune,7,0.5787,0.619,4,570,566,12,8
+long_session_compaction,3,0.8889,1.0,2,560,557,78,39
+memory_formation,5,1.0,1.0,1,562,558,21,12
+memory_lifecycle,3,1.0,1.0,1,562,558,35,20
+natural_conversation,5,1.0,1.0,1,560,557,20,12
+nondeterminism,10,1.0,1.0,1,560,558,10,6
+plain_conversation,5,0.9333,1.0,2,560,558,24,12
+tool_coverage,3,1.0,1.0,1,560,556,40,24
+tool_invocation,5,1.0,1.0,1,560,558,15,9

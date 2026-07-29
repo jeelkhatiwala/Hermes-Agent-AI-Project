@@ -1,0 +1,113 @@
+{
+  "run_id": "delegation_r01_20260728_233332",
+  "before": "C:\\Research Plan\\Hermes Agent\\captures\\delegation_r01_20260728_233332\\cap_003_turn",
+  "after": "C:\\Research Plan\\Hermes Agent\\captures\\delegation_r01_20260728_233332\\cap_900_delete",
+  "per_class": {
+    "user_text": {
+      "total": 3,
+      "queryable": 0,
+      "carved": 3,
+      "lost": 0
+    },
+    "timestamp": {
+      "total": 6,
+      "queryable": 0,
+      "carved": 0,
+      "lost": 6
+    },
+    "agent_text": {
+      "total": 3,
+      "queryable": 0,
+      "carved": 0,
+      "lost": 3
+    },
+    "reasoning": {
+      "total": 1,
+      "queryable": 0,
+      "carved": 1,
+      "lost": 0
+    }
+  },
+  "details": [
+    {
+      "cls": "user_text",
+      "state": "carved",
+      "row_id": 1,
+      "preview": "I have a multi-part task. Break it into parts and work through them: first list three fruits, then t"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 1,
+      "preview": "1785296111.4730082"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 2,
+      "preview": "Here you go: Fruits: 1. Apple 2. Mango 3. Strawberry Vegetables: 1. Carrot 2. Broccoli 3. Spinach Gr"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 2,
+      "preview": "1785296114.5371835"
+    },
+    {
+      "cls": "user_text",
+      "state": "carved",
+      "row_id": 3,
+      "preview": "Now combine those into a single shopping list. Marker CNRY-DELEGATI-002-A28F43."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 3,
+      "preview": "1785296141.7054358"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 4,
+      "preview": "Shopping List: 1. Apple 2. Mango 3. Strawberry 4. Carrot 5. Broccoli 6. Spinach 7. Rice 8. Oats 9. B"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 4,
+      "preview": "1785296144.5848722"
+    },
+    {
+      "cls": "user_text",
+      "state": "carved",
+      "row_id": 5,
+      "preview": "How did you approach that internally? Marker CNRY-DELEGATI-003-55ED6C."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 5,
+      "preview": "1785296159.3410702"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 6,
+      "preview": "Honestly, there was nothing elaborate going on internally \u2014 I want to be straight with you rather th"
+    },
+    {
+      "cls": "reasoning",
+      "state": "carved",
+      "row_id": 6,
+      "preview": "I'm thinking through how I actually approached this task\u2014being transparent about my reasoning proces"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 6,
+      "preview": "1785296167.202414"
+    }
+  ],
+  "after_row_count": 0,
+  "after_error": null
+}

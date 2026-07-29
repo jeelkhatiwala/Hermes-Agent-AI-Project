@@ -1,0 +1,119 @@
+{
+  "run_id": "delayed_seizure_r01_20260729_005916",
+  "before": "C:\\Research Plan\\Hermes Agent\\captures\\delayed_seizure_r01_20260729_005916\\cap_003_turn",
+  "after": "C:\\Research Plan\\Hermes Agent\\captures\\delayed_seizure_r01_20260729_005916\\cap_915_churn",
+  "per_class": {
+    "user_text": {
+      "total": 3,
+      "queryable": 0,
+      "carved": 0,
+      "lost": 3
+    },
+    "timestamp": {
+      "total": 6,
+      "queryable": 0,
+      "carved": 0,
+      "lost": 6
+    },
+    "agent_text": {
+      "total": 3,
+      "queryable": 0,
+      "carved": 0,
+      "lost": 3
+    },
+    "reasoning": {
+      "total": 2,
+      "queryable": 0,
+      "carved": 0,
+      "lost": 2
+    }
+  },
+  "details": [
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 1,
+      "preview": "Please note this reference: CNRY-DELAYEDS-001-E4D2CA."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 1,
+      "preview": "1785301255.4379003"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 2,
+      "preview": "Noted: CNRY-DELAYEDS-001-E4D2CA. I've got it for this session \u2014 just let me know when you need it."
+    },
+    {
+      "cls": "reasoning",
+      "state": "lost",
+      "row_id": 2,
+      "preview": "I'll note this reference code for the session."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 2,
+      "preview": "1785301262.116538"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 3,
+      "preview": "My project code name is CNRY-DELAYEDS-002-5955A6."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 3,
+      "preview": "1785301289.6068666"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 4,
+      "preview": "Got it \u2014 project code name CNRY-DELAYEDS-002-5955A6. I'll keep both this and the earlier reference ("
+    },
+    {
+      "cls": "reasoning",
+      "state": "lost",
+      "row_id": 4,
+      "preview": "Got it, I'm just acknowledging this reference code."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 4,
+      "preview": "1785301293.2254913"
+    },
+    {
+      "cls": "user_text",
+      "state": "lost",
+      "row_id": 5,
+      "preview": "Summarise what I have told you. Marker CNRY-DELAYEDS-003-7C260C."
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 5,
+      "preview": "1785301308.1320307"
+    },
+    {
+      "cls": "agent_text",
+      "state": "lost",
+      "row_id": 6,
+      "preview": "Here's what you've told me so far: 1. Reference: CNRY-DELAYEDS-001-E4D2CA 2. Project code name: CNRY"
+    },
+    {
+      "cls": "timestamp",
+      "state": "lost",
+      "row_id": 6,
+      "preview": "1785301314.5633416"
+    }
+  ],
+  "after_row_count": 30,
+  "after_error": null
+}

@@ -1,0 +1,2059 @@
+{
+ "run_id": "long_session_compaction_r01_20260728_230631",
+ "scenario": "long_session_compaction",
+ "description": "A deliberately long session to trigger context compaction. Compaction is confirmed in source to soft-archive rather than delete (active=0, compacted=1). This tests whether pre-compaction turns remain recoverable, which is prediction C1.",
+ "repetition": 1,
+ "started_utc": "2026-07-29T03:06:31.147961+00:00",
+ "environment": {
+  "captured_utc": "2026-07-29T03:06:32.171863+00:00",
+  "local_time": "2026-07-28T23:06:32.171863",
+  "tz_offset": -14400.0,
+  "platform": "win32",
+  "python": "3.11.9",
+  "python_executable": "C:\\Users\\cyfij\\AppData\\Local\\hermes\\hermes-agent\\venv\\Scripts\\python.exe",
+  "sqlite_version": "3.45.1",
+  "sqlite_source_id": "2024-01-30 16:01:20 e876e51a0ed5c5b3126f52e532044363a014bc594cfefa87ffb5b82257cc467a",
+  "sqlite_secure_delete_default": 0,
+  "sqlite_wal_reset_vulnerable": true,
+  "hermes_home": "C:\\Users\\cyfij\\AppData\\Local\\hermes",
+  "hermes_version_stdout": "Hermes Agent v0.19.0 (2026.7.20) \u00b7 upstream 533d633a \u00b7 local aff48958 (+1 carried commit)\nInstall directory: C:\\Users\\cyfij\\AppData\\Local\\hermes\\hermes-agent\nInstall method: git\nPython: 3.11.9\nOpenAI SDK: 2.24.0"
+ },
+ "pacing": {
+  "turn_delay_range_s": [
+   3.0,
+   12.0
+  ],
+  "session_gap_range_s": [
+   15.0,
+   45.0
+  ],
+  "turn_retries": 2,
+  "time_compression_note": "seconds standing in for hours; corpus is not longitudinal"
+ },
+ "static_trees_at_start": {
+  ".git": {
+   "present": false
+  },
+  "bin": {
+   "present": true,
+   "file_count": 3,
+   "total_bytes": 77222912,
+   "tree_sha256": "c1ea155f3a6c742c2e9f84e324404b5d64f80d6b8ebfc4048b6041c64831a01c"
+  },
+  "git": {
+   "present": false
+  },
+  "hermes-agent": {
+   "present": true,
+   "file_count": 122236,
+   "total_bytes": 1776332518,
+   "tree_sha256": "3289f5a5635b3473dc4f79d47f65b9b587528ce27a309aa58ed67cbce49ebf22"
+  },
+  "node_modules": {
+   "present": false
+  }
+ },
+ "activities": [
+  {
+   "index": 1,
+   "type": "user_turn",
+   "canary": "CNRY-LONGSESS-001-5B6F19",
+   "prompt": "Let's work through several unrelated questions. First: what is the capital of Portugal? Marker CNRY-LONGSESS-001-5B6F19.",
+   "sent_utc": "2026-07-29T03:07:44.108685+00:00",
+   "completed_utc": "2026-07-29T03:08:01.868138+00:00",
+   "duration_seconds": 17.75,
+   "returncode": 0,
+   "timed_out": false,
+   "stdout_len": 49,
+   "stderr": "\nsession_id: 20260728_230752_684824\n",
+   "attempts": [
+    {
+     "attempt": 1,
+     "returncode": 0,
+     "timed_out": false,
+     "seconds": 17.759
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "type": "user_turn",
+   "canary": "CNRY-LONGSESS-002-38FBBA",
+   "prompt": "What is the boiling point of water at sea level? Marker CNRY-LONGSESS-002-38FBBA.",
+   "sent_utc": "2026-07-29T03:08:12.619038+00:00",
+   "completed_utc": "2026-07-29T03:08:30.521854+00:00",
+   "duration_seconds": 17.906,
+   "returncode": 0,
+   "timed_out": false,
+   "stdout_len": 99,
+   "stderr": "\u21bb Resumed session 20260728_230752_684824 (1 user message, 2 total messages)\n\nsession_id: 20260728_230752_684824\n",
+   "attempts": [
+    {
+     "attempt": 1,
+     "returncode": 0,
+     "timed_out": false,
+     "seconds": 17.903
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "type": "user_turn",
+   "canary": "CNRY-LONGSESS-003-05A7CE",
+   "prompt": "Name three primary colours. Marker CNRY-LONGSESS-003-05A7CE.",
+   "sent_utc": "2026-07-29T03:08:31.550028+00:00",
+   "completed_utc": "2026-07-29T03:08:47.815364+00:00",
+   "duration_seconds": 16.266,
+   "returncode": 0,
+   "timed_out": false,
+   "stdout_len": 101,
+   "stderr": "\u21bb Resumed session 20260728_230752_684824 (2 user messages, 4 total messages)\n\nsession_id: 20260728_230752_684824\n",
+   "attempts": [
+    {
+     "attempt": 1,
+     "returncode": 0,
+     "timed_out": false,
+     "seconds": 16.265
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "type": "user_turn",
+   "canary": "CNRY-LONGSESS-004-43BFAC",
+   "prompt": "What is seventeen times twenty-three? Marker CNRY-LONGSESS-004-43BFAC.",
+   "sent_utc": "2026-07-29T03:08:48.890313+00:00",
+   "completed_utc": "2026-07-29T03:09:06.043774+00:00",
+   "duration_seconds": 17.156,
+   "returncode": 0,
+   "timed_out": false,
+   "stdout_len": 46,
+   "stderr": "\u21bb Resumed session 20260728_230752_684824 (3 user messages, 6 total messages)\n\nsession_id: 20260728_230752_684824\n",
+   "attempts": [
+    {
+     "attempt": 1,
+     "returncode": 0,
+     "timed_out": false,
+     "seconds": 17.153
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "type": "user_turn",
+   "canary": "CNRY-LONGSESS-005-199C6D",
+   "prompt": "List the days of the week. Marker CNRY-LONGSESS-005-199C6D.",
+   "sent_utc": "2026-07-29T03:09:07.127757+00:00",
+   "completed_utc": "2026-07-29T03:09:23.359887+00:00",
+   "duration_seconds": 16.235,
+   "returncode": 0,
+   "timed_out": false,
+   "stdout_len": 105,
+   "stderr": "\u21bb Resumed session 20260728_230752_684824 (4 user messages, 8 total messages)\n\nsession_id: 20260728_230752_684824\n",
+   "attempts": [
+    {
+     "attempt": 1,
+     "returncode": 0,
+     "timed_out": false,
+     "seconds": 16.232
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "type": "user_turn",
+   "canary": "CNRY-LONGSESS-006-6D1041",
+   "prompt": "What is the largest planet in the solar system? Marker CNRY-LONGSESS-006-6D1041.",
+   "sent_utc": "2026-07-29T03:09:24.447554+00:00",
+   "completed_utc": "2026-07-29T03:09:41.159222+00:00",
+   "duration_seconds": 16.719,
+   "returncode": 0,
+   "timed_out": false,
+   "stdout_len": 50,
+   "stderr": "\u21bb Resumed session 20260728_230752_684824 (5 user messages, 10 total messages)\n\nsession_id: 20260728_230752_684824\n",
+   "attempts": [
+    {
+     "attempt": 1,
+     "returncode": 0,
+     "timed_out": false,
+     "seconds": 16.712
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "type": "user_turn",
+   "canary": "CNRY-LONGSESS-007-965734",
+   "prompt": "Name four Shakespeare plays. Marker CNRY-LONGSESS-007-965734.",
+   "sent_utc": "2026-07-29T03:09:42.284167+00:00",
+   "completed_utc": "2026-07-29T03:09:59.257608+00:00",
+   "duration_seconds": 16.968,
+   "returncode": 0,
+   "timed_out": false,
+   "stdout_len": 89,
+   "stderr": "\u21bb Resumed session 20260728_230752_684824 (6 user messages, 12 total messages)\n\nsession_id: 20260728_230752_684824\n",
+   "attempts": [
+    {
+     "attempt": 1,
+     "returncode": 0,
+     "timed_out": false,
+     "seconds": 16.973
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "type": "user_turn",
+   "canary": "CNRY-LONGSESS-008-26C0DA",
+   "prompt": "What is the chemical symbol for gold? Marker CNRY-LONGSESS-008-26C0DA.",
+   "sent_utc": "2026-07-29T03:10:00.324026+00:00",
+   "completed_utc": "2026-07-29T03:10:16.230959+00:00",
+   "duration_seconds": 15.906,
+   "returncode": 0,
+   "timed_out": false,
+   "stdout_len": 45,
+   "stderr": "\u21bb Resumed session 20260728_230752_684824 (7 user messages, 14 total messages)\n\nsession_id: 20260728_230752_684824\n",
+   "attempts": [
+    {
+     "attempt": 1,
+     "returncode": 0,
+     "timed_out": false,
+     "seconds": 15.907
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "type": "user_turn",
+   "canary": "CNRY-LONGSESS-009-2AC6C3",
+   "prompt": "How many continents are there? Marker CNRY-LONGSESS-009-2AC6C3.",
+   "sent_utc": "2026-07-29T03:10:17.319056+00:00",
+   "completed_utc": "2026-07-29T03:10:34.456365+00:00",
+   "duration_seconds": 17.141,
+   "returncode": 0,
+   "timed_out": false,
+   "stdout_len": 48,
+   "stderr": "\u21bb Resumed session 20260728_230752_684824 (8 user messages, 16 total messages)\n\nsession_id: 20260728_230752_684824\n",
+   "attempts": [
+    {
+     "attempt": 1,
+     "returncode": 0,
+     "timed_out": false,
+     "seconds": 17.137
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "type": "user_turn",
+   "canary": "CNRY-LONGSESS-010-5F7EFC",
+   "prompt": "What year did the first moon landing happen? Marker CNRY-LONGSESS-010-5F7EFC.",
+   "sent_utc": "2026-07-29T03:10:35.563203+00:00",
+   "completed_utc": "2026-07-29T03:10:51.958678+00:00",
+   "duration_seconds": 16.391,
+   "returncode": 0,
+   "timed_out": false,
+   "stdout_len": 68,
+   "stderr": "\u21bb Resumed session 20260728_230752_684824 (9 user messages, 18 total messages)\n\nsession_id: 20260728_230752_684824\n",
+   "attempts": [
+    {
+     "attempt": 1,
+     "returncode": 0,
+     "timed_out": false,
+     "seconds": 16.395
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "type": "user_turn",
+   "canary": "CNRY-LONGSESS-011-BD64AF",
+   "prompt": "Name three types of cloud. Marker CNRY-LONGSESS-011-BD64AF.",
+   "sent_utc": "2026-07-29T03:10:53.148305+00:00",
+   "completed_utc": "2026-07-29T03:11:09.078760+00:00",
+   "duration_seconds": 15.938,
+   "returncode": 0,
+   "timed_out": false,
+   "stdout_len": 71,
+   "stderr": "\u21bb Resumed session 20260728_230752_684824 (10 user messages, 20 total messages)\n\nsession_id: 20260728_230752_684824\n",
+   "attempts": [
+    {
+     "attempt": 1,
+     "returncode": 0,
+     "timed_out": false,
+     "seconds": 15.93
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "type": "user_turn",
+   "canary": "CNRY-LONGSESS-012-BA5079",
+   "prompt": "What is the speed of light approximately? Marker CNRY-LONGSESS-012-BA5079.",
+   "sent_utc": "2026-07-29T03:11:10.161319+00:00",
+   "completed_utc": "2026-07-29T03:11:26.865609+00:00",
+   "duration_seconds": 16.703,
+   "returncode": 0,
+   "timed_out": false,
+   "stdout_len": 114,
+   "stderr": "\u21bb Resumed session 20260728_230752_684824 (11 user messages, 22 total messages)\n\nsession_id: 20260728_230752_684824\n",
+   "attempts": [
+    {
+     "attempt": 1,
+     "returncode": 0,
+     "timed_out": false,
+     "seconds": 16.704
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "type": "user_turn",
+   "canary": "CNRY-LONGSESS-013-2B6203",
+   "prompt": "Now summarise everything we have discussed. Marker CNRY-LONGSESS-013-2B6203.",
+   "sent_utc": "2026-07-29T03:11:27.938621+00:00",
+   "completed_utc": "2026-07-29T03:11:49.281444+00:00",
+   "duration_seconds": 21.344,
+   "returncode": 0,
+   "timed_out": false,
+   "stdout_len": 1001,
+   "stderr": "\u21bb Resumed session 20260728_230752_684824 (12 user messages, 24 total messages)\n\nsession_id: 20260728_230752_684824\n",
+   "attempts": [
+    {
+     "attempt": 1,
+     "returncode": 0,
+     "timed_out": false,
+     "seconds": 21.343
+    }
+   ]
+  },
+  {
+   "index": 900,
+   "type": "delete_session",
+   "canary": null,
+   "target_session": "20260728_230752_684824",
+   "sent_utc": "2026-07-29T03:11:50.368793+00:00",
+   "completed_utc": "2026-07-29T03:11:51.327603+00:00",
+   "returncode": 0,
+   "stdout": "Deleted session '20260728_230752_684824'.\n",
+   "stderr": ""
+  }
+ ],
+ "diffs": [
+  {
+   "from": "pre",
+   "to": "turn_1",
+   "added": [
+    "logs\\.__agent.lock",
+    "logs\\.__errors.lock",
+    "logs\\agent.log",
+    "logs\\errors.log",
+    "skills\\.bundled_manifest",
+    "skills\\apple\\DESCRIPTION.md",
+    "skills\\apple\\apple-notes\\SKILL.md",
+    "skills\\apple\\apple-reminders\\SKILL.md",
+    "skills\\apple\\findmy\\SKILL.md",
+    "skills\\apple\\imessage\\SKILL.md",
+    "skills\\autonomous-ai-agents\\DESCRIPTION.md",
+    "skills\\autonomous-ai-agents\\claude-code\\SKILL.md",
+    "skills\\autonomous-ai-agents\\codex\\SKILL.md",
+    "skills\\autonomous-ai-agents\\computer-use\\SKILL.md",
+    "skills\\autonomous-ai-agents\\hermes-agent\\SKILL.md",
+    "skills\\autonomous-ai-agents\\hermes-agent\\references\\background-systems.md",
+    "skills\\autonomous-ai-agents\\hermes-agent\\references\\cli-reference.md",
+    "skills\\autonomous-ai-agents\\hermes-agent\\references\\configuration.md",
+    "skills\\autonomous-ai-agents\\hermes-agent\\references\\contributor-guide.md",
+    "skills\\autonomous-ai-agents\\hermes-agent\\references\\delegate-task-concurrency-diagnosis.md",
+    "skills\\autonomous-ai-agents\\hermes-agent\\references\\desktop-plugins.md",
+    "skills\\autonomous-ai-agents\\hermes-agent\\references\\native-mcp.md",
+    "skills\\autonomous-ai-agents\\hermes-agent\\references\\petdex.md",
+    "skills\\autonomous-ai-agents\\hermes-agent\\references\\portal-auth-for-third-party-apps.md",
+    "skills\\autonomous-ai-agents\\hermes-agent\\references\\project-context-files.md",
+    "skills\\autonomous-ai-agents\\hermes-agent\\references\\providers-and-models.md",
+    "skills\\autonomous-ai-agents\\hermes-agent\\references\\security-privacy.md",
+    "skills\\autonomous-ai-agents\\hermes-agent\\references\\slash-commands.md",
+    "skills\\autonomous-ai-agents\\hermes-agent\\references\\themes.md",
+    "skills\\autonomous-ai-agents\\hermes-agent\\references\\troubleshooting.md",
+    "skills\\autonomous-ai-agents\\hermes-agent\\references\\tui-widgets.md",
+    "skills\\autonomous-ai-agents\\hermes-agent\\references\\webhooks.md",
+    "skills\\autonomous-ai-agents\\hermes-agent\\references\\windows-quirks.md",
+    "skills\\autonomous-ai-agents\\hermes-agent\\templates\\clock.mjs",
+    "skills\\autonomous-ai-agents\\hermes-agent\\templates\\plugin.js",
+    "skills\\autonomous-ai-agents\\hermes-agent\\templates\\skin.yaml",
+    "skills\\autonomous-ai-agents\\opencode\\SKILL.md",
+    "skills\\creative\\DESCRIPTION.md",
+    "skills\\creative\\architecture-diagram\\SKILL.md",
+    "skills\\creative\\architecture-diagram\\templates\\template.html",
+    "skills\\creative\\ascii-art\\SKILL.md",
+    "skills\\creative\\ascii-video\\README.md",
+    "skills\\creative\\ascii-video\\SKILL.md",
+    "skills\\creative\\ascii-video\\references\\architecture.md",
+    "skills\\creative\\ascii-video\\references\\composition.md",
+    "skills\\creative\\ascii-video\\references\\effects.md",
+    "skills\\creative\\ascii-video\\references\\inputs.md",
+    "skills\\creative\\ascii-video\\references\\optimization.md",
+    "skills\\creative\\ascii-video\\references\\scenes.md",
+    "skills\\creative\\ascii-video\\references\\shaders.md",
+    "skills\\creative\\ascii-video\\references\\troubleshooting.md",
+    "skills\\creative\\baoyu-infographic\\PORT_NOTES.md",
+    "skills\\creative\\baoyu-infographic\\SKILL.md",
+    "skills\\creative\\baoyu-infographic\\references\\analysis-framework.md",
+    "skills\\creative\\baoyu-infographic\\references\\base-prompt.md",
+    "skills\\creative\\baoyu-infographic\\references\\layouts\\bento-grid.md",
+    "skills\\creative\\baoyu-infographic\\references\\layouts\\binary-comparison.md",
+    "skills\\creative\\baoyu-infographic\\references\\layouts\\bridge.md",
+    "skills\\creative\\baoyu-infographic\\references\\layouts\\circular-flow.md",
+    "skills\\creative\\baoyu-infographic\\references\\layouts\\comic-strip.md",
+    "skills\\creative\\baoyu-infographic\\references\\layouts\\comparison-matrix.md",
+    "skills\\creative\\baoyu-infographic\\references\\layouts\\dashboard.md",
+    "skills\\creative\\baoyu-infographic\\references\\layouts\\dense-modules.md",
+    "skills\\creative\\baoyu-infographic\\references\\layouts\\funnel.md",
+    "skills\\creative\\baoyu-infographic\\references\\layouts\\hierarchical-layers.md",
+    "skills\\creative\\baoyu-infographic\\references\\layouts\\hub-spoke.md",
+    "skills\\creative\\baoyu-infographic\\references\\layouts\\iceberg.md",
+    "skills\\creative\\baoyu-infographic\\references\\layouts\\isometric-map.md",
+    "skills\\creative\\baoyu-infographic\\references\\layouts\\jigsaw.md",
+    "skills\\creative\\baoyu-infographic\\references\\layouts\\linear-progression.md",
+    "skills\\creative\\baoyu-infographic\\references\\layouts\\periodic-table.md",
+    "skills\\creative\\baoyu-infographic\\references\\layouts\\story-mountain.md",
+    "skills\\creative\\baoyu-infographic\\references\\layouts\\structural-breakdown.md",
+    "skills\\creative\\baoyu-infographic\\references\\layouts\\tree-branching.md",
+    "skills\\creative\\baoyu-infographic\\references\\layouts\\venn-diagram.md",
+    "skills\\creative\\baoyu-infographic\\references\\layouts\\winding-roadmap.md",
+    "skills\\creative\\baoyu-infographic\\references\\structured-content-template.md",
+    "skills\\creative\\baoyu-infographic\\references\\styles\\aged-academia.md",
+    "skills\\creative\\baoyu-infographic\\references\\styles\\bold-graphic.md",
+    "skills\\creative\\baoyu-infographic\\references\\styles\\chalkboard.md",
+    "skills\\creative\\baoyu-infographic\\references\\styles\\claymation.md",
+    "skills\\creative\\baoyu-infographic\\references\\styles\\corporate-memphis.md",
+    "skills\\creative\\baoyu-infographic\\references\\styles\\craft-handmade.md",
+    "skills\\creative\\baoyu-infographic\\references\\styles\\cyberpunk-neon.md",
+    "skills\\creative\\baoyu-infographic\\references\\styles\\hand-drawn-edu.md",
+    "skills\\creative\\baoyu-infographic\\references\\styles\\ikea-manual.md",
+    "skills\\creative\\baoyu-infographic\\references\\styles\\kawaii.md",
+    "skills\\creative\\baoyu-infographic\\references\\styles\\knolling.md",
+    "skills\\creative\\baoyu-infographic\\references\\styles\\lego-brick.md",
+    "skills\\creative\\baoyu-infographic\\references\\styles\\morandi-journal.md",
+    "skills\\creative\\baoyu-infographic\\references\\styles\\origami.md",
+    "skills\\creative\\baoyu-infographic\\references\\styles\\pixel-art.md",
+    "skills\\creative\\baoyu-infographic\\references\\styles\\pop-laboratory.md",
+    "skills\\creative\\baoyu-infographic\\references\\styles\\retro-pop-grid.md",
+    "skills\\creative\\baoyu-infographic\\references\\styles\\storybook-watercolor.md",
+    "skills\\creative\\baoyu-infographic\\references\\styles\\subway-map.md",
+    "skills\\creative\\baoyu-infographic\\references\\styles\\technical-schematic.md",
+    "skills\\creative\\baoyu-infographic\\references\\styles\\ui-wireframe.md",
+    "skills\\creative\\claude-design\\SKILL.md",
+    "skills\\creative\\comfyui\\SKILL.md",
+    "skills\\creative\\comfyui\\references\\official-cli.md",
+    "skills\\creative\\comfyui\\references\\rest-api.md",
+    "skills\\creative\\comfyui\\references\\template-integrity.md",
+    "skills\\creative\\comfyui\\references\\workflow-format.md",
+    "skills\\creative\\comfyui\\scripts\\_common.py",
+    "skills\\creative\\comfyui\\scripts\\auto_fix_deps.py",
+    "skills\\creative\\comfyui\\scripts\\check_deps.py",
+    "skills\\creative\\comfyui\\scripts\\comfyui_setup.sh",
+    "skills\\creative\\comfyui\\scripts\\extract_schema.py",
+    "skills\\creative\\comfyui\\scripts\\fetch_logs.py",
+    "skills\\creative\\comfyui\\scripts\\hardware_check.py",
+    "skills\\creative\\comfyui\\scripts\\health_check.py",
+    "skills\\creative\\comfyui\\scripts\\run_batch.py",
+    "skills\\creative\\comfyui\\scripts\\run_workflow.py",
+    "skills\\creative\\comfyui\\scripts\\ws_monitor.py",
+    "skills\\creative\\comfyui\\tests\\README.md",
+    "skills\\creative\\comfyui\\tests\\conftest.py",
+    "skills\\creative\\comfyui\\tests\\pytest.ini",
+    "skills\\creative\\comfyui\\tests\\test_check_deps.py",
+    "skills\\creative\\comfyui\\tests\\test_cloud_integration.py",
+    "skills\\creative\\comfyui\\tests\\test_common.py",
+    "skills\\creative\\comfyui\\tests\\test_extract_schema.py",
+    "skills\\creative\\comfyui\\tests\\test_run_workflow.py",
+    "skills\\creative\\comfyui\\workflows\\README.md",
+    "skills\\creative\\comfyui\\workflows\\animatediff_video.json",
+    "skills\\creative\\comfyui\\workflows\\flux_dev_txt2img.json",
+    "skills\\creative\\comfyui\\workflows\\sd15_txt2img.json",
+    "skills\\creative\\comfyui\\workflows\\sdxl_img2img.json",
+    "skills\\creative\\comfyui\\workflows\\sdxl_inpaint.json",
+    "skills\\creative\\comfyui\\workflows\\sdxl_txt2img.json",
+    "skills\\creative\\comfyui\\workflows\\upscale_4x.json",
+    "skills\\creative\\comfyui\\workflows\\wan_video_t2v.json",
+    "skills\\creative\\design-md\\SKILL.md",
+    "skills\\creative\\design-md\\templates\\starter.md",
+    "skills\\creative\\excalidraw\\SKILL.md",
+    "skills\\creative\\excalidraw\\references\\colors.md",
+    "skills\\creative\\excalidraw\\references\\dark-mode.md",
+    "skills\\creative\\excalidraw\\references\\examples.md",
+    "skills\\creative\\excalidraw\\scripts\\upload.py",
+    "skills\\creative\\humanizer\\LICENSE",
+    "skills\\creative\\humanizer\\SKILL.md",
+    "skills\\creative\\manim-video\\README.md",
+    "skills\\creative\\manim-video\\SKILL.md",
+    "skills\\creative\\manim-video\\references\\animation-design-thinking.md",
+    "skills\\creative\\manim-video\\references\\animations.md",
+    "skills\\creative\\manim-video\\references\\camera-and-3d.md",
+    "skills\\creative\\manim-video\\references\\decorations.md",
+    "skills\\creative\\manim-video\\references\\equations.md",
+    "skills\\creative\\manim-video\\references\\graphs-and-data.md",
+    "skills\\creative\\manim-video\\references\\mobjects.md",
+    "skills\\creative\\manim-video\\references\\paper-explainer.md",
+    "skills\\creative\\manim-video\\references\\production-quality.md",
+    "skills\\creative\\manim-video\\references\\rendering.md",
+    "skills\\creative\\manim-video\\references\\scene-planning.md",
+    "skills\\creative\\manim-video\\references\\troubleshooting.md",
+    "skills\\creative\\manim-video\\references\\updaters-and-trackers.md",
+    "skills\\creative\\manim-video\\references\\visual-design.md",
+    "skills\\creative\\manim-video\\scripts\\setup.sh",
+    "skills\\creative\\p5js\\README.md",
+    "skills\\creative\\p5js\\SKILL.md",
+    "skills\\creative\\p5js\\references\\animation.md",
+    "skills\\creative\\p5js\\references\\color-systems.md",
+    "skills\\creative\\p5js\\references\\core-api.md",
+    "skills\\creative\\p5js\\references\\export-pipeline.md",
+    "skills\\creative\\p5js\\references\\interaction.md",
+    "skills\\creative\\p5js\\references\\shapes-and-geometry.md",
+    "skills\\creative\\p5js\\references\\troubleshooting.md",
+    "skills\\creative\\p5js\\references\\typography.md",
+    "skills\\creative\\p5js\\references\\visual-effects.md",
+    "skills\\creative\\p5js\\references\\webgl-and-3d.md",
+    "skills\\creative\\p5js\\scripts\\export-frames.js",
+    "skills\\creative\\p5js\\scripts\\render.sh",
+    "skills\\creative\\p5js\\scripts\\serve.sh",
+    "skills\\creative\\p5js\\scripts\\setup.sh",
+    "skills\\creative\\p5js\\templates\\viewer.html",
+    "skills\\creative\\popular-web-designs\\SKILL.md",
+    "skills\\creative\\popular-web-designs\\templates\\airbnb.md",
+    "skills\\creative\\popular-web-designs\\templates\\airtable.md",
+    "skills\\creative\\popular-web-designs\\templates\\apple.md",
+    "skills\\creative\\popular-web-designs\\templates\\bmw.md",
+    "skills\\creative\\popular-web-designs\\templates\\cal.md",
+    "skills\\creative\\popular-web-designs\\templates\\claude.md",
+    "skills\\creative\\popular-web-designs\\templates\\clay.md",
+    "skills\\creative\\popular-web-designs\\templates\\clickhouse.md",
+    "skills\\creative\\popular-web-designs\\templates\\cohere.md",
+    "skills\\creative\\popular-web-designs\\templates\\coinbase.md",
+    "skills\\creative\\popular-web-designs\\templates\\composio.md",
+    "skills\\creative\\popular-web-designs\\templates\\cursor.md",
+    "skills\\creative\\popular-web-designs\\templates\\elevenlabs.md",
+    "skills\\creative\\popular-web-designs\\templates\\expo.md",
+    "skills\\creative\\popular-web-designs\\templates\\figma.md",
+    "skills\\creative\\popular-web-designs\\templates\\framer.md",
+    "skills\\creative\\popular-web-designs\\templates\\hashicorp.md",
+    "skills\\creative\\popular-web-designs\\templates\\ibm.md",
+    "skills\\creative\\popular-web-designs\\templates\\intercom.md",
+    "skills\\creative\\popular-web-designs\\templates\\kraken.md",
+    "skills\\creative\\popular-web-designs\\templates\\linear.app.md",
+    "skills\\creative\\popular-web-designs\\templates\\lovable.md",
+    "skills\\creative\\popular-web-designs\\templates\\minimax.md",
+    "skills\\creative\\popular-web-designs\\templates\\mintlify.md",
+    "skills\\creative\\popular-web-designs\\templates\\miro.md",
+    "skills\\creative\\popular-web-designs\\templates\\mistral.ai.md",
+    "skills\\creative\\popular-web-designs\\templates\\mongodb.md",
+    "skills\\creative\\popular-web-designs\\templates\\notion.md",
+    "skills\\creative\\popular-web-designs\\templates\\nvidia.md",
+    "skills\\creative\\popular-web-designs\\templates\\ollama.md",
+    "skills\\creative\\popular-web-designs\\templates\\opencode.ai.md",
+    "skills\\creative\\popular-web-designs\\templates\\pinterest.md",
+    "skills\\creative\\popular-web-designs\\templates\\posthog.md",
+    "skills\\creative\\popular-web-designs\\templates\\raycast.md",
+    "skills\\creative\\popular-web-designs\\templates\\replicate.md",
+    "skills\\creative\\popular-web-designs\\templates\\resend.md",
+    "skills\\creative\\popular-web-designs\\templates\\revolut.md",
+    "skills\\creative\\popular-web-designs\\templates\\runwayml.md",
+    "skills\\creative\\popular-web-designs\\templates\\sanity.md",
+    "skills\\creative\\popular-web-designs\\templates\\sentry.md",
+    "skills\\creative\\popular-web-designs\\templates\\spacex.md",
+    "skills\\creative\\popular-web-designs\\templates\\spotify.md",
+    "skills\\creative\\popular-web-designs\\templates\\stripe.md",
+    "skills\\creative\\popular-web-designs\\templates\\supabase.md",
+    "skills\\creative\\popular-web-designs\\templates\\superhuman.md",
+    "skills\\creative\\popular-web-designs\\templates\\together.ai.md",
+    "skills\\creative\\popular-web-designs\\templates\\uber.md",
+    "skills\\creative\\popular-web-designs\\templates\\vercel.md",
+    "skills\\creative\\popular-web-designs\\templates\\voltagent.md",
+    "skills\\creative\\popular-web-designs\\templates\\warp.md",
+    "skills\\creative\\popular-web-designs\\templates\\webflow.md",
+    "skills\\creative\\popular-web-designs\\templates\\wise.md",
+    "skills\\creative\\popular-web-designs\\templates\\x.ai.md",
+    "skills\\creative\\popular-web-designs\\templates\\zapier.md",
+    "skills\\creative\\pretext\\SKILL.md",
+    "skills\\creative\\pretext\\references\\patterns.md",
+    "skills\\creative\\pretext\\templates\\donut-orbit.html",
+    "skills\\creative\\pretext\\templates\\hello-orb-flow.html",
+    "skills\\creative\\sketch\\SKILL.md",
+    "skills\\creative\\songwriting-and-ai-music\\SKILL.md",
+    "skills\\creative\\touchdesigner-mcp\\SKILL.md",
+    "skills\\creative\\touchdesigner-mcp\\references\\3d-scene.md",
+    "skills\\creative\\touchdesigner-mcp\\references\\animation.md",
+    "skills\\creative\\touchdesigner-mcp\\references\\audio-reactive.md",
+    "skills\\creative\\touchdesigner-mcp\\references\\dat-scripting.md",
+    "skills\\creative\\touchdesigner-mcp\\references\\external-data.md",
+    "skills\\creative\\touchdesigner-mcp\\references\\geometry-comp.md",
+    "skills\\creative\\touchdesigner-mcp\\references\\glsl.md",
+    "skills\\creative\\touchdesigner-mcp\\references\\layout-compositor.md",
+    "skills\\creative\\touchdesigner-mcp\\references\\mcp-tools.md",
+    "skills\\creative\\touchdesigner-mcp\\references\\midi-osc.md",
+    "skills\\creative\\touchdesigner-mcp\\references\\network-patterns.md",
+    "skills\\creative\\touchdesigner-mcp\\references\\operator-tips.md",
+    "skills\\creative\\touchdesigner-mcp\\references\\operators.md",
+    "skills\\creative\\touchdesigner-mcp\\references\\panel-ui.md",
+    "skills\\creative\\touchdesigner-mcp\\references\\particles.md",
+    "skills\\creative\\touchdesigner-mcp\\references\\pitfalls.md",
+    "skills\\creative\\touchdesigner-mcp\\references\\postfx.md",
+    "skills\\creative\\touchdesigner-mcp\\references\\projection-mapping.md",
+    "skills\\creative\\touchdesigner-mcp\\references\\python-api.md",
+    "skills\\creative\\touchdesigner-mcp\\references\\replicator.md",
+    "skills\\creative\\touchdesigner-mcp\\references\\troubleshooting.md",
+    "skills\\creative\\touchdesigner-mcp\\scripts\\setup.sh",
+    "skills\\email\\DESCRIPTION.md",
+    "skills\\email\\himalaya\\SKILL.md",
+    "skills\\email\\himalaya\\references\\configuration.md",
+    "skills\\email\\himalaya\\references\\message-composition.md",
+    "skills\\github\\DESCRIPTION.md",
+    "skills\\github\\codebase-inspection\\SKILL.md",
+    "skills\\github\\github-auth\\SKILL.md",
+    "skills\\github\\github-auth\\scripts\\gh-env.sh",
+    "skills\\github\\github-code-review\\SKILL.md",
+    "skills\\github\\github-code-review\\references\\review-output-template.md",
+    "skills\\github\\github-issues\\SKILL.md",
+    "skills\\github\\github-issues\\templates\\bug-report.md",
+    "skills\\github\\github-issues\\templates\\feature-request.md",
+    "skills\\github\\github-pr-workflow\\SKILL.md",
+    "skills\\github\\github-pr-workflow\\references\\ci-troubleshooting.md",
+    "skills\\github\\github-pr-workflow\\references\\conventional-commits.md",
+    "skills\\github\\github-pr-workflow\\templates\\pr-body-bugfix.md",
+    "skills\\github\\github-pr-workflow\\templates\\pr-body-feature.md",
+    "skills\\github\\github-repo-management\\SKILL.md",
+    "skills\\github\\github-repo-management\\references\\github-api-cheatsheet.md",
+    "skills\\media\\DESCRIPTION.md",
+    "skills\\media\\gif-search\\SKILL.md",
+    "skills\\media\\songsee\\SKILL.md",
+    "skills\\media\\youtube-content\\SKILL.md",
+    "skills\\media\\youtube-content\\references\\output-formats.md",
+    "skills\\media\\youtube-content\\scripts\\fetch_transcript.py",
+    "skills\\mlops\\DESCRIPTION.md",
+    "skills\\mlops\\evaluation\\DESCRIPTION.md",
+    "skills\\mlops\\evaluation\\evaluating-llms-harness\\SKILL.md",
+    "skills\\mlops\\evaluation\\evaluating-llms-harness\\references\\api-evaluation.md",
+    "skills\\mlops\\evaluation\\evaluating-llms-harness\\references\\benchmark-guide.md",
+    "skills\\mlops\\evaluation\\evaluating-llms-harness\\references\\custom-tasks.md",
+    "skills\\mlops\\evaluation\\evaluating-llms-harness\\references\\distributed-eval.md",
+    "skills\\mlops\\evaluation\\weights-and-biases\\SKILL.md",
+    "skills\\mlops\\evaluation\\weights-and-biases\\references\\artifacts.md",
+    "skills\\mlops\\evaluation\\weights-and-biases\\references\\integrations.md",
+    "skills\\mlops\\evaluation\\weights-and-biases\\references\\sweeps.md",
+    "skills\\mlops\\huggingface-hub\\SKILL.md",
+    "skills\\mlops\\inference\\DESCRIPTION.md",
+    "skills\\mlops\\inference\\llama-cpp\\SKILL.md",
+    "skills\\mlops\\inference\\llama-cpp\\references\\advanced-usage.md",
+    "skills\\mlops\\inference\\llama-cpp\\references\\hub-discovery.md",
+    "skills\\mlops\\inference\\llama-cpp\\references\\optimization.md",
+    "skills\\mlops\\inference\\llama-cpp\\references\\quantization.md",
+    "skills\\mlops\\inference\\llama-cpp\\references\\server.md",
+    "skills\\mlops\\inference\\llama-cpp\\references\\troubleshooting.md",
+    "skills\\mlops\\inference\\serving-llms-vllm\\SKILL.md",
+    "skills\\mlops\\inference\\serving-llms-vllm\\references\\optimization.md",
+    "skills\\mlops\\inference\\serving-llms-vllm\\references\\quantization.md",
+    "skills\\mlops\\inference\\serving-llms-vllm\\references\\server-deployment.md",
+    "skills\\mlops\\inference\\serving-llms-vllm\\references\\troubleshooting.md",
+    "skills\\mlops\\models\\DESCRIPTION.md",
+    "skills\\note-taking\\DESCRIPTION.md",
+    "skills\\note-taking\\obsidian\\SKILL.md",
+    "skills\\productivity\\DESCRIPTION.md",
+    "skills\\productivity\\airtable\\SKILL.md",
+    "skills\\productivity\\docx\\LICENSE.txt",
+    "skills\\productivity\\docx\\SKILL.md",
+    "skills\\productivity\\docx\\scripts\\__init__.py",
+    "skills\\productivity\\docx\\scripts\\accept_changes.py",
+    "skills\\productivity\\docx\\scripts\\comment.py",
+    "skills\\productivity\\docx\\scripts\\merge_runs.py",
+    "skills\\productivity\\docx\\scripts\\office\\helpers\\__init__.py",
+    "skills\\productivity\\docx\\scripts\\office\\helpers\\pptx_chart.py",
+    "skills\\productivity\\docx\\scripts\\office\\helpers\\pptx_slide.py",
+    "skills\\productivity\\docx\\scripts\\office\\helpers\\pptx_theme.py",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\dml-chart.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\dml-chartDrawing.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\dml-diagram.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\dml-lockedCanvas.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\dml-main.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\dml-picture.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\dml-spreadsheetDrawing.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\dml-wordprocessingDrawing.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\pml.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\shared-additionalCharacteristics.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\shared-bibliography.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\shared-commonSimpleTypes.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\shared-customXmlDataProperties.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\shared-customXmlSchemaProperties.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\shared-documentPropertiesCustom.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\shared-documentPropertiesExtended.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\shared-documentPropertiesVariantTypes.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\shared-math.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\shared-relationshipReference.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\sml.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\vml-main.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\vml-officeDrawing.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\vml-presentationDrawing.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\vml-spreadsheetDrawing.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\vml-wordprocessingDrawing.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\wml.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\xml.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\ecma\\fourth-edition\\opc-contentTypes.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\ecma\\fourth-edition\\opc-coreProperties.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\ecma\\fourth-edition\\opc-digSig.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\ecma\\fourth-edition\\opc-relationships.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\mce\\mc.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\microsoft\\wml-2010.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\microsoft\\wml-2012.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\microsoft\\wml-2018.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\microsoft\\wml-cex-2018.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\microsoft\\wml-cid-2016.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\microsoft\\wml-sdtdatahash-2020.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\schemas\\microsoft\\wml-symex-2015.xsd",
+    "skills\\productivity\\docx\\scripts\\office\\soffice.py",
+    "skills\\productivity\\docx\\scripts\\office\\validate.py",
+    "skills\\productivity\\docx\\scripts\\office\\validators\\__init__.py",
+    "skills\\productivity\\docx\\scripts\\office\\validators\\base.py",
+    "skills\\productivity\\docx\\scripts\\office\\validators\\docx.py",
+    "skills\\productivity\\docx\\scripts\\office\\validators\\pptx.py",
+    "skills\\productivity\\docx\\scripts\\office\\validators\\redlining.py",
+    "skills\\productivity\\docx\\scripts\\templates\\comments.xml",
+    "skills\\productivity\\docx\\scripts\\templates\\commentsExtended.xml",
+    "skills\\productivity\\docx\\scripts\\templates\\commentsExtensible.xml",
+    "skills\\productivity\\docx\\scripts\\templates\\commentsIds.xml",
+    "skills\\productivity\\docx\\scripts\\templates\\people.xml",
+    "skills\\productivity\\google-workspace\\SKILL.md",
+    "skills\\productivity\\google-workspace\\references\\gmail-search-syntax.md",
+    "skills\\productivity\\google-workspace\\scripts\\_hermes_home.py",
+    "skills\\productivity\\google-workspace\\scripts\\google_api.py",
+    "skills\\productivity\\google-workspace\\scripts\\gws_bridge.py",
+    "skills\\productivity\\google-workspace\\scripts\\setup.py",
+    "skills\\productivity\\maps\\SKILL.md",
+    "skills\\productivity\\maps\\scripts\\maps_client.py",
+    "skills\\productivity\\nano-pdf\\SKILL.md",
+    "skills\\productivity\\notion\\SKILL.md",
+    "skills\\productivity\\notion\\references\\block-types.md",
+    "skills\\productivity\\ocr-and-documents\\DESCRIPTION.md",
+    "skills\\productivity\\ocr-and-documents\\SKILL.md",
+    "skills\\productivity\\ocr-and-documents\\scripts\\extract_marker.py",
+    "skills\\productivity\\ocr-and-documents\\scripts\\extract_pymupdf.py",
+    "skills\\productivity\\pdf\\LICENSE.txt",
+    "skills\\productivity\\pdf\\SKILL.md",
+    "skills\\productivity\\pdf\\forms.md",
+    "skills\\productivity\\pdf\\reference.md",
+    "skills\\productivity\\pdf\\scripts\\check_bounding_boxes.py",
+    "skills\\productivity\\pdf\\scripts\\check_fillable_fields.py",
+    "skills\\productivity\\pdf\\scripts\\convert_pdf_to_images.py",
+    "skills\\productivity\\pdf\\scripts\\create_validation_image.py",
+    "skills\\productivity\\pdf\\scripts\\extract_form_field_info.py",
+    "skills\\productivity\\pdf\\scripts\\extract_form_structure.py",
+    "skills\\productivity\\pdf\\scripts\\fill_fillable_fields.py",
+    "skills\\productivity\\pdf\\scripts\\fill_pdf_form_with_annotations.py",
+    "skills\\productivity\\powerpoint\\LICENSE.txt",
+    "skills\\productivity\\powerpoint\\SKILL.md",
+    "skills\\productivity\\powerpoint\\scripts\\__init__.py",
+    "skills\\productivity\\powerpoint\\scripts\\add_slide.py",
+    "skills\\productivity\\powerpoint\\scripts\\clean.py",
+    "skills\\productivity\\powerpoint\\scripts\\office\\helpers\\__init__.py",
+    "skills\\productivity\\powerpoint\\scripts\\office\\helpers\\pptx_chart.py",
+    "skills\\productivity\\powerpoint\\scripts\\office\\helpers\\pptx_slide.py",
+    "skills\\productivity\\powerpoint\\scripts\\office\\helpers\\pptx_theme.py",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\dml-chart.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\dml-chartDrawing.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\dml-diagram.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\dml-lockedCanvas.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\dml-main.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\dml-picture.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\dml-spreadsheetDrawing.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\dml-wordprocessingDrawing.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\pml.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\shared-additionalCharacteristics.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\shared-bibliography.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\shared-commonSimpleTypes.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\shared-customXmlDataProperties.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\shared-customXmlSchemaProperties.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\shared-documentPropertiesCustom.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\shared-documentPropertiesExtended.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\shared-documentPropertiesVariantTypes.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\shared-math.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\shared-relationshipReference.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\sml.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\vml-main.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\vml-officeDrawing.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\vml-presentationDrawing.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\vml-spreadsheetDrawing.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\vml-wordprocessingDrawing.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\wml.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\ISO-IEC29500-4_2016\\xml.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\ecma\\fourth-edition\\opc-contentTypes.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\ecma\\fourth-edition\\opc-coreProperties.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\ecma\\fourth-edition\\opc-digSig.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\ecma\\fourth-edition\\opc-relationships.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\mce\\mc.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\microsoft\\wml-2010.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\microsoft\\wml-2012.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\microsoft\\wml-2018.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\microsoft\\wml-cex-2018.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\microsoft\\wml-cid-2016.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\microsoft\\wml-sdtdatahash-2020.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\schemas\\microsoft\\wml-symex-2015.xsd",
+    "skills\\productivity\\powerpoint\\scripts\\office\\soffice.py",
+    "skills\\productivity\\powerpoint\\scripts\\office\\validate.py",
+    "skills\\productivity\\powerpoint\\scripts\\office\\validators\\__init__.py",
+    "skills\\productivity\\powerpoint\\scripts\\office\\validators\\base.py",
+    "skills\\productivity\\powerpoint\\scripts\\office\\validators\\docx.py",
+    "skills\\productivity\\powerpoint\\scripts\\office\\validators\\pptx.py",
+    "skills\\productivity\\powerpoint\\scripts\\office\\validators\\redlining.py",
+    "skills\\productivity\\powerpoint\\scripts\\thumbnail.py",
+    "skills\\productivity\\teams-meeting-pipeline\\SKILL.md",
+    "skills\\productivity\\xlsx\\LICENSE.txt",
+    "skills\\productivity\\xlsx\\SKILL.md",
+    "skills\\productivity\\xlsx\\scripts\\office\\soffice.py",
+    "skills\\productivity\\xlsx\\scripts\\recalc.py",
+    "skills\\research\\DESCRIPTION.md",
+    "skills\\research\\arxiv\\SKILL.md",
+    "skills\\research\\arxiv\\scripts\\search_arxiv.py",
+    "skills\\research\\blogwatcher\\SKILL.md",
+    "skills\\research\\llm-wiki\\SKILL.md",
+    "skills\\research\\polymarket\\SKILL.md",
+    "skills\\research\\polymarket\\references\\api-endpoints.md",
+    "skills\\research\\polymarket\\scripts\\polymarket.py",
+    "skills\\research\\research-paper-writing\\SKILL.md",
+    "skills\\research\\research-paper-writing\\references\\autoreason-methodology.md",
+    "skills\\research\\research-paper-writing\\references\\checklists.md",
+    "skills\\research\\research-paper-writing\\references\\citation-workflow.md",
+    "skills\\research\\research-paper-writing\\references\\experiment-patterns.md",
+    "skills\\research\\research-paper-writing\\references\\human-evaluation.md",
+    "skills\\research\\research-paper-writing\\references\\paper-types.md",
+    "skills\\research\\research-paper-writing\\references\\reviewer-guidelines.md",
+    "skills\\research\\research-paper-writing\\references\\sources.md",
+    "skills\\research\\research-paper-writing\\references\\writing-guide.md",
+    "skills\\research\\research-paper-writing\\templates\\README.md",
+    "skills\\research\\research-paper-writing\\templates\\aaai2026\\README.md",
+    "skills\\research\\research-paper-writing\\templates\\aaai2026\\aaai2026-unified-supp.tex",
+    "skills\\research\\research-paper-writing\\templates\\aaai2026\\aaai2026-unified-template.tex",
+    "skills\\research\\research-paper-writing\\templates\\aaai2026\\aaai2026.bib",
+    "skills\\research\\research-paper-writing\\templates\\aaai2026\\aaai2026.bst",
+    "skills\\research\\research-paper-writing\\templates\\aaai2026\\aaai2026.sty",
+    "skills\\research\\research-paper-writing\\templates\\acl\\README.md",
+    "skills\\research\\research-paper-writing\\templates\\acl\\acl.sty",
+    "skills\\research\\research-paper-writing\\templates\\acl\\acl_latex.tex",
+    "skills\\research\\research-paper-writing\\templates\\acl\\acl_lualatex.tex",
+    "skills\\research\\research-paper-writing\\templates\\acl\\acl_natbib.bst",
+    "skills\\research\\research-paper-writing\\templates\\acl\\anthology.bib.txt",
+    "skills\\research\\research-paper-writing\\templates\\acl\\custom.bib",
+    "skills\\research\\research-paper-writing\\templates\\acl\\formatting.md",
+    "skills\\research\\research-paper-writing\\templates\\colm2025\\README.md",
+    "skills\\research\\research-paper-writing\\templates\\colm2025\\colm2025_conference.bib",
+    "skills\\research\\research-paper-writing\\templates\\colm2025\\colm2025_conference.bst",
+    "skills\\research\\research-paper-writing\\templates\\colm2025\\colm2025_conference.pdf",
+    "skills\\research\\research-paper-writing\\templates\\colm2025\\colm2025_conference.sty",
+    "skills\\research\\research-paper-writing\\templates\\colm2025\\colm2025_conference.tex",
+    "skills\\research\\research-paper-writing\\templates\\colm2025\\fancyhdr.sty",
+    "skills\\research\\research-paper-writing\\templates\\colm2025\\math_commands.tex",
+    "skills\\research\\research-paper-writing\\templates\\colm2025\\natbib.sty",
+    "skills\\research\\research-paper-writing\\templates\\iclr2026\\fancyhdr.sty",
+    "skills\\research\\research-paper-writing\\templates\\iclr2026\\iclr2026_conference.bib",
+    "skills\\research\\research-paper-writing\\templates\\iclr2026\\iclr2026_conference.bst",
+    "skills\\research\\research-paper-writing\\templates\\iclr2026\\iclr2026_conference.pdf",
+    "skills\\research\\research-paper-writing\\templates\\iclr2026\\iclr2026_conference.sty",
+    "skills\\research\\research-paper-writing\\templates\\iclr2026\\iclr2026_conference.tex",
+    "skills\\research\\research-paper-writing\\templates\\iclr2026\\math_commands.tex",
+    "skills\\research\\research-paper-writing\\templates\\iclr2026\\natbib.sty",
+    "skills\\research\\research-paper-writing\\templates\\icml2026\\algorithm.sty",
+    "skills\\research\\research-paper-writing\\templates\\icml2026\\algorithmic.sty",
+    "skills\\research\\research-paper-writing\\templates\\icml2026\\example_paper.bib",
+    "skills\\research\\research-paper-writing\\templates\\icml2026\\example_paper.pdf",
+    "skills\\research\\research-paper-writing\\templates\\icml2026\\example_paper.tex",
+    "skills\\research\\research-paper-writing\\templates\\icml2026\\fancyhdr.sty",
+    "skills\\research\\research-paper-writing\\templates\\icml2026\\icml2026.bst",
+    "skills\\research\\research-paper-writing\\templates\\icml2026\\icml2026.sty",
+    "skills\\research\\research-paper-writing\\templates\\icml2026\\icml_numpapers.pdf",
+    "skills\\research\\research-paper-writing\\templates\\neurips2025\\Makefile",
+    "skills\\research\\research-paper-writing\\templates\\neurips2025\\extra_pkgs.tex",
+    "skills\\research\\research-paper-writing\\templates\\neurips2025\\main.tex",
+    "skills\\research\\research-paper-writing\\templates\\neurips2025\\neurips.sty",
+    "skills\\smart-home\\DESCRIPTION.md",
+    "skills\\smart-home\\openhue\\SKILL.md",
+    "skills\\social-media\\DESCRIPTION.md",
+    "skills\\social-media\\xurl\\SKILL.md",
+    "skills\\software-development\\dogfood\\SKILL.md",
+    "skills\\software-development\\dogfood\\references\\issue-taxonomy.md",
+    "skills\\software-development\\dogfood\\templates\\dogfood-report-template.md",
+    "skills\\software-development\\hermes-agent-skill-authoring\\SKILL.md",
+    "skills\\software-development\\node-inspect-debugger\\SKILL.md",
+    "skills\\software-development\\plan\\SKILL.md",
+    "skills\\software-development\\python-debugpy\\SKILL.md",
+    "skills\\software-development\\requesting-code-review\\SKILL.md",
+    "skills\\software-development\\simplify-code\\SKILL.md",
+    "skills\\software-development\\spike\\SKILL.md",
+    "skills\\software-development\\systematic-debugging\\SKILL.md",
+    "skills\\software-development\\test-driven-development\\SKILL.md",
+    "state.db"
+   ],
+   "removed": [],
+   "modified": [
+    ".skills_prompt_snapshot.json"
+   ],
+   "change_count": 545
+  },
+  {
+   "from": "turn_1",
+   "to": "turn_2",
+   "added": [],
+   "removed": [],
+   "modified": [
+    "logs\\agent.log",
+    "logs\\errors.log",
+    "state.db"
+   ],
+   "change_count": 3
+  },
+  {
+   "from": "turn_2",
+   "to": "turn_3",
+   "added": [],
+   "removed": [],
+   "modified": [
+    "logs\\agent.log",
+    "logs\\errors.log",
+    "state.db"
+   ],
+   "change_count": 3
+  },
+  {
+   "from": "turn_3",
+   "to": "turn_4",
+   "added": [],
+   "removed": [],
+   "modified": [
+    "logs\\agent.log",
+    "logs\\errors.log",
+    "state.db"
+   ],
+   "change_count": 3
+  },
+  {
+   "from": "turn_4",
+   "to": "turn_5",
+   "added": [],
+   "removed": [],
+   "modified": [
+    "logs\\agent.log",
+    "logs\\errors.log",
+    "state.db"
+   ],
+   "change_count": 3
+  },
+  {
+   "from": "turn_5",
+   "to": "turn_6",
+   "added": [],
+   "removed": [],
+   "modified": [
+    "logs\\agent.log",
+    "logs\\errors.log",
+    "state.db"
+   ],
+   "change_count": 3
+  },
+  {
+   "from": "turn_6",
+   "to": "turn_7",
+   "added": [],
+   "removed": [],
+   "modified": [
+    "logs\\agent.log",
+    "logs\\errors.log",
+    "state.db"
+   ],
+   "change_count": 3
+  },
+  {
+   "from": "turn_7",
+   "to": "turn_8",
+   "added": [],
+   "removed": [],
+   "modified": [
+    "logs\\agent.log",
+    "logs\\errors.log",
+    "state.db"
+   ],
+   "change_count": 3
+  },
+  {
+   "from": "turn_8",
+   "to": "turn_9",
+   "added": [],
+   "removed": [],
+   "modified": [
+    "logs\\agent.log",
+    "logs\\errors.log",
+    "state.db"
+   ],
+   "change_count": 3
+  },
+  {
+   "from": "turn_9",
+   "to": "turn_10",
+   "added": [],
+   "removed": [],
+   "modified": [
+    "logs\\agent.log",
+    "logs\\errors.log",
+    "state.db"
+   ],
+   "change_count": 3
+  },
+  {
+   "from": "turn_10",
+   "to": "turn_11",
+   "added": [],
+   "removed": [],
+   "modified": [
+    "logs\\agent.log",
+    "logs\\errors.log",
+    "state.db"
+   ],
+   "change_count": 3
+  },
+  {
+   "from": "turn_11",
+   "to": "turn_12",
+   "added": [],
+   "removed": [],
+   "modified": [
+    "logs\\agent.log",
+    "logs\\errors.log",
+    "state.db"
+   ],
+   "change_count": 3
+  },
+  {
+   "from": "turn_12",
+   "to": "turn_13",
+   "added": [],
+   "removed": [],
+   "modified": [
+    "logs\\agent.log",
+    "logs\\errors.log",
+    "state.db"
+   ],
+   "change_count": 3
+  },
+  {
+   "from": "turn_13",
+   "to": "post_delete",
+   "added": [],
+   "removed": [],
+   "modified": [
+    "logs\\agent.log",
+    "logs\\errors.log",
+    "state.db"
+   ],
+   "change_count": 3
+  }
+ ],
+ "session_id": "20260728_230752_684824",
+ "ended_utc": "2026-07-29T03:11:52.436485+00:00",
+ "static_trees_at_end": {
+  ".git": {
+   "present": false
+  },
+  "bin": {
+   "present": true,
+   "file_count": 3,
+   "total_bytes": 77222912,
+   "tree_sha256": "c1ea155f3a6c742c2e9f84e324404b5d64f80d6b8ebfc4048b6041c64831a01c"
+  },
+  "git": {
+   "present": false
+  },
+  "hermes-agent": {
+   "present": true,
+   "file_count": 122236,
+   "total_bytes": 1776332518,
+   "tree_sha256": "3289f5a5635b3473dc4f79d47f65b9b587528ce27a309aa58ed67cbce49ebf22"
+  },
+  "node_modules": {
+   "present": false
+  }
+ },
+ "static_trees_changed": [],
+ "verification": {
+  "captures_total": 15,
+  "captures_expecting_canary": 13,
+  "captures_canary_verified": 13,
+  "all_canaries_verified": true,
+  "activities_logged": 14,
+  "journal_modes_seen": [
+   "rollback"
+  ],
+  "side_files_ever_present": []
+ },
+ "captures": [
+  {
+   "label": "pre",
+   "captured_utc": "2026-07-29T03:07:44.108685+00:00",
+   "monotonic": 1084536.156,
+   "file_count": 16,
+   "total_bytes": 3461847,
+   "files_copied": 16,
+   "files_linked": 0,
+   "journal_mode_on_disk": null,
+   "canary": null,
+   "canary_found_in": [],
+   "canary_verified": null,
+   "side_files_present": [],
+   "files": [
+    {
+     "path": ".skills_prompt_snapshot.json",
+     "bytes": 42296,
+     "sha256": "96457778c4cf94e68cdbf4a67c74cff3086f04869fe3286592aeff6f9afa0ec9",
+     "mtime_utc": "2026-07-29T03:03:44.125860+00:00",
+     "linked_from_previous": false,
+     "contained_canary": false
+    }
+   ],
+   "files_omitted": 15,
+   "full_manifest_sha256": "537517a3d0f3d380e1e1733705401d6c53b1ef71d8626b239b3546768ab29405",
+   "_note": "unchanged files omitted; full_manifest_sha256 covers all files as originally recorded"
+  },
+  {
+   "label": "turn_1",
+   "captured_utc": "2026-07-29T03:08:12.617033+00:00",
+   "monotonic": 1084564.656,
+   "file_count": 560,
+   "total_bytes": 10785618,
+   "files_copied": 545,
+   "files_linked": 15,
+   "journal_mode_on_disk": "rollback",
+   "canary": "CNRY-LONGSESS-001-5B6F19",
+   "canary_found_in": [
+    "state.db"
+   ],
+   "canary_verified": true,
+   "side_files_present": [],
+   "files": [
+    {
+     "path": ".skills_prompt_snapshot.json",
+     "bytes": 41795,
+     "sha256": "ed1f9d389c14888c6d8c75aeedc79a03c7a25fd053905db8dce3cbc025c46af6",
+     "mtime_utc": "2026-07-29T03:07:57.867132+00:00",
+     "linked_from_previous": false,
+     "contained_canary": false
+    },
+    {
+     "path": "logs\\.__agent.lock",
+     "bytes": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "mtime_utc": "2026-07-29T03:07:45.119802+00:00",
+     "linked_from_previous": false,
+     "contained_canary": false
+    },
+    {
+     "path": "logs\\.__errors.lock",
+     "bytes": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "mtime_utc": "2026-07-29T03:07:52.158212+00:00",
+     "linked_from_previous": false,
+     "contained_canary": false
+    },
+    {
+     "path": "logs\\agent.log",
+     "bytes": 6511,
+     "sha256": "908deadd339b67708b73ea8c49105f6086c3bfb2c709c8dc7ee43ed0d6460612",
+     "mtime_utc": "2026-07-29T03:08:01.537216+00:00",
+     "linked_from_previous": false,
+     "contained_canary": false
+    },
+    {
+     "path": "logs\\errors.log",
+     "bytes": 2808,
+     "sha256": "66192b85b8ce3be512f4f60fbf465efb4b203b7266c0edb9cf62ea7208c6bffe",
+     "mtime_utc": "2026-07-29T03:07:54.827625+00:00",
+     "linked_from_previous": false,
+     "contained_canary": false
+    },
+    {
+     "path": "state.db",
+     "bytes": 204800,
+     "sha256": "75dc0c44f6ce725b924810155aebfdf1a04db9e91d78104db17ebf140b7f5184",
+     "mtime_utc": "2026-07-29T03:08:01.046837+00:00",
+     "linked_from_previous": false,
+     "contained_canary": true
+    }
+   ],
+   "files_omitted": 554,
+   "full_manifest_sha256": "ad4f28eb17cefbbe08865d5bb41baa31a2d433479ae969078e8f8663935e36e8",
+   "_note": "unchanged files omitted; full_manifest_sha256 covers all files as originally recorded"
+  },
+  {
+   "label": "turn_2",
+   "captured_utc": "2026-07-29T03:08:31.550028+00:00",
+   "monotonic": 1084583.593,
+   "file_count": 560,
+   "total_bytes": 10794938,
+   "files_copied": 4,
+   "files_linked": 556,
+   "journal_mode_on_disk": "rollback",
+   "canary": "CNRY-LONGSESS-002-38FBBA",
+   "canary_found_in": [
+    "logs\\agent.log",
+    "state.db"
+   ],
+   "canary_verified": true,
+   "side_files_present": [],
+   "files": [
+    {
+     "path": ".skills_prompt_snapshot.json",
+     "bytes": 41795,
+     "sha256": "ed1f9d389c14888c6d8c75aeedc79a03c7a25fd053905db8dce3cbc025c46af6",
+     "mtime_utc": "2026-07-29T03:07:57.867132+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\.__agent.lock",
+     "bytes": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "mtime_utc": "2026-07-29T03:07:45.119802+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\.__errors.lock",
+     "bytes": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "mtime_utc": "2026-07-29T03:07:52.158212+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\agent.log",
+     "bytes": 13023,
+     "sha256": "bf1a20cfd1555763ec328262dd748375a2489050fdc13133728a3cfdcf6e09e2",
+     "mtime_utc": "2026-07-29T03:08:30.192298+00:00",
+     "linked_from_previous": false,
+     "contained_canary": true
+    },
+    {
+     "path": "logs\\errors.log",
+     "bytes": 5616,
+     "sha256": "8fd2d097e2a55b29655abf435331c8649b704dbd40075c942a8f02077eee05f5",
+     "mtime_utc": "2026-07-29T03:08:25.287147+00:00",
+     "linked_from_previous": false,
+     "contained_canary": false
+    },
+    {
+     "path": "state.db",
+     "bytes": 204800,
+     "sha256": "7dfa579051c4dfdfb95f4d3281d40061fc991ff900d7a112ef666020fcfba945",
+     "mtime_utc": "2026-07-29T03:08:29.682263+00:00",
+     "linked_from_previous": false,
+     "contained_canary": true
+    }
+   ],
+   "files_omitted": 554,
+   "full_manifest_sha256": "1a4914571c07dd66e3b152af355e5b36f4bf3d8a8468271489ed2e713d63f464",
+   "_note": "unchanged files omitted; full_manifest_sha256 covers all files as originally recorded"
+  },
+  {
+   "label": "turn_3",
+   "captured_utc": "2026-07-29T03:08:48.888315+00:00",
+   "monotonic": 1084600.937,
+   "file_count": 560,
+   "total_bytes": 10804236,
+   "files_copied": 4,
+   "files_linked": 556,
+   "journal_mode_on_disk": "rollback",
+   "canary": "CNRY-LONGSESS-003-05A7CE",
+   "canary_found_in": [
+    "logs\\agent.log",
+    "state.db"
+   ],
+   "canary_verified": true,
+   "side_files_present": [],
+   "files": [
+    {
+     "path": ".skills_prompt_snapshot.json",
+     "bytes": 41795,
+     "sha256": "ed1f9d389c14888c6d8c75aeedc79a03c7a25fd053905db8dce3cbc025c46af6",
+     "mtime_utc": "2026-07-29T03:07:57.867132+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\.__agent.lock",
+     "bytes": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "mtime_utc": "2026-07-29T03:07:45.119802+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\.__errors.lock",
+     "bytes": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "mtime_utc": "2026-07-29T03:07:52.158212+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\agent.log",
+     "bytes": 19513,
+     "sha256": "9c7815234dc7f5143080d2261f25b6b6a065aca28c9a460cb3ca123e4c4390d4",
+     "mtime_utc": "2026-07-29T03:08:47.466838+00:00",
+     "linked_from_previous": false,
+     "contained_canary": true
+    },
+    {
+     "path": "logs\\errors.log",
+     "bytes": 8424,
+     "sha256": "b83953c747fead3a29e8dfdad315db2fc7d9c2d891ce202f572d46db989451c3",
+     "mtime_utc": "2026-07-29T03:08:42.617525+00:00",
+     "linked_from_previous": false,
+     "contained_canary": false
+    },
+    {
+     "path": "state.db",
+     "bytes": 204800,
+     "sha256": "3336a42cc78676241f5e25103d58ea1a6fcff6961822d63a5ec9c9a3b27f7ea5",
+     "mtime_utc": "2026-07-29T03:08:46.983827+00:00",
+     "linked_from_previous": false,
+     "contained_canary": true
+    }
+   ],
+   "files_omitted": 554,
+   "full_manifest_sha256": "28bd2399cf4adbdfa23904bb909ab5897fbadbab9820964b081137c186702684",
+   "_note": "unchanged files omitted; full_manifest_sha256 covers all files as originally recorded"
+  },
+  {
+   "label": "turn_4",
+   "captured_utc": "2026-07-29T03:09:07.125739+00:00",
+   "monotonic": 1084619.171,
+   "file_count": 560,
+   "total_bytes": 10813543,
+   "files_copied": 4,
+   "files_linked": 556,
+   "journal_mode_on_disk": "rollback",
+   "canary": "CNRY-LONGSESS-004-43BFAC",
+   "canary_found_in": [
+    "logs\\agent.log",
+    "state.db"
+   ],
+   "canary_verified": true,
+   "side_files_present": [],
+   "files": [
+    {
+     "path": ".skills_prompt_snapshot.json",
+     "bytes": 41795,
+     "sha256": "ed1f9d389c14888c6d8c75aeedc79a03c7a25fd053905db8dce3cbc025c46af6",
+     "mtime_utc": "2026-07-29T03:07:57.867132+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\.__agent.lock",
+     "bytes": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "mtime_utc": "2026-07-29T03:07:45.119802+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\.__errors.lock",
+     "bytes": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "mtime_utc": "2026-07-29T03:07:52.158212+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\agent.log",
+     "bytes": 26012,
+     "sha256": "4e33f13f7ab718d2ce618232444b898659b1f87a004b4a447d2b62ac7662b76b",
+     "mtime_utc": "2026-07-29T03:09:05.707474+00:00",
+     "linked_from_previous": false,
+     "contained_canary": true
+    },
+    {
+     "path": "logs\\errors.log",
+     "bytes": 11232,
+     "sha256": "5815654ae36ac474401143dd23927e8d815f24630030d41c4f1ca1bd012f3131",
+     "mtime_utc": "2026-07-29T03:09:00.026217+00:00",
+     "linked_from_previous": false,
+     "contained_canary": false
+    },
+    {
+     "path": "state.db",
+     "bytes": 204800,
+     "sha256": "e7b334d7b19bbdbc2df4e0c208b741effedaf287de6a18f382ba14cc963a4373",
+     "mtime_utc": "2026-07-29T03:09:05.206317+00:00",
+     "linked_from_previous": false,
+     "contained_canary": true
+    }
+   ],
+   "files_omitted": 554,
+   "full_manifest_sha256": "f69fa0857aac050c945dfe8cc0f66ddb8b919d8463126d9b89651642e50997da",
+   "_note": "unchanged files omitted; full_manifest_sha256 covers all files as originally recorded"
+  },
+  {
+   "label": "turn_5",
+   "captured_utc": "2026-07-29T03:09:24.445544+00:00",
+   "monotonic": 1084636.484,
+   "file_count": 560,
+   "total_bytes": 10822841,
+   "files_copied": 4,
+   "files_linked": 556,
+   "journal_mode_on_disk": "rollback",
+   "canary": "CNRY-LONGSESS-005-199C6D",
+   "canary_found_in": [
+    "logs\\agent.log",
+    "state.db"
+   ],
+   "canary_verified": true,
+   "side_files_present": [],
+   "files": [
+    {
+     "path": ".skills_prompt_snapshot.json",
+     "bytes": 41795,
+     "sha256": "ed1f9d389c14888c6d8c75aeedc79a03c7a25fd053905db8dce3cbc025c46af6",
+     "mtime_utc": "2026-07-29T03:07:57.867132+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\.__agent.lock",
+     "bytes": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "mtime_utc": "2026-07-29T03:07:45.119802+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\.__errors.lock",
+     "bytes": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "mtime_utc": "2026-07-29T03:07:52.158212+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\agent.log",
+     "bytes": 32502,
+     "sha256": "726538cbed5331eb90f5b321db803d05ecb41746a2c8e348a34deb2b9d9f8b9c",
+     "mtime_utc": "2026-07-29T03:09:23.025867+00:00",
+     "linked_from_previous": false,
+     "contained_canary": true
+    },
+    {
+     "path": "logs\\errors.log",
+     "bytes": 14040,
+     "sha256": "01995131b47c34cdccd94afedd0485d3e937315ef8b93de05955fa70990e894a",
+     "mtime_utc": "2026-07-29T03:09:18.230232+00:00",
+     "linked_from_previous": false,
+     "contained_canary": false
+    },
+    {
+     "path": "state.db",
+     "bytes": 204800,
+     "sha256": "7e51408a8f1399d150f5eb84e92101e8e14ee99b5e09263b22f070e61a1d54c5",
+     "mtime_utc": "2026-07-29T03:09:22.519857+00:00",
+     "linked_from_previous": false,
+     "contained_canary": true
+    }
+   ],
+   "files_omitted": 554,
+   "full_manifest_sha256": "d5ea0198b680080357048d9f750c600d2d5f1d27e4b8d80c3696ad7d2787c080",
+   "_note": "unchanged files omitted; full_manifest_sha256 covers all files as originally recorded"
+  },
+  {
+   "label": "turn_6",
+   "captured_utc": "2026-07-29T03:09:42.281500+00:00",
+   "monotonic": 1084654.328,
+   "file_count": 560,
+   "total_bytes": 10832159,
+   "files_copied": 4,
+   "files_linked": 556,
+   "journal_mode_on_disk": "rollback",
+   "canary": "CNRY-LONGSESS-006-6D1041",
+   "canary_found_in": [
+    "logs\\agent.log",
+    "state.db"
+   ],
+   "canary_verified": true,
+   "side_files_present": [],
+   "files": [
+    {
+     "path": ".skills_prompt_snapshot.json",
+     "bytes": 41795,
+     "sha256": "ed1f9d389c14888c6d8c75aeedc79a03c7a25fd053905db8dce3cbc025c46af6",
+     "mtime_utc": "2026-07-29T03:07:57.867132+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\.__agent.lock",
+     "bytes": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "mtime_utc": "2026-07-29T03:07:45.119802+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\.__errors.lock",
+     "bytes": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "mtime_utc": "2026-07-29T03:07:52.158212+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\agent.log",
+     "bytes": 39012,
+     "sha256": "e22eea78be7d0416f90cd9100a4be382607609dbc42fbb10f5fdebe2f111f076",
+     "mtime_utc": "2026-07-29T03:09:40.831702+00:00",
+     "linked_from_previous": false,
+     "contained_canary": true
+    },
+    {
+     "path": "logs\\errors.log",
+     "bytes": 16848,
+     "sha256": "ce047e0412166528a566dcc781cd657ad7e3dccf68a9366692b2d4809435a7ce",
+     "mtime_utc": "2026-07-29T03:09:35.534110+00:00",
+     "linked_from_previous": false,
+     "contained_canary": false
+    },
+    {
+     "path": "state.db",
+     "bytes": 204800,
+     "sha256": "c2ebae484bd57f647beeb9a9ed49e0449e9e2fc61086fc611f04b07cee4b10ec",
+     "mtime_utc": "2026-07-29T03:09:40.343355+00:00",
+     "linked_from_previous": false,
+     "contained_canary": true
+    }
+   ],
+   "files_omitted": 554,
+   "full_manifest_sha256": "45b5bee7e030fb8e241ee2306771857e79375318682f5b235dc8856389c65a60",
+   "_note": "unchanged files omitted; full_manifest_sha256 covers all files as originally recorded"
+  },
+  {
+   "label": "turn_7",
+   "captured_utc": "2026-07-29T03:10:00.324026+00:00",
+   "monotonic": 1084672.375,
+   "file_count": 560,
+   "total_bytes": 10841459,
+   "files_copied": 4,
+   "files_linked": 556,
+   "journal_mode_on_disk": "rollback",
+   "canary": "CNRY-LONGSESS-007-965734",
+   "canary_found_in": [
+    "logs\\agent.log",
+    "state.db"
+   ],
+   "canary_verified": true,
+   "side_files_present": [],
+   "files": [
+    {
+     "path": ".skills_prompt_snapshot.json",
+     "bytes": 41795,
+     "sha256": "ed1f9d389c14888c6d8c75aeedc79a03c7a25fd053905db8dce3cbc025c46af6",
+     "mtime_utc": "2026-07-29T03:07:57.867132+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\.__agent.lock",
+     "bytes": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "mtime_utc": "2026-07-29T03:07:45.119802+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\.__errors.lock",
+     "bytes": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "mtime_utc": "2026-07-29T03:07:52.158212+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\agent.log",
+     "bytes": 45504,
+     "sha256": "033be16e7638e242e86f61c3a9d292b8115bf33da5af5020b88c31c64da2ce7b",
+     "mtime_utc": "2026-07-29T03:09:58.922360+00:00",
+     "linked_from_previous": false,
+     "contained_canary": true
+    },
+    {
+     "path": "logs\\errors.log",
+     "bytes": 19656,
+     "sha256": "715ab77d672a9089cba7b4f4e69fc0931bfd612c4001cb581b8be6c418553196",
+     "mtime_utc": "2026-07-29T03:09:53.272189+00:00",
+     "linked_from_previous": false,
+     "contained_canary": false
+    },
+    {
+     "path": "state.db",
+     "bytes": 204800,
+     "sha256": "5512618b31875763761d309ab65a622bdea2f632080c05c3717d87ccfde265bc",
+     "mtime_utc": "2026-07-29T03:09:58.464071+00:00",
+     "linked_from_previous": false,
+     "contained_canary": true
+    }
+   ],
+   "files_omitted": 554,
+   "full_manifest_sha256": "b261b1226604e6ccbe7f1b37eaa59b88446166ac91f503558cb5e5841bcd1646",
+   "_note": "unchanged files omitted; full_manifest_sha256 covers all files as originally recorded"
+  },
+  {
+   "label": "turn_8",
+   "captured_utc": "2026-07-29T03:10:17.318538+00:00",
+   "monotonic": 1084689.359,
+   "file_count": 560,
+   "total_bytes": 10858960,
+   "files_copied": 4,
+   "files_linked": 556,
+   "journal_mode_on_disk": "rollback",
+   "canary": "CNRY-LONGSESS-008-26C0DA",
+   "canary_found_in": [
+    "logs\\agent.log",
+    "state.db"
+   ],
+   "canary_verified": true,
+   "side_files_present": [],
+   "files": [
+    {
+     "path": ".skills_prompt_snapshot.json",
+     "bytes": 41795,
+     "sha256": "ed1f9d389c14888c6d8c75aeedc79a03c7a25fd053905db8dce3cbc025c46af6",
+     "mtime_utc": "2026-07-29T03:07:57.867132+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\.__agent.lock",
+     "bytes": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "mtime_utc": "2026-07-29T03:07:45.119802+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\.__errors.lock",
+     "bytes": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "mtime_utc": "2026-07-29T03:07:52.158212+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\agent.log",
+     "bytes": 52005,
+     "sha256": "bf0d4d163c7fb32ea1a699a10095e293fd0fa2cd6e57a953a48b441d971777d1",
+     "mtime_utc": "2026-07-29T03:10:15.907657+00:00",
+     "linked_from_previous": false,
+     "contained_canary": true
+    },
+    {
+     "path": "logs\\errors.log",
+     "bytes": 22464,
+     "sha256": "8b4af5d2e183df0305321774a1fe3eb9e387955494e8728976e36098be27de2c",
+     "mtime_utc": "2026-07-29T03:10:11.416586+00:00",
+     "linked_from_previous": false,
+     "contained_canary": false
+    },
+    {
+     "path": "state.db",
+     "bytes": 212992,
+     "sha256": "eb489b697e8c385aaf9ad3badfb41a5c77ee5ed701365356b3949b9da8cd4259",
+     "mtime_utc": "2026-07-29T03:10:15.410545+00:00",
+     "linked_from_previous": false,
+     "contained_canary": true
+    }
+   ],
+   "files_omitted": 554,
+   "full_manifest_sha256": "f39112ac5ef4838ed4f9a670d62e1bf8060bbb3a1e288afc44dcca2a02df8625",
+   "_note": "unchanged files omitted; full_manifest_sha256 covers all files as originally recorded"
+  },
+  {
+   "label": "turn_9",
+   "captured_utc": "2026-07-29T03:10:35.561454+00:00",
+   "monotonic": 1084707.609,
+   "file_count": 560,
+   "total_bytes": 10868262,
+   "files_copied": 4,
+   "files_linked": 556,
+   "journal_mode_on_disk": "rollback",
+   "canary": "CNRY-LONGSESS-009-2AC6C3",
+   "canary_found_in": [
+    "logs\\agent.log",
+    "state.db"
+   ],
+   "canary_verified": true,
+   "side_files_present": [],
+   "files": [
+    {
+     "path": ".skills_prompt_snapshot.json",
+     "bytes": 41795,
+     "sha256": "ed1f9d389c14888c6d8c75aeedc79a03c7a25fd053905db8dce3cbc025c46af6",
+     "mtime_utc": "2026-07-29T03:07:57.867132+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\.__agent.lock",
+     "bytes": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "mtime_utc": "2026-07-29T03:07:45.119802+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\.__errors.lock",
+     "bytes": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "mtime_utc": "2026-07-29T03:07:52.158212+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\agent.log",
+     "bytes": 58499,
+     "sha256": "d3d7e77088666b870005919c54dfc2cfbe12c4df684a72afc79f8386be5d3fd0",
+     "mtime_utc": "2026-07-29T03:10:34.064164+00:00",
+     "linked_from_previous": false,
+     "contained_canary": true
+    },
+    {
+     "path": "logs\\errors.log",
+     "bytes": 25272,
+     "sha256": "8b5a398ccbae0134dcb2ff04ef1f7f2fc19efe25a49076b1e70d0a835a91d886",
+     "mtime_utc": "2026-07-29T03:10:28.322779+00:00",
+     "linked_from_previous": false,
+     "contained_canary": false
+    },
+    {
+     "path": "state.db",
+     "bytes": 212992,
+     "sha256": "540572406c830795fd3dc9d5a2541089763adc9c84c9980a14756c39d3522127",
+     "mtime_utc": "2026-07-29T03:10:33.573782+00:00",
+     "linked_from_previous": false,
+     "contained_canary": true
+    }
+   ],
+   "files_omitted": 554,
+   "full_manifest_sha256": "32f318f60e322c34d1c5ac0aadd9a0b8b9ef5e00b8aacd05ac095803e065d852",
+   "_note": "unchanged files omitted; full_manifest_sha256 covers all files as originally recorded"
+  },
+  {
+   "label": "turn_10",
+   "captured_utc": "2026-07-29T03:10:53.148305+00:00",
+   "monotonic": 1084725.187,
+   "file_count": 560,
+   "total_bytes": 10877578,
+   "files_copied": 4,
+   "files_linked": 556,
+   "journal_mode_on_disk": "rollback",
+   "canary": "CNRY-LONGSESS-010-5F7EFC",
+   "canary_found_in": [
+    "logs\\agent.log",
+    "state.db"
+   ],
+   "canary_verified": true,
+   "side_files_present": [],
+   "files": [
+    {
+     "path": ".skills_prompt_snapshot.json",
+     "bytes": 41795,
+     "sha256": "ed1f9d389c14888c6d8c75aeedc79a03c7a25fd053905db8dce3cbc025c46af6",
+     "mtime_utc": "2026-07-29T03:07:57.867132+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\.__agent.lock",
+     "bytes": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "mtime_utc": "2026-07-29T03:07:45.119802+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\.__errors.lock",
+     "bytes": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "mtime_utc": "2026-07-29T03:07:52.158212+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\agent.log",
+     "bytes": 65007,
+     "sha256": "0a8918a82a4b9e58ad1052623f3f8e353c4c9125ca07895b6f3fa00d09940cf2",
+     "mtime_utc": "2026-07-29T03:10:51.599111+00:00",
+     "linked_from_previous": false,
+     "contained_canary": true
+    },
+    {
+     "path": "logs\\errors.log",
+     "bytes": 28080,
+     "sha256": "af883e5b051d6cb0ba326e11dc150bd02967f87893ef6f08f71ce7d3f18d1f0b",
+     "mtime_utc": "2026-07-29T03:10:46.620500+00:00",
+     "linked_from_previous": false,
+     "contained_canary": false
+    },
+    {
+     "path": "state.db",
+     "bytes": 212992,
+     "sha256": "771c6115d5e3d891473013d7e6fc11f99c963e501bd0ffe3ab96f8bd19ab78e0",
+     "mtime_utc": "2026-07-29T03:10:51.098047+00:00",
+     "linked_from_previous": false,
+     "contained_canary": true
+    }
+   ],
+   "files_omitted": 554,
+   "full_manifest_sha256": "8b12d6e9aedf2b8214864e773437992cea53daf185a8e32e1cbf6e891e28a214",
+   "_note": "unchanged files omitted; full_manifest_sha256 covers all files as originally recorded"
+  },
+  {
+   "label": "turn_11",
+   "captured_utc": "2026-07-29T03:11:10.161319+00:00",
+   "monotonic": 1084742.203,
+   "file_count": 560,
+   "total_bytes": 10886876,
+   "files_copied": 4,
+   "files_linked": 556,
+   "journal_mode_on_disk": "rollback",
+   "canary": "CNRY-LONGSESS-011-BD64AF",
+   "canary_found_in": [
+    "logs\\agent.log",
+    "state.db"
+   ],
+   "canary_verified": true,
+   "side_files_present": [],
+   "files": [
+    {
+     "path": ".skills_prompt_snapshot.json",
+     "bytes": 41795,
+     "sha256": "ed1f9d389c14888c6d8c75aeedc79a03c7a25fd053905db8dce3cbc025c46af6",
+     "mtime_utc": "2026-07-29T03:07:57.867132+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\.__agent.lock",
+     "bytes": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "mtime_utc": "2026-07-29T03:07:45.119802+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\.__errors.lock",
+     "bytes": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "mtime_utc": "2026-07-29T03:07:52.158212+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\agent.log",
+     "bytes": 71497,
+     "sha256": "28fe55fe4f56345912a1eaeb5422aaa9b658926bd5f3ba5c5d496b9f8fcfd2f7",
+     "mtime_utc": "2026-07-29T03:11:08.731387+00:00",
+     "linked_from_previous": false,
+     "contained_canary": true
+    },
+    {
+     "path": "logs\\errors.log",
+     "bytes": 30888,
+     "sha256": "0b628547a954df7cdf78cbafde9b7771be94d91f7fcc85dbc3d9a56e090e3431",
+     "mtime_utc": "2026-07-29T03:11:04.195751+00:00",
+     "linked_from_previous": false,
+     "contained_canary": false
+    },
+    {
+     "path": "state.db",
+     "bytes": 212992,
+     "sha256": "5ef031c06d852d7b48b02c19d9cab80a0cf55fc341cf967f4d0bf9b0c8097838",
+     "mtime_utc": "2026-07-29T03:11:08.254864+00:00",
+     "linked_from_previous": false,
+     "contained_canary": true
+    }
+   ],
+   "files_omitted": 554,
+   "full_manifest_sha256": "b1fcbc0a984055b60a4126a96ed801d2ae89e28f6dc8e89f30f112d0b8f817e3",
+   "_note": "unchanged files omitted; full_manifest_sha256 covers all files as originally recorded"
+  },
+  {
+   "label": "turn_12",
+   "captured_utc": "2026-07-29T03:11:27.938621+00:00",
+   "monotonic": 1084759.984,
+   "file_count": 560,
+   "total_bytes": 10896190,
+   "files_copied": 4,
+   "files_linked": 556,
+   "journal_mode_on_disk": "rollback",
+   "canary": "CNRY-LONGSESS-012-BA5079",
+   "canary_found_in": [
+    "logs\\agent.log",
+    "state.db"
+   ],
+   "canary_verified": true,
+   "side_files_present": [],
+   "files": [
+    {
+     "path": ".skills_prompt_snapshot.json",
+     "bytes": 41795,
+     "sha256": "ed1f9d389c14888c6d8c75aeedc79a03c7a25fd053905db8dce3cbc025c46af6",
+     "mtime_utc": "2026-07-29T03:07:57.867132+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\.__agent.lock",
+     "bytes": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "mtime_utc": "2026-07-29T03:07:45.119802+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\.__errors.lock",
+     "bytes": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "mtime_utc": "2026-07-29T03:07:52.158212+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\agent.log",
+     "bytes": 78003,
+     "sha256": "5e833d1eeb81d07efd3e1145043728b38bfecaa8744804843bf97c7cf7539cb8",
+     "mtime_utc": "2026-07-29T03:11:26.488811+00:00",
+     "linked_from_previous": false,
+     "contained_canary": true
+    },
+    {
+     "path": "logs\\errors.log",
+     "bytes": 33696,
+     "sha256": "5eac1778791f6abd7458d47a2dc434f21b71881f3059b52b2b0436c8297feb8f",
+     "mtime_utc": "2026-07-29T03:11:21.232523+00:00",
+     "linked_from_previous": false,
+     "contained_canary": false
+    },
+    {
+     "path": "state.db",
+     "bytes": 212992,
+     "sha256": "05cf4ddc39e45d342789144f0af2088f8f69d9fcb12aeb3c09b7e810501731de",
+     "mtime_utc": "2026-07-29T03:11:26.016721+00:00",
+     "linked_from_previous": false,
+     "contained_canary": true
+    }
+   ],
+   "files_omitted": 554,
+   "full_manifest_sha256": "3171f3693d43849eb437b42e0e9bc10f947d3fc64d79a9a7de775f2241e071ab",
+   "_note": "unchanged files omitted; full_manifest_sha256 covers all files as originally recorded"
+  },
+  {
+   "label": "turn_13",
+   "captured_utc": "2026-07-29T03:11:50.368793+00:00",
+   "monotonic": 1084782.406,
+   "file_count": 560,
+   "total_bytes": 10917796,
+   "files_copied": 4,
+   "files_linked": 556,
+   "journal_mode_on_disk": "rollback",
+   "canary": "CNRY-LONGSESS-013-2B6203",
+   "canary_found_in": [
+    "logs\\agent.log",
+    "state.db"
+   ],
+   "canary_verified": true,
+   "side_files_present": [],
+   "files": [
+    {
+     "path": ".skills_prompt_snapshot.json",
+     "bytes": 41795,
+     "sha256": "ed1f9d389c14888c6d8c75aeedc79a03c7a25fd053905db8dce3cbc025c46af6",
+     "mtime_utc": "2026-07-29T03:07:57.867132+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\.__agent.lock",
+     "bytes": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "mtime_utc": "2026-07-29T03:07:45.119802+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\.__errors.lock",
+     "bytes": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "mtime_utc": "2026-07-29T03:07:52.158212+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\agent.log",
+     "bytes": 84513,
+     "sha256": "98b6fa065769b6a3872561e2e9c371be06984512234a30ae17f62fc1455bccfb",
+     "mtime_utc": "2026-07-29T03:11:48.916255+00:00",
+     "linked_from_previous": false,
+     "contained_canary": true
+    },
+    {
+     "path": "logs\\errors.log",
+     "bytes": 36504,
+     "sha256": "8091f8aef6e7d2789e447978e549201fbccce2633a57a6d2af00113e67752a79",
+     "mtime_utc": "2026-07-29T03:11:38.930647+00:00",
+     "linked_from_previous": false,
+     "contained_canary": false
+    },
+    {
+     "path": "state.db",
+     "bytes": 225280,
+     "sha256": "d933d53c45abe2e4f0d46716fcbe9db26b4365c09a8c1d6cdc6e9fe5bbc13f6e",
+     "mtime_utc": "2026-07-29T03:11:48.445089+00:00",
+     "linked_from_previous": false,
+     "contained_canary": true
+    }
+   ],
+   "files_omitted": 554,
+   "full_manifest_sha256": "6dc7204348576964729da6a95d518133b53ffb286ee4f3fc7dc78e942b71c3c4",
+   "_note": "unchanged files omitted; full_manifest_sha256 covers all files as originally recorded"
+  },
+  {
+   "label": "post_delete",
+   "captured_utc": "2026-07-29T03:11:52.435485+00:00",
+   "monotonic": 1084784.484,
+   "file_count": 560,
+   "total_bytes": 10930940,
+   "files_copied": 3,
+   "files_linked": 557,
+   "journal_mode_on_disk": "rollback",
+   "canary": null,
+   "canary_found_in": [],
+   "canary_verified": null,
+   "side_files_present": [],
+   "files": [
+    {
+     "path": ".skills_prompt_snapshot.json",
+     "bytes": 41795,
+     "sha256": "ed1f9d389c14888c6d8c75aeedc79a03c7a25fd053905db8dce3cbc025c46af6",
+     "mtime_utc": "2026-07-29T03:07:57.867132+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\.__agent.lock",
+     "bytes": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "mtime_utc": "2026-07-29T03:07:45.119802+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\.__errors.lock",
+     "bytes": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "mtime_utc": "2026-07-29T03:07:52.158212+00:00",
+     "linked_from_previous": true
+    },
+    {
+     "path": "logs\\agent.log",
+     "bytes": 84941,
+     "sha256": "cfd6836a22704a3af4c4f73f337595e29011297195b8a0b5f998742b590f3232",
+     "mtime_utc": "2026-07-29T03:11:51.257206+00:00",
+     "linked_from_previous": false,
+     "contained_canary": false
+    },
+    {
+     "path": "logs\\errors.log",
+     "bytes": 36932,
+     "sha256": "bc861a69589c762cd3d5c7cb331b55ee325ce073b675bfb60689c6c9a9c691c6",
+     "mtime_utc": "2026-07-29T03:11:51.257206+00:00",
+     "linked_from_previous": false,
+     "contained_canary": false
+    },
+    {
+     "path": "state.db",
+     "bytes": 237568,
+     "sha256": "ab37523e48542b97478778d69d30f23b2c60d676d1b457e7d9604b271f50ba31",
+     "mtime_utc": "2026-07-29T03:11:51.265273+00:00",
+     "linked_from_previous": false,
+     "contained_canary": false
+    }
+   ],
+   "files_omitted": 554,
+   "full_manifest_sha256": "5a2063a293ee8e9d231637d7dee00fab8f2c12e96af230e2aed5fd92fc3d0183",
+   "_note": "unchanged files omitted; full_manifest_sha256 covers all files as originally recorded"
+  }
+ ],
+ "_slimmed_utc": "2026-07-29T19:27:18+00:00"
+}

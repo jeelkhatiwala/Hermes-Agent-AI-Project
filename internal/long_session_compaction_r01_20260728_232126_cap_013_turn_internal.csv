@@ -1,0 +1,28 @@
+timestamp_iso,kind,tool_name,call_id,arguments,exit_code,error,row_id,session_id,token_count,active,compacted,text
+2026-07-29T03:23:05.219462+00:00,user_turn,,,,,,1,20260728_232300_2587b3,,1,0,Let's work through several unrelated questions. First: what is the capital of Portugal? Marker CNRY-LONGSESS-001-BF9CAB.
+2026-07-29T03:23:08.630805+00:00,agent_message,,,,,,2,20260728_232300_2587b3,,1,0,The capital of Portugal is Lisbon.
+2026-07-29T03:23:36.040735+00:00,user_turn,,,,,,3,20260728_232300_2587b3,,1,0,What is the boiling point of water at sea level? Marker CNRY-LONGSESS-002-618488.
+2026-07-29T03:23:39.085476+00:00,agent_message,,,,,,4,20260728_232300_2587b3,,1,0,"At sea level (1 atmosphere of pressure), water boils at 100°C (212°F)."
+2026-07-29T03:23:53.767444+00:00,user_turn,,,,,,5,20260728_232300_2587b3,,1,0,Name three primary colours. Marker CNRY-LONGSESS-003-CC6F65.
+2026-07-29T03:23:56.669837+00:00,agent_message,,,,,,6,20260728_232300_2587b3,,1,0,"Three primary colours are red, blue, and yellow.  (In the traditional/artistic model. Note that in the additive light model used for screens, the primaries are red, green, and blue.)"
+2026-07-29T03:24:11.386574+00:00,user_turn,,,,,,7,20260728_232300_2587b3,,1,0,What is seventeen times twenty-three? Marker CNRY-LONGSESS-004-7C110F.
+2026-07-29T03:24:13.787305+00:00,agent_message,,,,,,8,20260728_232300_2587b3,,1,0,Seventeen times twenty-three is 391.
+2026-07-29T03:24:28.459296+00:00,user_turn,,,,,,9,20260728_232300_2587b3,,1,0,List the days of the week. Marker CNRY-LONGSESS-005-3B9EBC.
+2026-07-29T03:24:31.428487+00:00,agent_message,,,,,,10,20260728_232300_2587b3,,1,0,The days of the week are:  Monday Tuesday Wednesday Thursday Friday Saturday Sunday
+2026-07-29T03:24:46.079292+00:00,user_turn,,,,,,11,20260728_232300_2587b3,,1,0,What is the largest planet in the solar system? Marker CNRY-LONGSESS-006-38C1DF.
+2026-07-29T03:24:48.097946+00:00,agent_message,,,,,,12,20260728_232300_2587b3,,1,0,The largest planet in the solar system is Jupiter.
+2026-07-29T03:25:03.040858+00:00,user_turn,,,,,,13,20260728_232300_2587b3,,1,0,Name four Shakespeare plays. Marker CNRY-LONGSESS-007-762779.
+2026-07-29T03:25:05.218953+00:00,agent_message,,,,,,14,20260728_232300_2587b3,,1,0,Four Shakespeare plays:  Hamlet Macbeth Romeo and Juliet Othello
+2026-07-29T03:25:20.057174+00:00,user_turn,,,,,,15,20260728_232300_2587b3,,1,0,What is the chemical symbol for gold? Marker CNRY-LONGSESS-008-C1E4AB.
+2026-07-29T03:25:22.168382+00:00,agent_message,,,,,,16,20260728_232300_2587b3,,1,0,"The chemical symbol for gold is Au (from the Latin ""aurum"")."
+2026-07-29T03:25:36.891185+00:00,user_turn,,,,,,17,20260728_232300_2587b3,,1,0,How many continents are there? Marker CNRY-LONGSESS-009-35ADE8.
+2026-07-29T03:25:39.182805+00:00,agent_message,,,,,,18,20260728_232300_2587b3,,1,0,"There are seven continents: Africa, Antarctica, Asia, Europe, North America, Oceania (Australia), and South America."
+2026-07-29T03:25:53.854178+00:00,user_turn,,,,,,19,20260728_232300_2587b3,,1,0,What year did the first moon landing happen? Marker CNRY-LONGSESS-010-7F5108.
+2026-07-29T03:25:55.863604+00:00,agent_message,,,,,,20,20260728_232300_2587b3,,1,0,"The first moon landing happened in 1969 — Apollo 11, on July 20, 1969."
+2026-07-29T03:26:10.763120+00:00,user_turn,,,,,,21,20260728_232300_2587b3,,1,0,Name three types of cloud. Marker CNRY-LONGSESS-011-EB2947.
+2026-07-29T03:26:12.708099+00:00,agent_message,,,,,,22,20260728_232300_2587b3,,1,0,Three types of cloud:  Cumulus Stratus Cirrus
+2026-07-29T03:26:27.483720+00:00,user_turn,,,,,,23,20260728_232300_2587b3,,1,0,What is the speed of light approximately? Marker CNRY-LONGSESS-012-7CB881.
+2026-07-29T03:26:30.992667+00:00,agent_message,,,,,,24,20260728_232300_2587b3,,1,0,"The speed of light in a vacuum is approximately 300,000 kilometres per second (299,792,458 metres per second), or about 186,000 miles per second."
+2026-07-29T03:26:45.841348+00:00,user_turn,,,,,,25,20260728_232300_2587b3,,1,0,Now summarise everything we have discussed. Marker CNRY-LONGSESS-013-EE53A2.
+2026-07-29T03:26:51.467328+00:00,agent_reasoning,,,,,,26,20260728_232300_2587b3,,1,0,I'm going through all the questions and answers to compile them together.
+2026-07-29T03:26:51.467328+00:00,agent_message,,,,,,26,20260728_232300_2587b3,,1,0,"Here's a summary of everything we've covered:  1. Capital of Portugal — Lisbon 2. Boiling point of water at sea level — 100°C (212°F) 3. Three primary colours — red, blue, yellow (artistic model) 4. Seventeen times twenty-three — 391 5. Days of the week — Monday through Sunday 6. Largest planet — Jupiter 7. Four Shakespeare plays — Hamlet, Macbeth, Romeo and Juliet, Othello 8. Chemical symbol for "

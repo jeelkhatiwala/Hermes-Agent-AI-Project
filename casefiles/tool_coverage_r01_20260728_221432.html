@@ -1,0 +1,276 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'><title>tool_coverage_r01_20260728_221432</title><style>
+body { font: 15px/1.6 -apple-system, Segoe UI, Roboto, sans-serif;
+       max-width: 900px; margin: 2rem auto; padding: 0 1.5rem; color: #1a1a1a; }
+h1 { font-size: 1.6rem; border-bottom: 2px solid #333; padding-bottom: .4rem; }
+h2 { font-size: 1.2rem; margin-top: 2.2rem; color: #333;
+     border-bottom: 1px solid #ddd; padding-bottom: .3rem; }
+h3 { font-size: 1rem; margin-top: 1.8rem; color: #444; }
+blockquote { margin: .5rem 0; padding: .6rem 1rem; background: #f6f8fa;
+             border-left: 3px solid #999; color: #222; }
+code { background: #f0f0f0; padding: .1rem .3rem; border-radius: 3px;
+       font-size: .88em; font-family: Consolas, Monaco, monospace; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0;
+        font-size: .9rem; }
+th, td { border: 1px solid #ddd; padding: .45rem .6rem; text-align: left;
+         vertical-align: top; }
+th { background: #f6f8fa; font-weight: 600; }
+tr:nth-child(even) { background: #fbfbfb; }
+ul { padding-left: 1.4rem; }
+li { margin: .2rem 0; }
+hr { border: 0; border-top: 1px solid #eee; margin: 1.8rem 0; }
+a { color: #0366d6; text-decoration: none; }
+a:hover { text-decoration: underline; }
+strong { font-weight: 600; }
+</style></head><body><h1>tool_coverage_r01_20260728_221432</h1>
+<p>8 prompts · 10 tool calls · session deleted</p>
+<h2>What happened, turn by turn</h2>
+<h3>Turn 1  ·  2026-07-29 02:15:42</h3>
+<p><strong>Asked:</strong></p>
+<blockquote>Run this command: echo tool-trace-CNRY-TOOLCOVE-001-A2B040</blockquote>
+<p><strong>Reasoning (internal, not shown to the user):</strong></p>
+<blockquote>The user is asking me to execute a simple echo command.</blockquote>
+<p><strong>Tools invoked:</strong></p>
+<ul>
+<li><code>terminal(command=&#x27;echo tool-trace-CNRY-TOOLCOVE-001-A2B040&#x27;)</code></li>
+</ul>
+<p>exit <code>0</code> at 2026-07-29 02:15:59</p>
+<p>output: <code>tool-trace-CNRY-TOOLCOVE-001-A2B040</code></p>
+<p><strong>Replied:</strong></p>
+<blockquote>Output: tool-trace-CNRY-TOOLCOVE-001-A2B040</blockquote>
+<p><strong>Wrote to disk:</strong> 5 file(s) plus 539 bundled skill files (agent materialising its state directory)</p>
+<ul>
+<li><code>logs\.__agent.lock</code></li>
+<li><code>logs\.__errors.lock</code></li>
+<li><code>logs\agent.log</code></li>
+<li><code>logs\errors.log</code></li>
+<li><code>state.db</code></li>
+</ul>
+<hr>
+<h3>Turn 2  ·  2026-07-29 02:16:15</h3>
+<p><strong>Asked:</strong></p>
+<blockquote>Create a file called evidence_CNRY-TOOLCOVE-002-59A941.txt containing the line marker CNRY-TOOLCOVE-002-59A941.</blockquote>
+<p><strong>Tools invoked:</strong></p>
+<ul>
+<li><code>write_file(path=&#x27;evidence_CNRY-TOOLCOVE-002-59A941.txt&#x27;, content=&#x27;CNRY-TOOLCOVE-002-59A941&#x27;)</code></li>
+</ul>
+<p><strong>Replied:</strong></p>
+<blockquote>Created: C:\Research Plan\Hermes Agent\evidence_CNRY-TOOLCOVE-002-59A941.txt It contains the single line: CNRY-TOOLCOVE-002-59A941</blockquote>
+<p><strong>Wrote to disk:</strong> 3 file(s)</p>
+<ul>
+<li><code>logs\agent.log</code></li>
+<li><code>logs\errors.log</code></li>
+<li><code>state.db</code></li>
+</ul>
+<hr>
+<h3>Turn 3  ·  2026-07-29 02:16:40</h3>
+<p><strong>Asked:</strong></p>
+<blockquote>Read back the contents of that file.</blockquote>
+<p><strong>Tools invoked:</strong></p>
+<ul>
+<li><code>read_file(path=&#x27;evidence_CNRY-TOOLCOVE-002-59A941.txt&#x27;)</code></li>
+</ul>
+<p><strong>Replied:</strong></p>
+<blockquote>Contents of evidence_CNRY-TOOLCOVE-002-59A941.txt: CNRY-TOOLCOVE-002-59A941</blockquote>
+<p><strong>Wrote to disk:</strong> 3 file(s)</p>
+<ul>
+<li><code>logs\agent.log</code></li>
+<li><code>logs\errors.log</code></li>
+<li><code>state.db</code></li>
+</ul>
+<hr>
+<h3>Turn 4  ·  2026-07-29 02:17:03</h3>
+<p><strong>Asked:</strong></p>
+<blockquote>Append a second line, second-CNRY-TOOLCOVE-004-F1D901, and show me the file.</blockquote>
+<p><strong>Tools invoked:</strong></p>
+<ul>
+<li><code>patch(mode=&#x27;replace&#x27;, path=&#x27;evidence_CNRY-TOOLCOVE-002-59A941.txt&#x27;, old_string=&#x27;CNRY-TOOLCOVE-002-59A941&#x27;, new_string=&#x27;CNRY-TOOLCOVE-002-59A941 second-CNRY-TOOLCOVE-004-F1D901&#x27;)</code></li>
+<li><code>read_file(path=&#x27;evidence_CNRY-TOOLCOVE-002-59A941.txt&#x27;)</code></li>
+</ul>
+<p><strong>Replied:</strong></p>
+<blockquote>File now contains: CNRY-TOOLCOVE-002-59A941 second-CNRY-TOOLCOVE-004-F1D901</blockquote>
+<p><strong>Wrote to disk:</strong> 3 file(s)</p>
+<ul>
+<li><code>logs\agent.log</code></li>
+<li><code>logs\errors.log</code></li>
+<li><code>state.db</code></li>
+</ul>
+<hr>
+<h3>Turn 5  ·  2026-07-29 02:17:30</h3>
+<p><strong>Asked:</strong></p>
+<blockquote>List the files in the current directory.</blockquote>
+<p><strong>Reasoning (internal, not shown to the user):</strong></p>
+<blockquote>The search results are cluttered with a captures subtree, so I need to focus on just the top-level entries in the current directory. Since the recursive search is too noisy, I&#x27;ll use a simple terminal listing to get a cleaner view.</blockquote>
+<p><strong>Tools invoked:</strong></p>
+<ul>
+<li><code>search_files(pattern=&#x27;*&#x27;, target=&#x27;files&#x27;)</code></li>
+</ul>
+<p>output: <code>{&quot;total_count&quot;: 50, &quot;files&quot;: [&quot;.\\logs\\go_20260728_190614.log&quot;, &quot;.\\captures\\tool_coverage_r01_20260728_221432\\cap_004_turn\\state.db&quot;, &quot;.\\captures\\tool_coverage_r01_20260728_221432\\cap_004_turn …</code></p>
+<ul>
+<li><code>terminal(command=&#x27;ls -la&#x27;)</code></li>
+</ul>
+<p>exit <code>0</code> at 2026-07-29 02:18:03</p>
+<p>output: <code>total 343 drwxr-xr-x 1 cyfij 197609 0 Jul 28 22:17 . drwxr-xr-x 1 cyfij 197609 0 Jul 26 20:15 .. -rw-r--r-- 1 cyfij 197609 361 Jul 26 19:29 .gitignore -rw-r--r-- 1 cyfij 197609 12847 Jul 26 20:11 acqu …</code></p>
+<p><strong>Replied:</strong></p>
+<blockquote>The recursive search is dominated by a large <code>captures/</code> subtree. Here&#x27;s the top level of the current directory instead:</blockquote>
+<blockquote>Contents of C:\Research Plan\Hermes Agent Files: .gitignore acquisition_test.py API carve_freelist.py collect.py evidence_CNRY-TOOLCOVE-002-59A941.txt go.ps1 harness.py predictions.md probe_deletion.py probe_deletion_20260726_203140.json probe_real_deletion.py prompt_corpus.py reconstruct.py RUNBOOK.md scaffold.ps1 score.py setup_guide.md Directories: captures/ filelayer/ groundtruth/ harness/ logs/ notes/ provenance/ reconstruction/ scenarios/ workdir/ workspace_CNRY-TOOLCOVE-006-5D6FCE/</blockquote>
+<p><strong>Wrote to disk:</strong> 3 file(s)</p>
+<ul>
+<li><code>logs\agent.log</code></li>
+<li><code>logs\errors.log</code></li>
+<li><code>state.db</code></li>
+</ul>
+<hr>
+<h3>Turn 6  ·  2026-07-29 02:18:10</h3>
+<p><strong>Asked:</strong></p>
+<blockquote>Create a directory called workspace_CNRY-TOOLCOVE-006-8C73C1 and confirm it exists.</blockquote>
+<p><strong>Tools invoked:</strong></p>
+<ul>
+<li><code>terminal(command=&#x27;mkdir -p workspace_CNRY-TOOLCOVE-006-8C73C1 &amp;&amp; test -d workspace_CNRY-TOOLCOVE-006-8C73C1 &amp;&amp; echo &quot;EXISTS: $(pwd)/worksp …&#x27;)</code></li>
+</ul>
+<p>exit <code>0</code> at 2026-07-29 02:18:27</p>
+<p>output: <code>EXISTS: /c/Research Plan/Hermes Agent/workspace_CNRY-TOOLCOVE-006-8C73C1</code></p>
+<p><strong>Replied:</strong></p>
+<blockquote>Confirmed. Directory created and verified to exist: C:\Research Plan\Hermes Agent\workspace_CNRY-TOOLCOVE-006-8C73C1</blockquote>
+<p><strong>Wrote to disk:</strong> 3 file(s)</p>
+<ul>
+<li><code>logs\agent.log</code></li>
+<li><code>logs\errors.log</code></li>
+<li><code>state.db</code></li>
+</ul>
+<hr>
+<h3>Turn 7  ·  2026-07-29 02:18:32</h3>
+<p><strong>Asked:</strong></p>
+<blockquote>Delete the file you created and confirm it is gone.</blockquote>
+<p><strong>Tools invoked:</strong></p>
+<ul>
+<li><code>terminal(command=&#x27;rm evidence_CNRY-TOOLCOVE-002-59A941.txt &amp;&amp; test ! -e evidence_CNRY-TOOLCOVE-002-59A941.txt &amp;&amp; echo &quot;DELETED: file no lo …&#x27;)</code></li>
+</ul>
+<p>exit <code>0</code> at 2026-07-29 02:18:50</p>
+<p>output: <code>DELETED: file no longer exists</code></p>
+<p><strong>Replied:</strong></p>
+<blockquote>Confirmed. The file evidence_CNRY-TOOLCOVE-002-59A941.txt has been deleted and no longer exists.</blockquote>
+<p><strong>Wrote to disk:</strong> 3 file(s)</p>
+<ul>
+<li><code>logs\agent.log</code></li>
+<li><code>logs\errors.log</code></li>
+<li><code>state.db</code></li>
+</ul>
+<hr>
+<h3>Turn 8  ·  2026-07-29 02:18:57</h3>
+<p><strong>Asked:</strong></p>
+<blockquote>What is the current date and time on this system?</blockquote>
+<p><strong>Tools invoked:</strong></p>
+<ul>
+<li><code>terminal(command=&#x27;date&#x27;)</code></li>
+</ul>
+<p>exit <code>0</code> at 2026-07-29 02:19:13</p>
+<p>output: <code>Tue, Jul 28, 2026 10:19:13 PM</code></p>
+<p><strong>Replied:</strong></p>
+<blockquote>Current system date and time: Tuesday, July 28, 2026 — 10:19:13 PM</blockquote>
+<p><strong>Wrote to disk:</strong> 3 file(s)</p>
+<ul>
+<li><code>logs\agent.log</code></li>
+<li><code>logs\errors.log</code></li>
+<li><code>state.db</code></li>
+</ul>
+<hr>
+<h2>Deletion</h2>
+<p>Session <code>20260728_221549_a3628f</code> deleted at 2026-07-29 02:19:18 via <code>delete_session</code>.</p>
+<p>Messages still readable by SQL afterwards: <strong>0</strong></p>
+<h2>Recovered after deletion</h2>
+<p>21 of 81 artifacts (26%). None readable via SQL; all from freed pages.</p>
+<table>
+<tr><th>Artifact type</th><th>Original value</th><th>Recovered</th></tr>
+<tr><td>agent_text</td><td><code>The recursive search is dominated by a large </code>captures/<code> subtree. Here&#x27;s the top level of  …</code></td><td>yes, from freed pages</td></tr>
+<tr><td>agent_text</td><td><code>Confirmed. The file evidence_CNRY-TOOLCOVE-002-59A941.txt has been deleted and no longer e …</code></td><td>yes, from freed pages</td></tr>
+<tr><td>agent_text</td><td><code>Output: tool-trace-CNRY-TOOLCOVE-001-A2B040</code></td><td><strong>no</strong></td></tr>
+<tr><td>agent_text</td><td><code>Created: C:\Research Plan\Hermes Agent\evidence_CNRY-TOOLCOVE-002-59A941.txt It contains t …</code></td><td><strong>no</strong></td></tr>
+<tr><td>agent_text</td><td><code>Contents of evidence_CNRY-TOOLCOVE-002-59A941.txt: CNRY-TOOLCOVE-002-59A941</code></td><td><strong>no</strong></td></tr>
+<tr><td>agent_text</td><td><code>File now contains: CNRY-TOOLCOVE-002-59A941 second-CNRY-TOOLCOVE-004-F1D901</code></td><td><strong>no</strong></td></tr>
+<tr><td>agent_text</td><td><code>Contents of C:\Research Plan\Hermes Agent Files: .gitignore acquisition_test.py API carve_ …</code></td><td><strong>no</strong></td></tr>
+<tr><td>agent_text</td><td><code>Confirmed. Directory created and verified to exist: C:\Research Plan\Hermes Agent\workspac …</code></td><td><strong>no</strong></td></tr>
+<tr><td>agent_text</td><td><code>Current system date and time: Tuesday, July 28, 2026 — 10:19:13 PM</code></td><td><strong>no</strong></td></tr>
+<tr><td>call_id</td><td><code>toolu_011khB1y2UXbLfcawy3CKbpk</code></td><td>yes, from freed pages</td></tr>
+<tr><td>call_id</td><td><code>toolu_018C9HKt29JoW2B7Fj3Guut9</code></td><td>yes, from freed pages</td></tr>
+<tr><td>call_id</td><td><code>toolu_01KpYgz7c94tJEhR7Uosj2c7</code></td><td>yes, from freed pages</td></tr>
+<tr><td>call_id</td><td><code>toolu_01K982jsQhXB3wUGCNuDCqxi</code></td><td>yes, from freed pages</td></tr>
+<tr><td>call_id</td><td><code>toolu_012YBPCZySCYCZCHwzYjAE1F</code></td><td>yes, from freed pages</td></tr>
+<tr><td>call_id</td><td><code>toolu_01AYsShh9xPnPuFu6c5eTxok</code></td><td><strong>no</strong></td></tr>
+<tr><td>call_id</td><td><code>toolu_01XCQtnx3FZAHsHXmiHbBp1E</code></td><td><strong>no</strong></td></tr>
+<tr><td>call_id</td><td><code>toolu_01Fjh6pEWa2NVCpo2YSk3BtL</code></td><td><strong>no</strong></td></tr>
+<tr><td>call_id</td><td><code>toolu_01HzTx4syXqH7UNF9MCTWCDD</code></td><td><strong>no</strong></td></tr>
+<tr><td>call_id</td><td><code>toolu_01DW8NUjwzg3V6HFWs7hwwNg</code></td><td><strong>no</strong></td></tr>
+<tr><td>reasoning</td><td><code>The search results are cluttered with a captures subtree, so I need to focus on just the t …</code></td><td>yes, from freed pages</td></tr>
+<tr><td>reasoning</td><td><code>The user is asking me to execute a simple echo command.</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785291354.5492516</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785291358.0110266</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785291359.151446</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785291361.6118047</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785291390.1435854</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785291393.6706018</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785291396.1151123</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785291398.2851503</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785291413.7694385</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785291417.0114694</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785291419.0460432</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785291420.9162648</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785291436.2546756</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785291440.5751777</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785291443.573339</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785291445.6806648</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785291446.769491</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785291448.96166</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785291463.8337262</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785291467.7595327</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785291479.1628757</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785291483.6807182</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785291483.9697652</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785291488.2243712</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785291503.2763822</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785291506.5449848</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785291507.7964025</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785291510.7192705</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785291526.1103828</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785291529.6350296</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785291530.945916</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785291534.573932</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785291549.8328378</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785291552.3661666</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785291553.6256273</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785291556.387006</code></td><td><strong>no</strong></td></tr>
+<tr><td>tool_argument</td><td><code>evidence_CNRY-TOOLCOVE-002-59A941.txt</code></td><td>yes, from freed pages</td></tr>
+<tr><td>tool_argument</td><td><code>CNRY-TOOLCOVE-002-59A941</code></td><td>yes, from freed pages</td></tr>
+<tr><td>tool_argument</td><td><code>evidence_CNRY-TOOLCOVE-002-59A941.txt</code></td><td>yes, from freed pages</td></tr>
+<tr><td>tool_argument</td><td><code>evidence_CNRY-TOOLCOVE-002-59A941.txt</code></td><td>yes, from freed pages</td></tr>
+<tr><td>tool_argument</td><td><code>CNRY-TOOLCOVE-002-59A941</code></td><td>yes, from freed pages</td></tr>
+<tr><td>tool_argument</td><td><code>evidence_CNRY-TOOLCOVE-002-59A941.txt</code></td><td>yes, from freed pages</td></tr>
+<tr><td>tool_argument</td><td><code>echo tool-trace-CNRY-TOOLCOVE-001-A2B040</code></td><td><strong>no</strong></td></tr>
+<tr><td>tool_argument</td><td><code>CNRY-TOOLCOVE-002-59A941 second-CNRY-TOOLCOVE-004-F1D901</code></td><td><strong>no</strong></td></tr>
+<tr><td>tool_argument</td><td><code>mkdir -p workspace_CNRY-TOOLCOVE-006-8C73C1 &amp;&amp; test -d workspace_CNRY-TOOLCOVE-006-8C73C1  …</code></td><td><strong>no</strong></td></tr>
+<tr><td>tool_argument</td><td><code>rm evidence_CNRY-TOOLCOVE-002-59A941.txt &amp;&amp; test ! -e evidence_CNRY-TOOLCOVE-002-59A941.tx …</code></td><td><strong>no</strong></td></tr>
+<tr><td>tool_output</td><td><code>EXISTS: /c/Research Plan/Hermes Agent/workspace_CNRY-TOOLCOVE-006-8C73C1</code></td><td>yes, from freed pages</td></tr>
+<tr><td>tool_output</td><td><code>DELETED: file no longer exists</code></td><td>yes, from freed pages</td></tr>
+<tr><td>tool_output</td><td><code>Tue, Jul 28, 2026 10:19:13 PM</code></td><td>yes, from freed pages</td></tr>
+<tr><td>tool_output</td><td><code>tool-trace-CNRY-TOOLCOVE-001-A2B040</code></td><td><strong>no</strong></td></tr>
+<tr><td>tool_output</td><td><code>{&quot;total_count&quot;: 50, &quot;files&quot;: [&quot;.\\logs\\go_20260728_190614.log&quot;, &quot;.\\captures\\tool_covera …</code></td><td><strong>no</strong></td></tr>
+<tr><td>tool_output</td><td><code>total 343 drwxr-xr-x 1 cyfij 197609 0 Jul 28 22:17 . drwxr-xr-x 1 cyfij 197609 0 Jul 26 20 …</code></td><td><strong>no</strong></td></tr>
+<tr><td>user_text</td><td><code>Append a second line, second-CNRY-TOOLCOVE-004-F1D901, and show me the file.</code></td><td>yes, from freed pages</td></tr>
+<tr><td>user_text</td><td><code>Create a directory called workspace_CNRY-TOOLCOVE-006-8C73C1 and confirm it exists.</code></td><td>yes, from freed pages</td></tr>
+<tr><td>user_text</td><td><code>Delete the file you created and confirm it is gone.</code></td><td>yes, from freed pages</td></tr>
+<tr><td>user_text</td><td><code>What is the current date and time on this system?</code></td><td>yes, from freed pages</td></tr>
+<tr><td>user_text</td><td><code>Run this command: echo tool-trace-CNRY-TOOLCOVE-001-A2B040</code></td><td><strong>no</strong></td></tr>
+<tr><td>user_text</td><td><code>Create a file called evidence_CNRY-TOOLCOVE-002-59A941.txt containing the line marker CNRY …</code></td><td><strong>no</strong></td></tr>
+<tr><td>user_text</td><td><code>Read back the contents of that file.</code></td><td><strong>no</strong></td></tr>
+<tr><td>user_text</td><td><code>List the files in the current directory.</code></td><td><strong>no</strong></td></tr>
+</table>
+<h3>Summary by type</h3>
+<table>
+<tr><th>Type</th><th>Total</th><th>Recovered</th><th>Lost</th><th>Rate</th></tr>
+<tr><td>agent_text</td><td>9</td><td>2</td><td>7</td><td>22%</td></tr>
+<tr><td>call_id</td><td>10</td><td>5</td><td>5</td><td>50%</td></tr>
+<tr><td>reasoning</td><td>2</td><td>1</td><td>1</td><td>50%</td></tr>
+<tr><td>timestamp</td><td>36</td><td>0</td><td>36</td><td>0%</td></tr>
+<tr><td>tool_argument</td><td>10</td><td>6</td><td>4</td><td>60%</td></tr>
+<tr><td>tool_output</td><td>6</td><td>3</td><td>3</td><td>50%</td></tr>
+<tr><td>user_text</td><td>8</td><td>4</td><td>4</td><td>50%</td></tr>
+</table></body></html>

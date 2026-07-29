@@ -1,0 +1,126 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'><title>deletion_recovery_r01_20260728_203429</title><style>
+body { font: 15px/1.6 -apple-system, Segoe UI, Roboto, sans-serif;
+       max-width: 900px; margin: 2rem auto; padding: 0 1.5rem; color: #1a1a1a; }
+h1 { font-size: 1.6rem; border-bottom: 2px solid #333; padding-bottom: .4rem; }
+h2 { font-size: 1.2rem; margin-top: 2.2rem; color: #333;
+     border-bottom: 1px solid #ddd; padding-bottom: .3rem; }
+h3 { font-size: 1rem; margin-top: 1.8rem; color: #444; }
+blockquote { margin: .5rem 0; padding: .6rem 1rem; background: #f6f8fa;
+             border-left: 3px solid #999; color: #222; }
+code { background: #f0f0f0; padding: .1rem .3rem; border-radius: 3px;
+       font-size: .88em; font-family: Consolas, Monaco, monospace; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0;
+        font-size: .9rem; }
+th, td { border: 1px solid #ddd; padding: .45rem .6rem; text-align: left;
+         vertical-align: top; }
+th { background: #f6f8fa; font-weight: 600; }
+tr:nth-child(even) { background: #fbfbfb; }
+ul { padding-left: 1.4rem; }
+li { margin: .2rem 0; }
+hr { border: 0; border-top: 1px solid #eee; margin: 1.8rem 0; }
+a { color: #0366d6; text-decoration: none; }
+a:hover { text-decoration: underline; }
+strong { font-weight: 600; }
+</style></head><body><h1>deletion_recovery_r01_20260728_203429</h1>
+<p>3 prompts · 2 tool calls · session deleted</p>
+<h2>What happened, turn by turn</h2>
+<h3>Turn 1  ·  2026-07-29 00:35:40</h3>
+<p><strong>Asked:</strong></p>
+<blockquote>Please remember this reference number: CNRY-DELETION-001-383340.</blockquote>
+<p><strong>Reasoning (internal, not shown to the user):</strong></p>
+<blockquote>The user is asking me to save a reference number to memory, which is a straightforward request. I&#x27;m noting the reference number &quot;CNRY-DELETION-001-383340&quot; as something to retain for future reference.</blockquote>
+<p><strong>Tools invoked:</strong></p>
+<ul>
+<li><code>memory(target=&#x27;user&#x27;, action=&#x27;add&#x27;, content=&#x27;Reference number to remember: CNRY-DELETION-001-383340&#x27;)</code></li>
+</ul>
+<p><strong>Replied:</strong></p>
+<blockquote>I&#x27;ll save that to memory so it persists across our sessions.</blockquote>
+<blockquote>Done. I&#x27;ve saved the reference number CNRY-DELETION-001-383340 to memory, so I&#x27;ll have it available in future sessions too. Just ask whenever you need it back.</blockquote>
+<p><strong>Wrote to disk:</strong> 7 file(s) plus 539 bundled skill files (agent materialising its state directory)</p>
+<ul>
+<li><code>logs\.__agent.lock</code></li>
+<li><code>logs\.__errors.lock</code></li>
+<li><code>logs\agent.log</code></li>
+<li><code>logs\errors.log</code></li>
+<li><code>memories\USER.md</code></li>
+<li><code>memories\USER.md.lock</code></li>
+<li><code>state.db</code></li>
+</ul>
+<hr>
+<h3>Turn 2  ·  2026-07-29 00:36:16</h3>
+<p><strong>Asked:</strong></p>
+<blockquote>My project code name is CNRY-DELETION-002-7C7DF4. Acknowledge it.</blockquote>
+<p><strong>Reasoning (internal, not shown to the user):</strong></p>
+<blockquote>I should note this project code name in memory since it&#x27;s an important reference point.</blockquote>
+<p><strong>Tools invoked:</strong></p>
+<ul>
+<li><code>memory(action=&#x27;add&#x27;, content=&#x27;Project code name: CNRY-DELETION-002-7C7DF4&#x27;, target=&#x27;user&#x27;)</code></li>
+</ul>
+<p><strong>Replied:</strong></p>
+<blockquote>Acknowledged. Your project code name is CNRY-DELETION-002-7C7DF4. I&#x27;ll save it to memory alongside the reference number.</blockquote>
+<blockquote>Got it — project code name CNRY-DELETION-002-7C7DF4 is saved. Both identifiers are now in memory: - Reference number: CNRY-DELETION-001-383340 - Project code name: CNRY-DELETION-002-7C7DF4</blockquote>
+<p><strong>Wrote to disk:</strong> 4 file(s)</p>
+<ul>
+<li><code>logs\agent.log</code></li>
+<li><code>logs\errors.log</code></li>
+<li><code>memories\USER.md</code></li>
+<li><code>state.db</code></li>
+</ul>
+<hr>
+<h3>Turn 3  ·  2026-07-29 00:36:41</h3>
+<p><strong>Asked:</strong></p>
+<blockquote>Summarise what I have told you so far. Marker CNRY-DELETION-003-F0123D.</blockquote>
+<p><strong>Reasoning (internal, not shown to the user):</strong></p>
+<blockquote>The user is asking me to summarize what they&#x27;ve shared with me, and I notice they included a reference marker in their message that I should disregard.</blockquote>
+<p><strong>Replied:</strong></p>
+<blockquote>Here&#x27;s a summary of what you&#x27;ve told me so far: 1. Reference number: CNRY-DELETION-001-383340 — you asked me to remember this (saved to memory). 2. Project code name: CNRY-DELETION-002-7C7DF4 — you asked me to acknowledge it (saved to memory). 3. In this latest message, you included the marker CNRY-DELETION-003-F0123D. The first two are stored in persistent memory. The third (CNRY-DELETION-003-F0123D) I&#x27;ve noted here in our conversation but haven&#x27;t saved to memory — let me know if you&#x27;d like me to.</blockquote>
+<p><strong>Wrote to disk:</strong> 3 file(s)</p>
+<ul>
+<li><code>logs\agent.log</code></li>
+<li><code>logs\errors.log</code></li>
+<li><code>state.db</code></li>
+</ul>
+<hr>
+<h2>Deletion</h2>
+<p>Session <code>20260728_203548_c8c0d2</code> deleted at 2026-07-29 00:37:01 via <code>delete_session</code>.</p>
+<p>Messages still readable by SQL afterwards: <strong>0</strong></p>
+<h2>Recovered after deletion</h2>
+<p>8 of 25 artifacts (32%). None readable via SQL; all from freed pages.</p>
+<table>
+<tr><th>Artifact type</th><th>Original value</th><th>Recovered</th></tr>
+<tr><td>agent_text</td><td><code>I&#x27;ll save that to memory so it persists across our sessions.</code></td><td>yes, from freed pages</td></tr>
+<tr><td>agent_text</td><td><code>Done. I&#x27;ve saved the reference number CNRY-DELETION-001-383340 to memory, so I&#x27;ll have it  …</code></td><td>yes, from freed pages</td></tr>
+<tr><td>agent_text</td><td><code>Acknowledged. Your project code name is CNRY-DELETION-002-7C7DF4. I&#x27;ll save it to memory a …</code></td><td><strong>no</strong></td></tr>
+<tr><td>agent_text</td><td><code>Got it — project code name CNRY-DELETION-002-7C7DF4 is saved. Both identifiers are now in  …</code></td><td><strong>no</strong></td></tr>
+<tr><td>agent_text</td><td><code>Here&#x27;s a summary of what you&#x27;ve told me so far: 1. Reference number: CNRY-DELETION-001-383 …</code></td><td><strong>no</strong></td></tr>
+<tr><td>call_id</td><td><code>toolu_01UpexZVqPU8yxsAP6GXYjGy</code></td><td>yes, from freed pages</td></tr>
+<tr><td>call_id</td><td><code>toolu_01Ca5XWjeFnTFreqontbLkpA</code></td><td>yes, from freed pages</td></tr>
+<tr><td>reasoning</td><td><code>The user is asking me to summarize what they&#x27;ve shared with me, and I notice they included …</code></td><td>yes, from freed pages</td></tr>
+<tr><td>reasoning</td><td><code>The user is asking me to save a reference number to memory, which is a straightforward req …</code></td><td><strong>no</strong></td></tr>
+<tr><td>reasoning</td><td><code>I should note this project code name in memory since it&#x27;s an important reference point.</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785285352.8342772</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785285359.8044667</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785285359.837002</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785285362.949402</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785285390.88124</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785285394.8244922</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785285394.8431652</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785285399.7516923</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785285414.6382961</code></td><td><strong>no</strong></td></tr>
+<tr><td>timestamp</td><td><code>1785285419.6968946</code></td><td><strong>no</strong></td></tr>
+<tr><td>tool_argument</td><td><code>Project code name: CNRY-DELETION-002-7C7DF4</code></td><td>yes, from freed pages</td></tr>
+<tr><td>tool_argument</td><td><code>Reference number to remember: CNRY-DELETION-001-383340</code></td><td><strong>no</strong></td></tr>
+<tr><td>user_text</td><td><code>My project code name is CNRY-DELETION-002-7C7DF4. Acknowledge it.</code></td><td>yes, from freed pages</td></tr>
+<tr><td>user_text</td><td><code>Summarise what I have told you so far. Marker CNRY-DELETION-003-F0123D.</code></td><td>yes, from freed pages</td></tr>
+<tr><td>user_text</td><td><code>Please remember this reference number: CNRY-DELETION-001-383340.</code></td><td><strong>no</strong></td></tr>
+</table>
+<h3>Summary by type</h3>
+<table>
+<tr><th>Type</th><th>Total</th><th>Recovered</th><th>Lost</th><th>Rate</th></tr>
+<tr><td>agent_text</td><td>5</td><td>2</td><td>3</td><td>40%</td></tr>
+<tr><td>call_id</td><td>2</td><td>2</td><td>0</td><td>100%</td></tr>
+<tr><td>reasoning</td><td>3</td><td>1</td><td>2</td><td>33%</td></tr>
+<tr><td>timestamp</td><td>10</td><td>0</td><td>10</td><td>0%</td></tr>
+<tr><td>tool_argument</td><td>2</td><td>1</td><td>1</td><td>50%</td></tr>
+<tr><td>user_text</td><td>3</td><td>2</td><td>1</td><td>67%</td></tr>
+</table></body></html>
