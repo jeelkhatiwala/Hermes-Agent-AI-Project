@@ -14,6 +14,8 @@ blockquote{margin:.5rem 0;padding:.6rem 1rem;background:#f6f8fa;border-left:3px 
 ul{padding-left:1.4rem}li{margin:.25rem 0}
 hr{border:0;border-top:1px solid #eee;margin:1.6rem 0}
 a{color:#0366d6;text-decoration:none}a:hover{text-decoration:underline}
+pre{background:#f6f8fa;padding:.8rem 1rem;border-radius:4px;overflow:auto}
+pre code{background:none;padding:0}
 </style></head><body><h1>Forensic Timeline Reconstruction of an AI Agent</h1>
 <p>Measuring what an investigator can recover from disk after a user deletes a conversation with a self-hosted AI agent.</p>
 <p><strong>Target system:</strong> Hermes Agent (Nous Research), v0.19.0, source verified at commit <code>fb8d824bcb7523808b6599425e0545eecc3d0190</code></p>
@@ -101,18 +103,22 @@ a{color:#0366d6;text-decoration:none}a:hover{text-decoration:underline}
 <p>Six, all in analysis code, all producing output that was reported before being checked: a canary regex that truncated four-segment tokens; a content-recall metric matching common words against the system prompt; aware mode silently producing no scores; session contamination counting non-deleted sessions as recovered; a backwards before/after pairing that inverted the <code>delayed_seizure</code> result; and a percentile calculation using <code>int()</code> instead of <code>ceil()</code>, which returned the minimum as the 95th percentile for small samples.</p>
 <p>A seventh was found in the sensitivity analysis itself: the parameter it swept controlled artifact eligibility, not match strictness, so the sweep measured population composition while being presented as a robustness check. Rebuilt as two separate sweeps.</p>
 <hr>
+<h2>Requirements</h2>
+<p>Python 3.11 with the standard library only. No script in this repository needs a third-party package.</p>
+<p>Collection also needs native Windows 11 with PowerShell, a local Hermes Agent install (v0.19.0 was used) and an Anthropic API key. Use a key you are willing to discard, for the reason given in <code>setup_guide.md</code>.</p>
+<hr>
 <h2>Reproducing</h2>
-<p>```powershell</p>
-<p>$py = &quot;$env:LOCALAPPDATA\hermes\hermes-agent\venv\Scripts\python.exe&quot;</p>
-<h1>Collect</h1>
-<p>.\go.ps1</p>
-<h1>Analyse</h1>
-<p>&amp; $py extract_internal.py --all</p>
-<p>&amp; $py analyse.py</p>
-<p>&amp; $py survival.py</p>
-<p>&amp; $py survival.py --sensitivity</p>
-<p>&amp; $py nondeterminism.py</p>
-<p>```</p>
+<pre><code>$py = &quot;$env:LOCALAPPDATA\hermes\hermes-agent\venv\Scripts\python.exe&quot;
+
+# Collect
+.\go.ps1
+
+# Analyse
+&amp; $py extract_internal.py --all
+&amp; $py analyse.py
+&amp; $py survival.py
+&amp; $py survival.py --sensitivity
+&amp; $py nondeterminism.py</code></pre>
 <p>Full setup from scratch is in <code>setup_guide.md</code>.</p>
 <hr>
 <h2>Limitations</h2>
@@ -144,5 +150,15 @@ a{color:#0366d6;text-decoration:none}a:hover{text-decoration:underline}
 <h2>Prior work</h2>
 <p>Gruber, J. &amp; Hilgert, J-N., &quot;Foundations for Agentic AI Investigations from the Forensic Analysis of OpenClaw,&quot; arXiv:2604.05589. Read in full. Establishes the differential method for agent forensics and proposes a five-plane artifact taxonomy. OpenClaw <strong>soft-deletes</strong>, renaming transcripts with a <code>.deleted.&lt;timestamp&gt;</code> suffix; Hermes <strong>hard-deletes</strong> SQLite rows. That contrast is the strongest positioning available. Their stated limitations name this study&#x27;s contribution directly: they did not assess evidence durability over time, and called for hands-on analysis of additional agentic systems.</p>
 <hr>
+<h2>Related publication</h2>
+<p>Earlier work from the same research line, on the reliability of AI-assisted forensic analysis:</p>
+<p>J. P. Khatiwala, D. K. N. Addai and W. Xu, &quot;Evaluating the Reliability of Digital Forensic Evidence Discovered by Large Language Model: A Case Study,&quot; 2025 IEEE 49th Annual Computers, Software, and Applications Conference (COMPSAC), 2025. DOI: <a href="https://doi.org/10.1109/COMPSAC65507.2025.00138">10.1109/COMPSAC65507.2025.00138</a></p>
+<hr>
 <h2>Disclosure</h2>
-<p>AI assistance was used for literature search, code authoring and drafting throughout. Records are kept in <code>provenance/</code> so an accurate disclosure can be produced at submission.</p></body></html>
+<p>AI assistance was used for literature search, code authoring and drafting throughout. Records are kept in <code>provenance/</code> so an accurate disclosure can be produced at submission.</p>
+<hr>
+<h2>How to cite</h2>
+<p>Citation metadata is in <code>CITATION.cff</code>. On GitHub, the &quot;Cite this repository&quot; button in the sidebar produces APA and BibTeX entries from it.</p>
+<hr>
+<h2>License</h2>
+<p>Released under the MIT License. See <code>LICENSE</code>.</p></body></html>

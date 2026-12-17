@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it using the metadata below."
+type: software
+title: "Forensic Timeline Reconstruction of an AI Agent"
+abstract: >-
+  Measures what an investigator can recover from disk after a user deletes a
+  conversation with a self-hosted AI agent. Contains the collection harness,
+  slimmed ground truth, analysis code and findings for a 67-run, 15-scenario
+  corpus built on Hermes Agent v0.19.0.
+authors:
+  - family-names: Khatiwala
+    given-names: Jeel Piyushkumar
+    orcid: "https://orcid.org/0009-0001-3059-9339"
+repository-code: "https://github.com/jeelkhatiwala/Hermes-Agent-AI-Project"
+license: MIT
+date-released: "2026-07-29"
+keywords:
+  - digital forensics
+  - AI agents
+  - agentic AI
+  - SQLite
+  - deleted data recovery
+  - timeline reconstruction
+references:
+  - type: conference-paper
+    title: "Evaluating the Reliability of Digital Forensic Evidence Discovered by Large Language Model: A Case Study"
+    authors:
+      - family-names: Khatiwala
+        given-names: Jeel Piyushkumar
+      - family-names: Addai
+        given-names: Daniel Kwaku Ntiamoah
+      - family-names: Xu
+        given-names: Weifeng
+    collection-title: "2025 IEEE 49th Annual Computers, Software, and Applications Conference (COMPSAC)"
+    year: 2025
+    start: 1067
+    end: 1076
+    doi: 10.1109/COMPSAC65507.2025.00138

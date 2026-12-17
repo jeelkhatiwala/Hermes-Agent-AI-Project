@@ -130,6 +130,14 @@ A seventh was found in the sensitivity analysis itself: the parameter it swept c
 
 ---
 
+## Requirements
+
+Python 3.11 with the standard library only. No script in this repository needs a third-party package.
+
+Collection also needs native Windows 11 with PowerShell, a local Hermes Agent install (v0.19.0 was used) and an Anthropic API key. Use a key you are willing to discard, for the reason given in `setup_guide.md`.
+
+---
+
 ## Reproducing
 
 ```powershell
@@ -196,6 +204,26 @@ Gruber, J. & Hilgert, J-N., "Foundations for Agentic AI Investigations from the 
 
 ---
 
+## Related publication
+
+Earlier work from the same research line, on the reliability of AI-assisted forensic analysis:
+
+J. P. Khatiwala, D. K. N. Addai and W. Xu, "Evaluating the Reliability of Digital Forensic Evidence Discovered by Large Language Model: A Case Study," 2025 IEEE 49th Annual Computers, Software, and Applications Conference (COMPSAC), 2025. DOI: [10.1109/COMPSAC65507.2025.00138](https://doi.org/10.1109/COMPSAC65507.2025.00138)
+
+---
+
 ## Disclosure
 
 AI assistance was used for literature search, code authoring and drafting throughout. Records are kept in `provenance/` so an accurate disclosure can be produced at submission.
+
+---
+
+## How to cite
+
+Citation metadata is in `CITATION.cff`. On GitHub, the "Cite this repository" button in the sidebar produces APA and BibTeX entries from it.
+
+---
+
+## License
+
+Released under the MIT License. See `LICENSE`.
